@@ -154,9 +154,9 @@ custom/{surge,mihomo,egern,loon,qx}/
 | Loon | `loon/` | `.list`，写法与 Surge 一致，IP 行自带 `no-resolve` | `[Remote Rule]` |
 | 圈 X | `qx/` | `.list`，小写类型加策略列（统一写 `proxy`） | `filter_remote`，**务必加 `force-policy`** |
 
-三个客户端各有表达不了的规则（`DOMAIN-REGEX`、`PROCESS-NAME`、`DOMAIN-WILDCARD`、复合的 `AND` 等），转换时跳过，文件头会写明跳过了几条、例子是什么。具体哪个客户端支持哪些类型，见 [`scripts/clients.py`](scripts/clients.py) 开头的对照表。
+三个客户端各有表达不了的规则，转换时跳过，文件头会写明跳过了几条、例子是什么：`PROCESS-NAME`、复合的 `AND` 等三个都没有；`DOMAIN-REGEX` 只有 Egern 有；圈 X 另外没有 `URL-REGEX` 和端口规则（`DEST-PORT`）。Loon 的 `DOMAIN-WILDCARD` 官方标注需要 Build 1008 以上。具体哪个客户端支持哪些类型，见 [`scripts/clients.py`](scripts/clients.py) 开头的对照表。
 
-这三份产物的校验只能保证语法合法、条数与源规则自洽。Surge 产物是用 `surge-cli --check` 实测过的，这三个客户端没有对应的命令行解析器，首次引用请先在客户端里确认规则数。
+这三份产物的类型与写法对照过各客户端的官方文档，校验只能保证语法合法、条数与源规则自洽。Surge 产物是用 `surge-cli --check` 实测过的，这三个客户端没有对应的命令行解析器，首次引用请先在客户端里确认规则数。圈 X 的 `no-resolve` 在官方示例里没有出现，沿用社区规则集的写法。
 
 Aethersailor 的 `rule-surge/Custom_Direct_Domain.list` 只含域名规则，
 `Custom_Direct_Classical_IP.list` 含 IP 与端口规则，供配置放在所有域名规则之后。

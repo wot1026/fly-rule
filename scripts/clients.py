@@ -2,38 +2,45 @@
 
 输入是 (类型, 值) 列表，类型用 Surge / classical 的写法：
 
-    DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD / DOMAIN-REGEX
-    IP-CIDR / IP-CIDR6 / IP-ASN / USER-AGENT / URL-REGEX
+    DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD / DOMAIN-WILDCARD / DOMAIN-REGEX
+    IP-CIDR / IP-CIDR6 / IP-ASN / GEOIP / DEST-PORT / USER-AGENT / URL-REGEX
+
+（mihomo 写法的 DST-PORT 在 normalize 里统一成 Surge 的 DEST-PORT。）
 
 产物：
 
-    egern/<name>.yaml   Egern 规则集（domain_suffix_set: 这种按类型分组的 YAML）
-    loon/<name>.list    Loon 远程规则（写法与 Surge 基本一致，IP 行自带 no-resolve）
-    qx/<name>.list      圈 X filter_remote（小写类型 + 策略列）
+    egern/<n>.yaml   Egern 规则集（domain_suffix_set: 这种按类型分组的 YAML）
+    loon/<n>.list    Loon 远程规则（写法与 Surge 基本一致，IP 行自带 no-resolve）
+    qx/<n>.list      圈 X filter_remote（小写类型 + 策略列）
 
 三个客户端各有表达不了的规则，转换时跳过并在文件头注明数量，不会悄悄丢：
 
     规则类型          Egern   Loon   圈 X
     DOMAIN-SUFFIX     ✓       ✓      ✓ (host-suffix)
     DOMAIN-KEYWORD    ✓       ✓      ✓ (host-keyword)
-    DOMAIN-REGEX      ✓ (*)   ✗      ✗
-    DOMAIN-WILDCARD   ✗       ✗      ✓ (host-wildcard)
+    DOMAIN-WILDCARD   ✓       ✓ (*)  ✓ (host-wildcard)
+    DOMAIN-REGEX      ✓       ✗      ✗
     IP-CIDR / CIDR6   ✓       ✓      ✓
     IP-ASN            ✓       ✓      ✓
+    GEOIP             ✓       ✓      ✓
+    DEST-PORT         ✓ (†)   ✓      ✗
     USER-AGENT        ✓       ✓      ✓
     URL-REGEX         ✓       ✓      ✗
     PROCESS-NAME 等   ✗       ✗      ✗
 
-(*) Egern 文档把 domain_regex 列为规则类型，规则集里的键名 domain_regex_set 是
-按 domain_set / url_regex_set 的命名规律推的，没在公开样例里见到，装机后确认。
+(*) Loon 官方把 DOMAIN-WILDCARD 标为 Build 1008+，更老的版本如何处理这一行
+    官方没有说明。
+(†) Egern 的 dest_port_set 官方只写了单端口、区间和逗号混写，没有 >= 这类比较
+    写法（Surge / Loon 有），带比较运算符的端口值在 Egern 里跳过。
 
-Loon / 圈 X 的类型白名单来自对两者语法的了解，没有像 Surge 那样用官方 CLI
-实测过；Egern 的键名取自官方文档与公开规则集样例。装机验证前，这三份产物的
-可信度低于 Surge 产物，verify.py 只能保证语法与条数自洽。
+类型白名单与键名对过官方文档：Egern 的规则页（规则集字段表）、Loon 的域名 / IP /
+HTTP / 端口规则页、圈 X 官方 sample.conf 的 [filter_local]。仍然没有像 Surge 那样
+用官方 CLI 实测，verify.py 只能保证语法与条数自洽。圈 X 的 no-resolve 在官方
+sample 里没有示例，沿用社区规则集的写法。
 
-IP 类规则的 no-resolve：Loon / 圈 X 是逐行写在规则里的，这里一律加上，避免规则
-集被放在域名规则之前时触发 DNS 解析；Egern 是规则集顶层的 `no_resolve: true`，
-含 IP / ASN 时写入。
+IP 类规则（含 GEOIP）的 no-resolve：Loon / 圈 X 是逐行写在规则里的，这里一律
+加上，避免规则集被放在域名规则之前时触发 DNS 解析；Egern 是规则集顶层的
+`no_resolve: true`，含 IP / ASN / GEOIP 时写入。
 """
 
 from __future__ import annotations
@@ -49,23 +56,32 @@ EGERN_KEY = {
     "DOMAIN-SUFFIX": "domain_suffix_set",
     "DOMAIN-KEYWORD": "domain_keyword_set",
     "DOMAIN-REGEX": "domain_regex_set",
+    "DOMAIN-WILDCARD": "domain_wildcard_set",
+    "GEOIP": "geoip_set",
     "IP-CIDR": "ip_cidr_set",
     "IP-CIDR6": "ip_cidr6_set",
     "IP-ASN": "asn_set",
     "USER-AGENT": "user_agent_set",
     "URL-REGEX": "url_regex_set",
+    "DEST-PORT": "dest_port_set",
 }
 # 输出顺序固定，产物可复现、diff 干净
 EGERN_ORDER = list(EGERN_KEY.values())
-EGERN_IP_KEYS = {"ip_cidr_set", "ip_cidr6_set", "asn_set"}
+EGERN_IP_KEYS = {"geoip_set", "ip_cidr_set", "ip_cidr6_set", "asn_set"}
+# Egern 的 dest_port_set：单端口或闭区间（80 / 8000-9000）。Surge / Loon 的
+# >=443 这类比较写法官方文档里没有，不转。
+EGERN_PORT = re.compile(r"\d{1,5}(?:-\d{1,5})?")
 
 LOON_TYPES = {
     "DOMAIN",
     "DOMAIN-SUFFIX",
     "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD",
     "IP-CIDR",
     "IP-CIDR6",
     "IP-ASN",
+    "GEOIP",
+    "DEST-PORT",
     "USER-AGENT",
     "URL-REGEX",
 }
@@ -78,10 +94,11 @@ QX_TYPE = {
     "IP-CIDR": "ip-cidr",
     "IP-CIDR6": "ip6-cidr",
     "IP-ASN": "ip-asn",
+    "GEOIP": "geoip",
     "USER-AGENT": "user-agent",
 }
 
-IP_KINDS = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
+IP_KINDS = {"IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"}
 
 # 圈 X 的 filter_remote 每行要带策略；引用时用 force-policy 覆盖。
 # 这里写内置的 proxy，万一没写 force-policy 也不会指向一个不存在的策略名。
@@ -104,7 +121,8 @@ WHOLE_VALUE_KINDS = {"DOMAIN-REGEX", "URL-REGEX", "USER-AGENT", "AND", "OR", "NO
 
 
 def normalize(rules: list[Rule]) -> list[Rule]:
-    """IP-CIDR / IP-CIDR6 按地址族纠正，IP-ASN 去掉 AS 前缀，并去重。"""
+    """IP-CIDR / IP-CIDR6 按地址族纠正，IP-ASN 去掉 AS 前缀，DST-PORT 改成
+    Surge 的 DEST-PORT，GEOIP 国家码大写，并去重。"""
     out: list[Rule] = []
     seen: set[Rule] = set()
     for kind, value in rules:
@@ -113,10 +131,18 @@ def normalize(rules: list[Rule]) -> list[Rule]:
             k = "IP-CIDR6" if ":" in v else "IP-CIDR"
         elif k == "IP-ASN":
             v = _norm_asn(v)
+        elif k == "DST-PORT":
+            k = "DEST-PORT"
+        elif k == "GEOIP":
+            v = v.upper()
         if (k, v) not in seen:
             seen.add((k, v))
             out.append((k, v))
     return out
+
+
+# Surge 规则集文件的注释行可以以 # // ; 开头
+COMMENT_PREFIXES = ("#", "//", ";")
 
 
 def parse_lines(lines: list[str]) -> list[Rule]:
@@ -129,7 +155,7 @@ def parse_lines(lines: list[str]) -> list[Rule]:
     rules: list[Rule] = []
     for raw in lines:
         stripped = raw.strip()
-        if not stripped or stripped.startswith("#") or "," not in stripped:
+        if not stripped or stripped.startswith(COMMENT_PREFIXES) or "," not in stripped:
             continue
         kind, _, rest = stripped.partition(",")
         kind = kind.strip().upper()
@@ -146,7 +172,7 @@ def parse_domainset(lines: list[str]) -> list[Rule]:
     seen: set[Rule] = set()
     for raw in lines:
         line = raw.split("#", 1)[0].strip()
-        if not line:
+        if not line or line.startswith(COMMENT_PREFIXES):
             continue
         if line.startswith("+."):
             rule = ("DOMAIN-SUFFIX", line[2:])
@@ -187,10 +213,13 @@ def render_egern(
     skipped: list[Rule] = []
     for kind, value in rules:
         key = EGERN_KEY.get(kind)
-        if key is None:
+        if key is None or (kind == "DEST-PORT" and not EGERN_PORT.fullmatch(value)):
             skipped.append((kind, value))
-        else:
-            groups.setdefault(key, []).append(value)
+            continue
+        if key == "asn_set":
+            # 官方规则集示例写 "AS15169"；规则里数字与 AS 前缀都接受，跟示例保持一致
+            value = f"AS{value}"
+        groups.setdefault(key, []).append(value)
     count = sum(len(v) for v in groups.values())
     if not count:
         return "", 0, skipped
@@ -231,7 +260,10 @@ def render_qx(rules: list[Rule], title: str, label: str) -> tuple[str, int, list
         qt = QX_TYPE.get(kind)
         if qt is None:
             skipped.append((kind, value))
-        elif kind in IP_KINDS:
+            continue
+        if kind == "GEOIP":
+            value = value.lower()  # 官方 sample 写 geoip, cn
+        if kind in IP_KINDS:
             lines.append(f"{qt}, {value}, {QX_POLICY}, no-resolve")
         else:
             lines.append(f"{qt}, {value}, {QX_POLICY}")
@@ -285,7 +317,9 @@ _V6 = r"[0-9A-Fa-f:]+/\d{1,3}"
 _VAL = r"[^,\s]+"
 
 LOON_LINE = re.compile(
-    rf"^(?:(?:DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|USER-AGENT|URL-REGEX),.+"
+    rf"^(?:(?:DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|DOMAIN-WILDCARD|USER-AGENT|URL-REGEX),.+"
+    rf"|DEST-PORT,[0-9<>=-]+"
+    rf"|GEOIP,[A-Z]{{2}},no-resolve"
     rf"|IP-CIDR,{_V4},no-resolve|IP-CIDR6,{_V6},no-resolve|IP-ASN,\d+,no-resolve)$"
 )
 QX_LINE = re.compile(
@@ -293,7 +327,8 @@ QX_LINE = re.compile(
     rf"|user-agent,\s.+,\s{QX_POLICY}"
     rf"|ip-cidr,\s{_V4},\s{QX_POLICY},\sno-resolve"
     rf"|ip6-cidr,\s{_V6},\s{QX_POLICY},\sno-resolve"
-    rf"|ip-asn,\s\d+,\s{QX_POLICY},\sno-resolve)$"
+    rf"|ip-asn,\s\d+,\s{QX_POLICY},\sno-resolve"
+    rf"|geoip,\s[a-z]{{2}},\s{QX_POLICY},\sno-resolve)$"
 )
 EGERN_ITEM = re.compile(r"^  - '(?:[^']|'')*'$")
 EGERN_KEYLINE = re.compile(r"^(" + "|".join(EGERN_ORDER) + r"):$")

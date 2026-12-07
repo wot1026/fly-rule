@@ -54,7 +54,7 @@ custom/loon/my-proxy[-domain|-ip].list
 custom/qx/my-proxy[-domain|-ip].list
 ```
 
-`PROCESS-NAME`、`DST-PORT` 这类三个客户端表达不了的规则会被跳过，文件头注明条数。圈 X 的 `.list` 每行带策略列，引用时请加 `force-policy`。
+`PROCESS-NAME` 这类三个客户端都表达不了的规则会被跳过，文件头注明条数。`DST-PORT` 会改写成 `DEST-PORT` 保留在 Egern 和 Loon 的产物里（Egern 只保留单端口与区间，`>=` 这类写法会跳过），圈 X 没有端口规则。圈 X 的 `.list` 每行带策略列，引用时请加 `force-policy`。
 
 ### mrs 是什么，为什么只有两份
 
