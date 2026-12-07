@@ -216,10 +216,9 @@ def render_egern(
         if key is None or (kind == "DEST-PORT" and not EGERN_PORT.fullmatch(value)):
             skipped.append((kind, value))
             continue
-        if key == "asn_set":
-            # 官方规则集示例写 "AS15169"；规则里数字与 AS 前缀都接受，跟示例保持一致
-            value = f"AS{value}"
-        groups.setdefault(key, []).append(value)
+        # ASN：官方规则集示例写 "AS15169"；规则里数字与 AS 前缀都接受，跟示例保持一致
+        item = f"AS{value}" if key == "asn_set" else value
+        groups.setdefault(key, []).append(item)
     count = sum(len(v) for v in groups.values())
     if not count:
         return "", 0, skipped
@@ -261,12 +260,12 @@ def render_qx(rules: list[Rule], title: str, label: str) -> tuple[str, int, list
         if qt is None:
             skipped.append((kind, value))
             continue
-        if kind == "GEOIP":
-            value = value.lower()  # 官方 sample 写 geoip, cn
+        # GEOIP 国家码：官方 sample 写 geoip, cn（小写）
+        shown = value.lower() if kind == "GEOIP" else value
         if kind in IP_KINDS:
-            lines.append(f"{qt}, {value}, {QX_POLICY}, no-resolve")
+            lines.append(f"{qt}, {shown}, {QX_POLICY}, no-resolve")
         else:
-            lines.append(f"{qt}, {value}, {QX_POLICY}")
+            lines.append(f"{qt}, {shown}, {QX_POLICY}")
     if not lines:
         return "", 0, skipped
     head = _head(title, label, len(lines), skipped)
