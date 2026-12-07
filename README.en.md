@@ -131,7 +131,7 @@ For `custom/`, see [`custom/README.md`](custom/README.md) (Chinese).
 | Upstream | License | Handling |
 | --- | --- | --- |
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GPL-3.0 | converted + mirrored |
-| [SukkaLab/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe) | AGPL-3.0 | mirrored as-is |
+| [SukkaW/ruleset.skk.moe](https://gitlab.com/SukkaW/ruleset.skk.moe) (GitLab primary; [GitHub mirror](https://github.com/SukkaLab/ruleset.skk.moe) as fallback) | AGPL-3.0 | mirrored as-is |
 | [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) | CC-BY-SA-4.0 | mirrored + an adapted copy for each client |
 
 ## Outputs
@@ -339,4 +339,6 @@ Exception: SukkaW's `sukkaw/surge/ip/china_ip.conf` and
 author's statement, not AGPL-3.0.
 
 SukkaW's README explicitly welcomes mirrors and asks that they sync from
-`SukkaLab/ruleset.skk.moe`, which is exactly how this project mirrors it.
+the official dist repos (`SukkaW/ruleset.skk.moe` on GitLab, or
+`SukkaLab/ruleset.skk.moe` on GitHub), which is exactly how this project mirrors
+it.

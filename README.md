@@ -123,7 +123,7 @@ rules:
 | 上游 | 协议 | 处理 |
 | --- | --- | --- |
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GPL-3.0 | 转换 + 镜像 |
-| [SukkaLab/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe) | AGPL-3.0 | 原样镜像 |
+| [SukkaW/ruleset.skk.moe](https://gitlab.com/SukkaW/ruleset.skk.moe)（GitLab 主源，[GitHub 镜像](https://github.com/SukkaLab/ruleset.skk.moe)备用） | AGPL-3.0 | 原样镜像 |
 | [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) | CC-BY-SA-4.0 | 镜像，并为两端各提供一份适配版 |
 
 ## 产物
@@ -131,17 +131,32 @@ rules:
 所有产物位于 `release` 分支，路径为 `<上游>/<数据集>/<格式>/`：
 
 ```text
-metacubex/geosite/{surge,mihomo,mihomo-classical}/   1892 类
-metacubex/geoip/{surge,mihomo}/                       260 类
-metacubex/geo-lite-geosite/, geo-lite-geoip/           35 类
+metacubex/geosite/{surge,mihomo,mihomo-classical,egern,loon,qx}/   1892 类
+metacubex/geoip/{surge,mihomo,egern,loon,qx}/                       260 类
+metacubex/geo-lite-geosite/, geo-lite-geoip/                         35 类
 sukkaw/{surge,mihomo}/{domainset,non_ip,ip}/
+sukkaw/{egern,loon,qx}/{domainset,non_ip,ip}/
 aethersailor/rule/                                    上游原样，只作对照
 aethersailor/rule-surge/                              .list 的 Surge 专用版
 aethersailor/rule-mihomo/                             mihomo 专用版（同名文件）
-custom/{surge,mihomo}/
+custom/{surge,mihomo,egern,loon,qx}/
 ```
 
 `surge/` 给 Surge 用，`mihomo/` 给 mihomo 用（geosite 用 `behavior: domain`，geoip 用 `ipcidr`，`mihomo-classical/` 用 `classical`）。
+
+### Egern / Loon / 圈 X
+
+这三个客户端的规则集由本项目从上游数据转换，MetaCubeX、Sukka、`custom/` 都有对应版本（Sukka 的 FAQ 明确说不会支持 Loon 和圈 X，所以只能在这里转）：
+
+| 客户端 | 目录 | 文件 | 引用方式 |
+| --- | --- | --- | --- |
+| Egern | `egern/` | `.yaml`，按 `domain_suffix_set`、`ip_cidr_set` 等类型分组 | `rule_set` 的 `match` 写 URL |
+| Loon | `loon/` | `.list`，写法与 Surge 一致，IP 行自带 `no-resolve` | `[Remote Rule]` |
+| 圈 X | `qx/` | `.list`，小写类型加策略列（统一写 `proxy`） | `filter_remote`，**务必加 `force-policy`** |
+
+三个客户端各有表达不了的规则（`DOMAIN-REGEX`、`PROCESS-NAME`、`DOMAIN-WILDCARD`、复合的 `AND` 等），转换时跳过，文件头会写明跳过了几条、例子是什么。具体哪个客户端支持哪些类型，见 [`scripts/clients.py`](scripts/clients.py) 开头的对照表。
+
+这三份产物的校验只能保证语法合法、条数与源规则自洽。Surge 产物是用 `surge-cli --check` 实测过的，这三个客户端没有对应的命令行解析器，首次引用请先在客户端里确认规则数。
 
 Aethersailor 的 `rule-surge/Custom_Direct_Domain.list` 只含域名规则，
 `Custom_Direct_Classical_IP.list` 含 IP 与端口规则，供配置放在所有域名规则之后。
@@ -267,4 +282,4 @@ Aethersailor 的原样镜像 `rule/` 里有两端都加载不了的条目，只�
 
 例外：SukkaW 的 `sukkaw/surge/ip/china_ip.conf` 和 `sukkaw/mihomo/ip/china_ip.txt` 按作者声明使用 CC BY-SA 2.0，不适用 AGPL-3.0。
 
-SukkaW 在 README 里明确表示欢迎搭镜像，并要求从 `SukkaLab/ruleset.skk.moe` 同步，本项目就是这么做的。
+SukkaW 在 README 里明确表示欢迎搭镜像，并要求从官方的成品仓库（GitLab 的 `SukkaW/ruleset.skk.moe`，或 GitHub 的 `SukkaLab/ruleset.skk.moe`）同步，本项目就是这么做的。

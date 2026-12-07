@@ -1,6 +1,6 @@
 # 自定义规则
 
-**一份源文件，自动派生出 Surge 与 mihomo 三种格式。** 不用手工维护多份。
+**一份源文件，自动派生出 Surge、mihomo、Egern、Loon、圈 X 的格式。** 不用手工维护多份。
 
 **这里是源文件，改动提交到 `main`。** 发布到 `release` 的是派生产物，不要去 `release` 分支上改 —— 每次构建都会重建那个分支，改动会丢。
 
@@ -45,6 +45,16 @@ custom/mihomo/my-proxy-domain.mrs    同上，预编译二进制（推荐）
 custom/mihomo/my-proxy-ip.yaml       behavior: ipcidr，仅 IP
 custom/mihomo/my-proxy-ip.mrs        同上，预编译二进制（推荐）
 ```
+
+Egern / Loon / 圈 X 各出混合、`-domain`、`-ip` 三份，同样的拆分理由：
+
+```text
+custom/egern/my-proxy[-domain|-ip].yaml
+custom/loon/my-proxy[-domain|-ip].list
+custom/qx/my-proxy[-domain|-ip].list
+```
+
+`PROCESS-NAME`、`DST-PORT` 这类三个客户端表达不了的规则会被跳过，文件头注明条数。圈 X 的 `.list` 每行带策略列，引用时请加 `force-policy`。
 
 ### mrs 是什么，为什么只有两份
 

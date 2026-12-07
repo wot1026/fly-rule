@@ -15,6 +15,9 @@ mihomo 会整表加载失败。
 Surge 侧产物逐行过 surge.line_problem()：类型白名单与 IP-CIDR / IP-CIDR6 的
 取值以 surge-cli --check 实测为准（scripts/surgecheck.py 可在装了 Surge 的
 Mac 上用真实解析器复核）。自产文件命中即失败。
+Egern / Loon / 圈 X 产物（clients.py）：每个文件语法合法、无重复、头部规则数与
+实际条数一致；并按 Surge 产物重新推算应有的条数与文件，缺文件或条数不符即失败。
+这三个客户端没有像 Surge 那样用官方解析器实测过，这里只能保证自洽。
 镜像里 domain 形态的 yaml 若含 mihomo 不支持的通配（如上游把 DOMAIN-KEYWORD
 写成 `*kw*`），或 .list / .conf 里有 Surge 会跳过的行，只告警不拦截：
 镜像必须与上游逐字节一致，修不了，但要让人看见。
@@ -30,6 +33,7 @@ import tomllib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import clients
 import surge
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,6 +87,82 @@ def upstream_count(f: Path, kind: str) -> int:
     return len(seen)
 
 
+def check_client_files(root: Path, label: str) -> tuple[list[str], int]:
+    """root 下 egern / loon / qx 三个目录里的全部产物，逐个校验语法与条数。"""
+    errors: list[str] = []
+    n = 0
+    for client, (ext, _) in clients.CLIENTS.items():
+        d = root / client
+        if not d.is_dir():
+            continue
+        for f in sorted(d.rglob(f"*{ext}")):
+            n += 1
+            errors += [
+                f"{label}/{client}/{f.relative_to(d)} {e}"
+                for e in clients.check_file(f, client)
+            ]
+    return errors, n
+
+
+def check_client_set(
+    root: Path, stem: str, rules: list[clients.Rule], label: str, sub: str = ""
+) -> list[str]:
+    """一个规则集应有的三份客户端产物：该有的都在，条数与按源规则推算的一致。
+
+    某客户端一条都转不出来时不该有文件（与 Surge 侧空规则集不发布一致）。
+    """
+    errors: list[str] = []
+    for client, (ext, render) in clients.CLIENTS.items():
+        want = render(rules, stem, "")[1]
+        f = (
+            root / client / sub / f"{stem}{ext}"
+            if sub
+            else root / client / f"{stem}{ext}"
+        )
+        shown = f"{label}/{client}/{sub + '/' if sub else ''}{stem}{ext}"
+        if not want:
+            if f.exists():
+                errors.append(f"{shown} 不该存在（该客户端没有可转换的规则）")
+            continue
+        if not f.is_file():
+            errors.append(f"{shown} 缺失")
+            continue
+        m = re.search(r"^# 规则数: (\d+)$", f.read_text(encoding="utf-8"), re.M)
+        if not m or int(m.group(1)) != want:
+            got = m.group(1) if m else "无"
+            errors.append(f"{shown} 条数与源规则不符：应 {want}，实 {got}")
+    return errors
+
+
+def check_clients_tree(src_dir: Path, root: Path, label: str) -> list[str]:
+    """镜像成品（domainset / non_ip / ip 三目录）转出的客户端产物。"""
+    errors: list[str] = []
+    for sub in ("domainset", "non_ip", "ip"):
+        d = src_dir / sub
+        if not d.is_dir():
+            continue
+        for f in sorted(d.glob("*.conf")):
+            lines = f.read_text(encoding="utf-8", errors="ignore").splitlines()
+            rules = (
+                clients.parse_domainset(lines)
+                if sub == "domainset"
+                else clients.parse_lines(lines)
+            )
+            errors += check_client_set(root, f.stem, rules, label, sub)
+    return errors
+
+
+def upstream_regex(classical: Path) -> list[str]:
+    """classical 源里的 DOMAIN-REGEX 行（Surge 表达不了，Egern 可以），
+    口径同 build.py。"""
+    out = []
+    for raw in classical.read_text(encoding="utf-8", errors="ignore").splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if line.startswith("DOMAIN-REGEX,"):
+            out.append(line)
+    return out
+
+
 def check_custom(dist: Path, require_mrs: bool = False) -> tuple[list[str], int]:
     """自定义规则：Surge 侧是 classical，mihomo 侧是 payload YAML。
 
@@ -123,6 +203,13 @@ def check_custom(dist: Path, require_mrs: bool = False) -> tuple[list[str], int]
         errors += check_behavior(f, lines[1:])
 
     errors += check_mrs(cdir / "mihomo", require_mrs)
+
+    # Egern / Loon / 圈 X：以 Surge 产物为基准，推算应有的文件与条数
+    for f in sorted((cdir / "surge").glob("*.conf")):
+        rules = clients.parse_lines(rule_lines(f))
+        errors += check_client_set(cdir, f.stem, rules, "custom")
+    errs, _ = check_client_files(cdir, "custom")
+    errors += errs
 
     return errors, total_rules
 
@@ -349,7 +436,7 @@ def main() -> int:
     cfg = tomllib.loads((ROOT / "sources.toml").read_text(encoding="utf-8"))
     errors: list[str] = []
     warnings: list[str] = []
-    total_rules = total_files = mirrored = 0
+    total_rules = total_files = mirrored = client_files = 0
 
     for src in cfg.get("sources", []):
         key = src["key"]
@@ -403,6 +490,11 @@ def main() -> int:
                     errors += check_surge_out(
                         src_dir, dist / key / ds["surge_out"], ds.get("exclude")
                     )
+                if ds.get("clients"):
+                    errors += check_clients_tree(src_dir, dist / key, f"{key}")
+                    errs, n = check_client_files(dist / key, key)
+                    errors += errs
+                    client_files += n
                 # 上游有但我们漏掉的（排除项除外）
                 for up in sorted(src_dir.rglob("*")):
                     if not up.is_file():
@@ -455,6 +547,15 @@ def main() -> int:
                 classical = src_dir / "classical" / up.name
                 if ds["kind"] == "domain" and classical.is_file():
                     up = classical
+                if ds.get("clients", True):
+                    regex = (
+                        upstream_regex(classical)
+                        if ds["kind"] == "domain" and classical.is_file()
+                        else []
+                    )
+                    errors += check_client_set(
+                        base, f.stem, clients.parse_lines(lines + regex), label
+                    )
                 if up.is_file():
                     want = upstream_count(up, ds["kind"])
                     if want != len(lines):
@@ -462,6 +563,11 @@ def main() -> int:
                             f"{label}/surge/{f.name} 条数与上游不符："
                             f"上游 {want}，产物 {len(lines)}"
                         )
+
+            if ds.get("clients", True):
+                errs, n = check_client_files(base, label)
+                errors += errs
+                client_files += n
 
             # 镜像逐字节比对
             for mdir, msrc in [
@@ -506,6 +612,7 @@ def main() -> int:
     print(
         f"校验通过：{total_files} 个规则集 / {total_rules} 条规则，与上游逐条一致"
         + (f"；镜像 {mirrored} 个文件逐字节一致" if mirrored else "")
+        + (f"；Egern / Loon / 圈 X {client_files} 个文件自洽" if client_files else "")
     )
     return 0
 

@@ -40,6 +40,7 @@ import tomllib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import clients
 import custom
 import surge
 
@@ -58,8 +59,45 @@ def run(cmd, *, check: bool = True, **kw):
     return subprocess.run(cmd, check=check, **kw)
 
 
+def _fetch_existing(dest: Path, src: dict, paths: list[str], url: str) -> None:
+    run(["git", "-C", str(dest), "remote", "set-url", "origin", url])
+    run(["git", "-C", str(dest), "sparse-checkout", "set", *paths], capture_output=True)
+    run(
+        ["git", "-C", str(dest), "fetch", "--depth", "1", "origin", src["branch"]],
+        capture_output=True,
+    )
+    run(
+        ["git", "-C", str(dest), "reset", "--hard", f"origin/{src['branch']}"],
+        capture_output=True,
+    )
+
+
+def _clone_fresh(dest: Path, src: dict, paths: list[str], url: str) -> None:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        "git",
+        "clone",
+        "--depth",
+        "1",
+        "--branch",
+        src["branch"],
+        "--filter=blob:none",
+        "--no-checkout",
+        url,
+        str(dest),
+    ]
+    run(cmd, capture_output=True)
+    run(["git", "-C", str(dest), "sparse-checkout", "set", *paths], capture_output=True)
+    run(["git", "-C", str(dest), "checkout", src["branch"]], capture_output=True)
+
+
 def sync(src: dict, offline: bool) -> str:
-    """稀疏克隆上游，只检出配置里声明的数据集路径。"""
+    """稀疏克隆上游，只检出配置里声明的数据集路径。
+
+    上游可以在 sources.toml 里配 `fallback = [url, ...]`：主地址拉取失败时依次
+    换备用地址。镜像类上游（如 Sukka 的成品仓库）偶尔会临时不可访问，备用地址
+    让一次网络抖动不至于让整次构建失败。所有地址指向同一份内容，故不会混用。
+    """
     dest = WORK / src["key"]
     paths = sorted({d["path"] for d in src["datasets"]})
     for d in src["datasets"]:
@@ -70,43 +108,23 @@ def sync(src: dict, offline: bool) -> str:
         if not dest.exists():
             sys.exit(f"离线模式但本地无 {src['key']} 副本，先跑一次联网构建")
         print(f"[{src['key']}] 离线模式，跳过拉取")
-    elif dest.exists():
-        print(f"[{src['key']}] 更新上游…")
-        run(
-            ["git", "-C", str(dest), "sparse-checkout", "set", *paths],
-            capture_output=True,
-        )
-        run(
-            ["git", "-C", str(dest), "fetch", "--depth", "1", "origin", src["branch"]],
-            capture_output=True,
-        )
-        run(
-            ["git", "-C", str(dest), "reset", "--hard", f"origin/{src['branch']}"],
-            capture_output=True,
-        )
     else:
-        print(f"[{src['key']}] 克隆上游…")
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        run(
-            [
-                "git",
-                "clone",
-                "--depth",
-                "1",
-                "--branch",
-                src["branch"],
-                "--filter=blob:none",
-                "--no-checkout",
-                src["repo"],
-                str(dest),
-            ],
-            capture_output=True,
-        )
-        run(
-            ["git", "-C", str(dest), "sparse-checkout", "set", *paths],
-            capture_output=True,
-        )
-        run(["git", "-C", str(dest), "checkout", src["branch"]], capture_output=True)
+        urls = [src["repo"], *src.get("fallback", [])]
+        existed = dest.exists()
+        print(f"[{src['key']}] {'更新' if existed else '克隆'}上游…")
+        for i, url in enumerate(urls):
+            try:
+                if existed:
+                    _fetch_existing(dest, src, paths, url)
+                else:
+                    _clone_fresh(dest, src, paths, url)
+                break
+            except subprocess.CalledProcessError:
+                if not existed:
+                    shutil.rmtree(dest, ignore_errors=True)
+                if i == len(urls) - 1:
+                    sys.exit(f"[{src['key']}] 所有地址都拉取失败: {', '.join(urls)}")
+                print(f"[{src['key']}] {url} 拉取失败，换备用地址", file=sys.stderr)
 
     rev = subprocess.run(
         ["git", "-C", str(dest), "rev-parse", "--short", "HEAD"],
@@ -362,6 +380,32 @@ def mirror_tree(src_dir: Path, out_dir: Path, exclude: list[str] | None = None) 
     return n
 
 
+def clients_tree(src_dir: Path, root: Path, label: str) -> dict:
+    """镜像成品里的 Surge 规则集 -> Egern / Loon / 圈 X。
+
+    Sukka 的 Surge 成品按 domainset / non_ip / ip 分三个目录：domainset 是裸域名
+    （DOMAIN-SET 语法），其余是 classical。产物落到 root/<客户端>/<子目录>/。
+    """
+    stats = {"files": 0, "skipped": 0}
+    for sub in ("domainset", "non_ip", "ip"):
+        d = src_dir / sub
+        if not d.is_dir():
+            continue
+        for f in sorted(d.glob("*.conf")):
+            lines = f.read_text(encoding="utf-8", errors="ignore").splitlines()
+            rules = (
+                clients.parse_domainset(lines)
+                if sub == "domainset"
+                else clients.parse_lines(lines)
+            )
+            for written, skipped in clients.emit(
+                rules, root, f.stem, f"{sub}/{f.stem}", label, sub=sub
+            ).values():
+                stats["files"] += written > 0
+                stats["skipped"] += skipped
+    return stats
+
+
 def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) -> dict:
     src_dir = WORK / src["key"] / ds["path"]
     if not src_dir.is_dir():
@@ -387,6 +431,14 @@ def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) ->
         base.mkdir(parents=True, exist_ok=True)
         n = mirror_tree(src_dir, base, ds.get("exclude"))
         print(f"  {ds['name']:<18} 镜像 {n} 个文件")
+        if ds.get("clients"):
+            ct = clients_tree(
+                src_dir, dist / src["key"], f"{src['key']}@{rev} {ds['path']}"
+            )
+            print(
+                f"  {'egern/loon/qx':<18} 转换 {ct['files']} 个文件，"
+                f"跳过表达不了的 {ct['skipped']} 条"
+            )
         if ds.get("surge_out"):
             sout = dist / src["key"] / ds["surge_out"]
             st = surge_tree(
@@ -438,6 +490,8 @@ def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) ->
     out_dir.mkdir(parents=True, exist_ok=True)
 
     rulesets, empty, bad_total, regex_total = [], [], 0, 0
+    client_total = dict.fromkeys(clients.CLIENTS, 0)
+    client_skipped = dict.fromkeys(clients.CLIENTS, 0)
 
     for f in sorted(src_dir.glob("*.list")):
         name = f.name[: -len(".list")]
@@ -472,6 +526,17 @@ def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) ->
         (out_dir / f"{name}.conf").write_text(
             header + "\n".join(rules) + "\n", encoding="utf-8"
         )
+        if ds.get("clients", True):
+            # DOMAIN-REGEX Surge 表达不了，Egern 可以，所以带上
+            for client, (written, skipped) in clients.emit(
+                clients.parse_lines(rules + regex),
+                base,
+                name,
+                name,
+                f"{src['key']}@{rev} {upstream}",
+            ).items():
+                client_total[client] += written
+                client_skipped[client] += skipped
         rulesets.append(
             {
                 "category": name,
@@ -510,6 +575,14 @@ def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) ->
         + (f"，跳过 DOMAIN-REGEX {regex_total} 条" if regex_total else "")
         + (f"，镜像 {sum(mirror.values())} 个文件" if mirror else "")
     )
+    if ds.get("clients", True):
+        print(
+            "  "
+            + " ".join(
+                f"{c}: {client_total[c]} 条（跳过 {client_skipped[c]}）"
+                for c in clients.CLIENTS
+            )
+        )
     return {
         "dataset": ds["name"],
         "path": ds["path"],

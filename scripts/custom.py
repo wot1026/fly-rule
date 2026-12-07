@@ -17,6 +17,9 @@
     custom/mihomo/<name>-domain.mrs    同上，预编译二进制
     custom/mihomo/<name>-ip.yaml       behavior: ipcidr（仅 IP）
     custom/mihomo/<name>-ip.mrs        同上，预编译二进制
+    custom/{egern,loon,qx}/<name>[-domain|-ip].{yaml,list,list}
+                                       Egern / Loon / 圈 X，同样拆混合 / 域名 / IP
+                                       三份，格式与取舍见 clients.py
 
 两端都拆出 domain / ip 两份，原因不同：
 
@@ -50,6 +53,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import clients
 import surge
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -173,7 +177,13 @@ def yaml_payload(items: list[str], header: str) -> str:
 def build(src_dir: Path, out_dir: Path) -> dict:
     surge_dir = out_dir / "surge"
     mihomo_dir = out_dir / "mihomo"
-    stats = {"files": 0, "rules": 0, "bad": [], "domain_skipped": []}
+    stats = {
+        "files": 0,
+        "rules": 0,
+        "bad": [],
+        "domain_skipped": [],
+        "client_skipped": dict.fromkeys(clients.CLIENTS, 0),
+    }
 
     files = sorted(src_dir.glob("*.list"))
     if not files:
@@ -215,6 +225,26 @@ def build(src_dir: Path, out_dir: Path) -> dict:
                 sub_head + "\n".join(surge_line(k, v) for k, v in subset) + "\n",
                 encoding="utf-8",
             )
+
+        # Egern / Loon / 圈 X：混合、仅域名、仅 IP 各一份。PROCESS-NAME 等
+        # 这三个客户端表达不了的类型由 clients.py 跳过并在头部注明。
+        crules = clients.normalize(rules)
+        for suffix, subset in (
+            ("", crules),
+            ("-domain", [r for r in crules if r[0] in DOMAIN_TYPES]),
+            ("-ip", [r for r in crules if r[0] in IP_TYPES]),
+        ):
+            if not subset:
+                continue
+            for client, (_, skipped) in clients.emit(
+                subset,
+                out_dir,
+                f"{name}{suffix}",
+                f"{name}{suffix}",
+                f"custom/{f.name}",
+            ).items():
+                if suffix == "" and skipped:
+                    stats["client_skipped"][client] += skipped
 
         # mihomo classical
         (mihomo_dir / f"{name}.yaml").write_text(
@@ -283,6 +313,9 @@ def main() -> int:
         )
         for x in stats["domain_skipped"][:10]:
             print(f"    - {x}")
+    if any(stats["client_skipped"].values()):
+        detail = "，".join(f"{c} {n}" for c, n in stats["client_skipped"].items())
+        print(f"  Egern / Loon / 圈 X 表达不了而跳过的规则数: {detail}")
     return 0
 
 
