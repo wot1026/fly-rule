@@ -4,8 +4,8 @@
 
 fly-rule 是免费开源（AGPL-3.0）的 Surge 与 mihomo（Clash Meta / OpenClash 内核）分流规则集：把 MetaCubeX meta-rules-dat、SukkaW（ruleset.skk.moe）和 Aethersailor 的分流规则汇总到一个 `release` 分支，Surge 的 `RULE-SET` / `DOMAIN-SET` 和 mihomo 的 `rule-providers` 都能直接引用 URL，每日自动同步。
 
-[![build](https://img.shields.io/github/actions/workflow/status/hoobnn/fly-rule/build.yml?branch=main&style=flat-square&label=build)](https://github.com/hoobnn/fly-rule/actions/workflows/build.yml)
-[![release](https://img.shields.io/github/last-commit/hoobnn/fly-rule/release?style=flat-square&label=release)](https://github.com/hoobnn/fly-rule/tree/release)
+[![build](https://img.shields.io/github/actions/workflow/status/wot1026/fly-rule/build.yml?branch=main&style=flat-square&label=build)](https://github.com/wot1026/fly-rule/actions/workflows/build.yml)
+[![release](https://img.shields.io/github/last-commit/wot1026/fly-rule/release?style=flat-square&label=release)](https://github.com/wot1026/fly-rule/tree/release)
 [![Surge](https://img.shields.io/badge/Surge-RULE--SET%20%2F%20DOMAIN--SET-555?style=flat-square)](#surge)
 [![mihomo](https://img.shields.io/badge/mihomo-rule--providers%20%C2%B7%20mrs-555?style=flat-square)](#mihomo)
 [![license](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](LICENSE)
@@ -30,7 +30,7 @@ meta-rules-dat 的 geosite / geoip 每个类别都转成了 Surge `RULE-SET`；m
 所有产物都在 `release` 分支，raw URL 前缀是：
 
 ```text
-https://raw.githubusercontent.com/hoobnn/fly-rule/release/
+https://raw.githubusercontent.com/wot1026/fly-rule/release/
 ```
 
 将下例中的 `Proxy` 替换为你的策略组名。所有域名规则都要放在 IP 规则之前，原因见[产物](#产物)一节。
@@ -40,14 +40,14 @@ https://raw.githubusercontent.com/hoobnn/fly-rule/release/
 ```ini
 [Rule]
 # --- 域名类 ---
-DOMAIN-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/sukkaw/surge/domainset/reject.conf,REJECT
-RULE-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/openai.conf,Proxy
-RULE-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/google.conf,Proxy
-RULE-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/cn.conf,DIRECT
-RULE-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/surge/geolocation-!cn.conf,Proxy
+DOMAIN-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/sukkaw/surge/domainset/reject.conf,REJECT
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/surge/openai.conf,Proxy
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/surge/google.conf,Proxy
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/surge/cn.conf,DIRECT
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/surge/geolocation-!cn.conf,Proxy
 # --- IP 类（放在所有域名规则之后，并加 no-resolve）---
-RULE-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geoip/surge/telegram.conf,Proxy,no-resolve
-RULE-SET,https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geoip/surge/cn.conf,DIRECT,no-resolve
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geoip/surge/telegram.conf,Proxy,no-resolve
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geoip/surge/cn.conf,DIRECT,no-resolve
 FINAL,Proxy
 ```
 
@@ -62,37 +62,37 @@ rule-providers:
     behavior: domain
     format: text
     interval: 86400
-    url: https://raw.githubusercontent.com/hoobnn/fly-rule/release/sukkaw/mihomo/domainset/reject.txt
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/sukkaw/mihomo/domainset/reject.txt
   openai:
     type: http
     behavior: domain
     format: mrs
     interval: 86400
-    url: https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/mihomo/openai.mrs
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/mihomo/openai.mrs
   cn:
     type: http
     behavior: domain
     format: mrs
     interval: 86400
-    url: https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/mihomo/cn.mrs
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/mihomo/cn.mrs
   geolocation-not-cn:
     type: http
     behavior: domain
     format: mrs
     interval: 86400
-    url: "https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geosite/mihomo/geolocation-!cn.mrs"
+    url: "https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/mihomo/geolocation-!cn.mrs"
   telegram-ip:
     type: http
     behavior: ipcidr
     format: mrs
     interval: 86400
-    url: https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geoip/mihomo/telegram.mrs
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geoip/mihomo/telegram.mrs
   cn-ip:
     type: http
     behavior: ipcidr
     format: mrs
     interval: 86400
-    url: https://raw.githubusercontent.com/hoobnn/fly-rule/release/metacubex/geoip/mihomo/cn.mrs
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geoip/mihomo/cn.mrs
 
 rules:
   - RULE-SET,reject,REJECT
