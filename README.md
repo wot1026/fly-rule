@@ -131,32 +131,43 @@ rules:
 所有产物位于 `release` 分支，路径为 `<上游>/<数据集>/<格式>/`：
 
 ```text
-metacubex/geosite/{surge,mihomo,mihomo-classical,egern,loon,qx}/   1892 类
-metacubex/geoip/{surge,mihomo,egern,loon,qx}/                       260 类
+metacubex/geosite/{surge,mihomo,mihomo-classical,egern,loon,qx,shadowrocket}/   1892 类
+metacubex/geoip/{surge,mihomo,egern,loon,qx,shadowrocket}/          260 类
 metacubex/geo-lite-geosite/, geo-lite-geoip/                         35 类
 sukkaw/{surge,mihomo}/{domainset,non_ip,ip}/
-sukkaw/{egern,loon,qx}/{domainset,non_ip,ip}/
+sukkaw/{egern,loon,qx,shadowrocket}/{domainset,non_ip,ip}/
 aethersailor/rule/                                    上游原样，只作对照
 aethersailor/rule-surge/                              .list 的 Surge 专用版
 aethersailor/rule-mihomo/                             mihomo 专用版（同名文件）
-custom/{surge,mihomo,egern,loon,qx}/
+custom/{surge,mihomo,egern,loon,qx,shadowrocket}/
 ```
 
 `surge/` 给 Surge 用，`mihomo/` 给 mihomo 用（geosite 用 `behavior: domain`，geoip 用 `ipcidr`，`mihomo-classical/` 用 `classical`）。
 
-### Egern / Loon / 圈 X
+### Egern / Loon / 圈 X / 小火箭
 
-这三个客户端的规则集由本项目从上游数据转换，MetaCubeX、Sukka、`custom/` 都有对应版本（Sukka 的 FAQ 明确说不会支持 Loon 和圈 X，所以只能在这里转）：
+这些客户端的规则集由本项目从上游数据转换，MetaCubeX、Sukka、`custom/` 都有对应版本（Sukka 的 FAQ 明确说不会支持 Loon 和圈 X，所以只能在这里转）：
 
 | 客户端 | 目录 | 文件 | 引用方式 |
 | --- | --- | --- | --- |
 | Egern | `egern/` | `.yaml`，按 `domain_suffix_set`、`ip_cidr_set` 等类型分组 | `rule_set` 的 `match` 写 URL |
 | Loon | `loon/` | `.list`，写法与 Surge 一致，IP 行自带 `no-resolve` | `[Remote Rule]` |
 | 圈 X | `qx/` | `.list`，小写类型加策略列（统一写 `proxy`） | `filter_remote`，**务必加 `force-policy`** |
+| 小火箭 | `shadowrocket/` | `.list`，IPv6 也写 `IP-CIDR`，端口写 `DST-PORT`，IP 行自带 `no-resolve` | `[Rule]` 里用 `RULE-SET` |
 
-三个客户端各有表达不了的规则，转换时跳过，文件头会写明跳过了几条、例子是什么：`PROCESS-NAME`、复合的 `AND` 等三个都没有；`DOMAIN-REGEX` 只有 Egern 有；圈 X 另外没有 `URL-REGEX` 和端口规则（`DEST-PORT`）。Loon 的 `DOMAIN-WILDCARD` 官方标注需要 Build 1008 以上。具体哪个客户端支持哪些类型，见 [`scripts/clients.py`](scripts/clients.py) 开头的对照表。
+各客户端都有表达不了的规则，转换时跳过，文件头会写明跳过了几条、例子是什么：`PROCESS-NAME`、复合的 `AND` 等一律不转；`DOMAIN-REGEX` 只有 Egern 有；圈 X 另外没有 `URL-REGEX` 和端口规则（`DEST-PORT`）。Loon 的 `DOMAIN-WILDCARD` 官方标注需要 Build 1008 以上。具体哪个客户端支持哪些类型，见 [`scripts/clients.py`](scripts/clients.py) 开头的对照表。
 
-这三份产物的类型与写法对照过各客户端的官方文档，校验只能保证语法合法、条数与源规则自洽。Surge 产物是用 `surge-cli --check` 实测过的，这三个客户端没有对应的命令行解析器，首次引用请先在客户端里确认规则数。圈 X 的 `no-resolve` 在官方示例里没有出现，沿用社区规则集的写法。
+这些产物的类型与写法对照过各客户端的官方文档（小火箭对照的是社区手册 [LOWERTOP/Shadowrocket](https://github.com/LOWERTOP/Shadowrocket)），校验只能保证语法合法、条数与源规则自洽。Surge 产物是用 `surge-cli --check` 实测过的，其他客户端没有对应的命令行解析器，首次引用请先在客户端里确认规则数。圈 X 的 `no-resolve` 在官方示例里没有出现，沿用社区规则集的写法。
+
+小火箭引用示例（域名在前，IP 在后）：
+
+```ini
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/shadowrocket/openai.list,PROXY
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geosite/shadowrocket/cn.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/metacubex/geoip/shadowrocket/cn.list,DIRECT
+FINAL,PROXY
+```
 
 Aethersailor 的 `rule-surge/Custom_Direct_Domain.list` 只含域名规则，
 `Custom_Direct_Classical_IP.list` 含 IP 与端口规则，供配置放在所有域名规则之后。

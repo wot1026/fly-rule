@@ -15,9 +15,9 @@ mihomo 会整表加载失败。
 Surge 侧产物逐行过 surge.line_problem()：类型白名单与 IP-CIDR / IP-CIDR6 的
 取值以 surge-cli --check 实测为准（scripts/surgecheck.py 可在装了 Surge 的
 Mac 上用真实解析器复核）。自产文件命中即失败。
-Egern / Loon / 圈 X 产物（clients.py）：每个文件语法合法、无重复、头部规则数与
+Egern / Loon / 圈 X / 小火箭产物（clients.py）：每个文件语法合法、无重复、头部规则数与
 实际条数一致；并按 Surge 产物重新推算应有的条数与文件，缺文件或条数不符即失败。
-这三个客户端没有像 Surge 那样用官方解析器实测过，这里只能保证自洽。
+这些客户端没有像 Surge 那样用官方解析器实测过，这里只能保证自洽。
 镜像里 domain 形态的 yaml 若含 mihomo 不支持的通配（如上游把 DOMAIN-KEYWORD
 写成 `*kw*`），或 .list / .conf 里有 Surge 会跳过的行，只告警不拦截：
 镜像必须与上游逐字节一致，修不了，但要让人看见。
@@ -88,7 +88,7 @@ def upstream_count(f: Path, kind: str) -> int:
 
 
 def check_client_files(root: Path, label: str) -> tuple[list[str], int]:
-    """root 下 egern / loon / qx 三个目录里的全部产物，逐个校验语法与条数。"""
+    """root 下各客户端目录里的全部产物，逐个校验语法与条数。"""
     errors: list[str] = []
     n = 0
     for client, (ext, _) in clients.CLIENTS.items():
@@ -107,7 +107,7 @@ def check_client_files(root: Path, label: str) -> tuple[list[str], int]:
 def check_client_set(
     root: Path, stem: str, rules: list[clients.Rule], label: str, sub: str = ""
 ) -> list[str]:
-    """一个规则集应有的三份客户端产物：该有的都在，条数与按源规则推算的一致。
+    """一个规则集应有的各客户端产物：该有的都在，条数与按源规则推算的一致。
 
     某客户端一条都转不出来时不该有文件（与 Surge 侧空规则集不发布一致）。
     """
@@ -204,7 +204,7 @@ def check_custom(dist: Path, require_mrs: bool = False) -> tuple[list[str], int]
 
     errors += check_mrs(cdir / "mihomo", require_mrs)
 
-    # Egern / Loon / 圈 X：以 Surge 产物为基准，推算应有的文件与条数
+    # Egern / Loon / 圈 X / 小火箭：以 Surge 产物为基准，推算应有的文件与条数
     for f in sorted((cdir / "surge").glob("*.conf")):
         rules = clients.parse_lines(rule_lines(f))
         errors += check_client_set(cdir, f.stem, rules, "custom")
@@ -612,7 +612,11 @@ def main() -> int:
     print(
         f"校验通过：{total_files} 个规则集 / {total_rules} 条规则，与上游逐条一致"
         + (f"；镜像 {mirrored} 个文件逐字节一致" if mirrored else "")
-        + (f"；Egern / Loon / 圈 X {client_files} 个文件自洽" if client_files else "")
+        + (
+            f"；Egern / Loon / 圈 X / 小火箭 {client_files} 个文件自洽"
+            if client_files
+            else ""
+        )
     )
     return 0
 

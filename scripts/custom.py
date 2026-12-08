@@ -17,8 +17,9 @@
     custom/mihomo/<name>-domain.mrs    同上，预编译二进制
     custom/mihomo/<name>-ip.yaml       behavior: ipcidr（仅 IP）
     custom/mihomo/<name>-ip.mrs        同上，预编译二进制
-    custom/{egern,loon,qx}/<name>[-domain|-ip].{yaml,list,list}
-                                       Egern / Loon / 圈 X，同样拆混合 / 域名 / IP
+    custom/{egern,loon,qx,shadowrocket}/<name>[-domain|-ip].{yaml,list,list,list}
+                                       Egern / Loon / 圈 X / 小火箭，同样拆混合 /
+                                       域名 / IP
                                        三份，格式与取舍见 clients.py
 
 两端都拆出 domain / ip 两份，原因不同：
@@ -226,8 +227,8 @@ def build(src_dir: Path, out_dir: Path) -> dict:
                 encoding="utf-8",
             )
 
-        # Egern / Loon / 圈 X：混合、仅域名、仅 IP 各一份。PROCESS-NAME 等
-        # 这三个客户端表达不了的类型由 clients.py 跳过并在头部注明。
+        # Egern / Loon / 圈 X / 小火箭：混合、仅域名、仅 IP 各一份。PROCESS-NAME 等
+        # 这些客户端表达不了的类型由 clients.py 跳过并在头部注明。
         crules = clients.normalize(rules)
         for suffix, subset in (
             ("", crules),
@@ -315,7 +316,7 @@ def main() -> int:
             print(f"    - {x}")
     if any(stats["client_skipped"].values()):
         detail = "，".join(f"{c} {n}" for c, n in stats["client_skipped"].items())
-        print(f"  Egern / Loon / 圈 X 表达不了而跳过的规则数: {detail}")
+        print(f"  Egern / Loon / 圈 X / 小火箭表达不了而跳过的规则数: {detail}")
     return 0
 
 

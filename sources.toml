@@ -11,7 +11,7 @@
 #   path    上游仓库内路径
 #   kind    domain | ip，决定 Surge 侧怎么转
 #   mirror  原样镜像的扩展名
-#   clients 是否另出 Egern / Loon / 圈 X 版本。domain / ip 数据集默认开启，
+#   clients 是否另出 Egern / Loon / 圈 X / 小火箭版本。domain / ip 数据集默认开启，
 #           设为 false 关闭；mirror 数据集默认关闭，设为 true 才转（目前只支持
 #           Sukka 那种 domainset / non_ip / ip 三目录的 Surge 成品）
 
@@ -64,7 +64,7 @@ name = "surge"
 path = "List"
 kind = "mirror"
 mirror_tree = true
-# 另外把成品转成 Egern / Loon / 圈 X（Sukka 不提供这三种），落到 sukkaw/<客户端>/
+# 另外把成品转成 Egern / Loon / 圈 X / 小火箭，落到 sukkaw/<客户端>/
 clients = true
 
 [[sources.datasets]]

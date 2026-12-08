@@ -381,7 +381,7 @@ def mirror_tree(src_dir: Path, out_dir: Path, exclude: list[str] | None = None) 
 
 
 def clients_tree(src_dir: Path, root: Path, label: str) -> dict:
-    """镜像成品里的 Surge 规则集 -> Egern / Loon / 圈 X。
+    """镜像成品里的 Surge 规则集 -> Egern / Loon / 圈 X / 小火箭。
 
     Sukka 的 Surge 成品按 domainset / non_ip / ip 分三个目录：domainset 是裸域名
     （DOMAIN-SET 语法），其余是 classical。产物落到 root/<客户端>/<子目录>/。
@@ -436,7 +436,7 @@ def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) ->
                 src_dir, dist / src["key"], f"{src['key']}@{rev} {ds['path']}"
             )
             print(
-                f"  {'egern/loon/qx':<18} 转换 {ct['files']} 个文件，"
+                f"  {'客户端':<18} 转换 {ct['files']} 个文件，"
                 f"跳过表达不了的 {ct['skipped']} 条"
             )
         if ds.get("surge_out"):

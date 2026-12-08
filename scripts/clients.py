@@ -1,4 +1,4 @@
-"""把规则转成 Egern / Loon / 圈 X（Quantumult X）三种客户端的规则集格式。
+"""把规则转成 Egern / Loon / 圈 X（Quantumult X）/ 小火箭（Shadowrocket）的规则集格式。
 
 输入是 (类型, 值) 列表，类型用 Surge / classical 的写法：
 
@@ -12,33 +12,38 @@
     egern/<n>.yaml   Egern 规则集（domain_suffix_set: 这种按类型分组的 YAML）
     loon/<n>.list    Loon 远程规则（写法与 Surge 基本一致，IP 行自带 no-resolve）
     qx/<n>.list      圈 X filter_remote（小写类型 + 策略列）
+    shadowrocket/<n>.list
+                     小火箭 RULE-SET（IPv6 也写 IP-CIDR，端口写 DST-PORT）
 
-三个客户端各有表达不了的规则，转换时跳过并在文件头注明数量，不会悄悄丢：
+各客户端都有表达不了的规则，转换时跳过并在文件头注明数量，不会悄悄丢：
 
-    规则类型          Egern   Loon   圈 X
-    DOMAIN-SUFFIX     ✓       ✓      ✓ (host-suffix)
-    DOMAIN-KEYWORD    ✓       ✓      ✓ (host-keyword)
-    DOMAIN-WILDCARD   ✓       ✓ (*)  ✓ (host-wildcard)
-    DOMAIN-REGEX      ✓       ✗      ✗
-    IP-CIDR / CIDR6   ✓       ✓      ✓
-    IP-ASN            ✓       ✓      ✓
-    GEOIP             ✓       ✓      ✓
-    DEST-PORT         ✓ (†)   ✓      ✗
-    USER-AGENT        ✓       ✓      ✓
-    URL-REGEX         ✓       ✓      ✗
-    PROCESS-NAME 等   ✗       ✗      ✗
+    规则类型          Egern   Loon   圈 X                小火箭
+    DOMAIN-SUFFIX     ✓       ✓      ✓ (host-suffix)     ✓
+    DOMAIN-KEYWORD    ✓       ✓      ✓ (host-keyword)    ✓
+    DOMAIN-WILDCARD   ✓       ✓ (*)  ✓ (host-wildcard)   ✓
+    DOMAIN-REGEX      ✓       ✗      ✗                   ✗
+    IP-CIDR / CIDR6   ✓       ✓      ✓                   ✓ (‡)
+    IP-ASN            ✓       ✓      ✓                   ✓
+    GEOIP             ✓       ✓      ✓                   ✓
+    DEST-PORT         ✓ (†)   ✓      ✗                   ✓ (§)
+    USER-AGENT        ✓       ✓      ✓                   ✓
+    URL-REGEX         ✓       ✓      ✗                   ✓
+    PROCESS-NAME 等   ✗       ✗      ✗                   ✗
 
 (*) Loon 官方把 DOMAIN-WILDCARD 标为 Build 1008+，更老的版本如何处理这一行
     官方没有说明。
 (†) Egern 的 dest_port_set 官方只写了单端口、区间和逗号混写，没有 >= 这类比较
     写法（Surge / Loon 有），带比较运算符的端口值在 Egern 里跳过。
+(‡) 小火箭手册里 IP-CIDR 同时匹配 IPv4 与 IPv6，没有列 IP-CIDR6，统一写 IP-CIDR。
+(§) 小火箭写作 DST-PORT，手册只给了单端口示例，其他写法跳过。
 
 类型白名单与键名对过官方文档：Egern 的规则页（规则集字段表）、Loon 的域名 / IP /
-HTTP / 端口规则页、圈 X 官方 sample.conf 的 [filter_local]。仍然没有像 Surge 那样
+HTTP / 端口规则页、圈 X 官方 sample.conf 的 [filter_local]；小火箭没有官方文档，
+对照的是社区手册 LOWERTOP/Shadowrocket 的「规则类型」一节。仍然没有像 Surge 那样
 用官方 CLI 实测，verify.py 只能保证语法与条数自洽。圈 X 的 no-resolve 在官方
 sample 里没有示例，沿用社区规则集的写法。
 
-IP 类规则（含 GEOIP）的 no-resolve：Loon / 圈 X 是逐行写在规则里的，这里一律
+IP 类规则（含 GEOIP）的 no-resolve：Loon / 圈 X / 小火箭是逐行写在规则里的，这里一律
 加上，避免规则集被放在域名规则之前时触发 DNS 解析；Egern 是规则集顶层的
 `no_resolve: true`，含 IP / ASN / GEOIP 时写入。
 """
@@ -97,6 +102,10 @@ QX_TYPE = {
     "GEOIP": "geoip",
     "USER-AGENT": "user-agent",
 }
+
+# 小火箭支持的类型与 Loon 相同，差别在写法（见 render_shadowrocket）
+SHADOWROCKET_TYPES = LOON_TYPES
+SHADOWROCKET_RENAME = {"IP-CIDR6": "IP-CIDR", "DEST-PORT": "DST-PORT"}
 
 IP_KINDS = {"IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"}
 
@@ -273,6 +282,28 @@ def render_qx(rules: list[Rule], title: str, label: str) -> tuple[str, int, list
     return head + "\n".join(lines) + "\n", len(lines), skipped
 
 
+def render_shadowrocket(
+    rules: list[Rule], title: str, label: str
+) -> tuple[str, int, list[Rule]]:
+    lines: list[str] = []
+    skipped: list[Rule] = []
+    for kind, value in rules:
+        if kind not in SHADOWROCKET_TYPES or (
+            kind == "DEST-PORT" and not value.isdigit()
+        ):
+            skipped.append((kind, value))
+            continue
+        line = f"{SHADOWROCKET_RENAME.get(kind, kind)},{value}"
+        lines.append(f"{line},no-resolve" if kind in IP_KINDS else line)
+    if not lines:
+        return "", 0, skipped
+    return (
+        _head(title, label, len(lines), skipped) + "\n".join(lines) + "\n",
+        len(lines),
+        skipped,
+    )
+
+
 Renderer = Callable[[list[Rule], str, str], tuple[str, int, list[Rule]]]
 
 # 客户端目录名 -> (扩展名, 渲染函数)
@@ -280,6 +311,7 @@ CLIENTS: dict[str, tuple[str, Renderer]] = {
     "egern": (".yaml", render_egern),
     "loon": (".list", render_loon),
     "qx": (".list", render_qx),
+    "shadowrocket": (".list", render_shadowrocket),
 }
 
 
@@ -292,7 +324,7 @@ def emit(  # noqa: PLR0913
     *,
     sub: str = "",
 ) -> dict[str, tuple[int, int]]:
-    """写出三个客户端的文件到 root/<client>/<sub>/<stem>.<ext>。
+    """写出各客户端的文件到 root/<client>/<sub>/<stem>.<ext>。
 
     返回 {客户端: (写出条数, 跳过条数)}。某客户端一条都转不出来就不写文件
     （与 Surge 侧「空规则集不发布」一致），条数记 0。
@@ -329,6 +361,12 @@ QX_LINE = re.compile(
     rf"|ip-asn,\s\d+,\s{QX_POLICY},\sno-resolve"
     rf"|geoip,\s[a-z]{{2}},\s{QX_POLICY},\sno-resolve)$"
 )
+SHADOWROCKET_LINE = re.compile(
+    rf"^(?:(?:DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|DOMAIN-WILDCARD|USER-AGENT|URL-REGEX),.+"
+    rf"|DST-PORT,\d+"
+    rf"|GEOIP,[A-Z]{{2}},no-resolve"
+    rf"|IP-CIDR,(?:{_V4}|{_V6}),no-resolve|IP-ASN,\d+,no-resolve)$"
+)
 EGERN_ITEM = re.compile(r"^  - '(?:[^']|'')*'$")
 EGERN_KEYLINE = re.compile(r"^(" + "|".join(EGERN_ORDER) + r"):$")
 
@@ -361,7 +399,9 @@ def check_file(path: Path, client: str) -> list[str]:
         if has_ip != ("\nno_resolve: true\n" in text):
             errors.append("no_resolve 与是否含 IP 规则不符")
     else:
-        rx = LOON_LINE if client == "loon" else QX_LINE
+        rx = {"loon": LOON_LINE, "qx": QX_LINE, "shadowrocket": SHADOWROCKET_LINE}[
+            client
+        ]
         lines = [ln for ln in text.splitlines() if ln and not ln.startswith("#")]
         bad = [ln for ln in lines if not rx.match(ln)]
         if bad:
