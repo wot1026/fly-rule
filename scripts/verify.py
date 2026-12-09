@@ -394,6 +394,119 @@ def check_behavior(f: Path, items: list[str]) -> list[str]:
     return []
 
 
+def check_surgeset(
+    src_dir: Path,
+    domainset_dir: Path | None,
+    base: Path,
+    label: str,
+    require_mrs: bool,
+) -> tuple[list[str], int, int, int]:
+    """surgeset 数据集（上游发 Surge classical 成品）。
+
+    返回 (错误, 规则集数, 规则数, 镜像文件数)。逐个上游 <名字>.txt 核对：
+    Surge .conf 语法合法、无重复、条数与上游去重后一致；四个客户端自洽；
+    mihomo yaml 的条目数与头部、Surge 侧一致，mrs 存在且魔数合法；
+    DOMAIN-SET 镜像与上游逐字节一致。
+    """
+    errors: list[str] = []
+    sets = rules_total = mirrored = 0
+    domain_sets: list[str] = []
+    ups = sorted(src_dir.glob("*.txt"))
+    if not ups:
+        return [f"{label}: 上游目录没有任何 .txt"], 0, 0, 0
+
+    for up in ups:
+        name = up.stem
+        conf = base / "surge" / f"{name}.conf"
+        if not conf.is_file():
+            errors.append(f"{label}/surge/{name}.conf 缺失")
+            continue
+        lines = rule_lines(conf)
+        sets += 1
+        rules_total += len(lines)
+        is_ip = bool(lines) and lines[0].startswith("IP-CIDR")
+        if not is_ip:
+            domain_sets.append(name)
+        rx = IP_RULE if is_ip else DOMAIN_RULE
+        if bad := [l for l in lines if not rx.match(l)]:
+            errors.append(
+                f"{label}/surge/{name}.conf 语法非法 {len(bad)} 行，例: {bad[0]!r}"
+            )
+        if bad := surge.problems(lines):
+            errors.append(
+                f"{label}/surge/{name}.conf 有 {len(bad)} 行 Surge 会跳过，例: {bad[0]}"
+            )
+        if len(set(lines)) != len(lines):
+            errors.append(
+                f"{label}/surge/{name}.conf 有 {len(lines) - len(set(lines))} 行重复"
+            )
+        want = len(
+            {
+                ln.strip()
+                for ln in up.read_text(encoding="utf-8", errors="ignore").splitlines()
+                if ln.strip() and not ln.strip().startswith("#")
+            }
+        )
+        if want != len(lines):
+            errors.append(
+                f"{label}/surge/{name}.conf 条数与上游不符："
+                f"上游 {want}，产物 {len(lines)}"
+            )
+        errors += check_client_set(base, name, clients.parse_lines(lines), label)
+
+        # mihomo：yaml 条目数 = 头部规则数 = Surge 条数；mrs 合法
+        y = base / "mihomo" / f"{name}.yaml"
+        if not y.is_file():
+            errors.append(f"{label}/mihomo/{name}.yaml 缺失")
+            continue
+        text = y.read_text(encoding="utf-8")
+        head, _, body = text.partition("payload:")
+        items = [ln for ln in body.splitlines() if ln.strip()]
+        m = re.search(r"^# 规则数: (\d+)$", head, re.M)
+        if len(items) != len(lines):
+            errors.append(
+                f"{label}/mihomo/{name}.yaml 条目 {len(items)} 与 Surge 侧 "
+                f"{len(lines)} 不一致（有规则在 mihomo 侧被丢）"
+            )
+        if not m or int(m.group(1)) != len(items):
+            errors.append(f"{label}/mihomo/{name}.yaml 头部规则数与实际条数不符")
+        want_beh = "ipcidr" if is_ip else "domain"
+        if f"behavior: {want_beh}，" not in head:
+            errors.append(f"{label}/mihomo/{name}.yaml 头部 behavior 应为 {want_beh}")
+        if is_ip and (
+            bad := [i for i in items if not PAYLOAD_IPCIDR.match(i.strip()[3:-1])]
+        ):
+            errors.append(
+                f"{label}/mihomo/{name}.yaml 有非 CIDR 条目，例: {bad[0].strip()}"
+            )
+        mrs = y.with_suffix(".mrs")
+        if not mrs.is_file():
+            if require_mrs:
+                errors.append(f"{label}/mihomo/{name}.mrs 缺失（yaml 有但 mrs 没生成）")
+        elif mrs.stat().st_size == 0:
+            errors.append(f"{label}/mihomo/{name}.mrs 为空")
+        elif mrs.read_bytes()[:4] != ZSTD_MAGIC:
+            errors.append(f"{label}/mihomo/{name}.mrs 不是合法 mrs（zstd 魔数不符）")
+
+    errs, _ = check_client_files(base, label)
+    errors += errs
+
+    if domainset_dir is not None:
+        mdir = base / "surge-domainset"
+        for name in domain_sets:
+            up = domainset_dir / f"{name}.txt"
+            f = mdir / f"{name}.txt"
+            if not up.is_file():
+                errors.append(f"{label}/surge-domainset/{name}.txt 上游已无此文件")
+            elif not f.is_file():
+                errors.append(f"{label}/surge-domainset/{name}.txt 缺失")
+            elif f.read_bytes() != up.read_bytes():
+                errors.append(f"{label}/surge-domainset/{name}.txt 与上游不一致")
+            else:
+                mirrored += 1
+    return errors, sets, rules_total, mirrored
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument(
@@ -504,6 +617,24 @@ def main() -> int:
                         continue
                     if not (base / rel).is_file():
                         errors.append(f"{label}/{rel} 上游有但产物缺失")
+                continue
+
+            if ds["kind"] == "surgeset":
+                errs, n_sets, n_rules, n_mirror = check_surgeset(
+                    src_dir,
+                    WORK / key / ds["domainset"] if ds.get("domainset") else None,
+                    base,
+                    label,
+                    a.require_mrs,
+                )
+                errors += errs
+                total_files += n_sets
+                total_rules += n_rules
+                mirrored += n_mirror
+                client_files += sum(
+                    len(list((base / c).glob(f"*{ext}")))
+                    for c, (ext, _) in clients.CLIENTS.items()
+                )
                 continue
 
             rx = DOMAIN_RULE if ds["kind"] == "domain" else IP_RULE

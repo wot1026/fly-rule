@@ -14,7 +14,7 @@ panic（不是返回错误），所以这里按文件名后缀分派，绝不把
 
 用法：
 
-    python3 scripts/mrs.py            # 编译 custom/mihomo 与 */rule-mihomo 下的产物
+    python3 scripts/mrs.py            # 编译 custom/mihomo 与各上游自产的 mihomo yaml
     python3 scripts/mrs.py --check    # 只检查 mihomo 是否可用
 
 找不到 mihomo 时默认跳过并提示（本地开发不必为此装二进制），CI 里用
@@ -24,6 +24,7 @@ panic（不是返回错误），所以这里按文件名后缀分派，绝不把
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -35,6 +36,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SUFFIX_BEHAVIOR = {"-domain": "domain", "-ip": "ipcidr"}
 # build.py 改写上游 yaml 时写在文件头的标记
 ADAPTED_MARK = "转换（mihomo 专用）"
+# build.py 自己生成的 mihomo yaml（surgeset，如 loyalsoldier）头部写明了 behavior，
+# 按它编译；镜像来的上游 yaml 没有这行，不会被碰
+BEHAVIOR_MARK = re.compile(r"^# mihomo 引用时须写 behavior: (domain|ipcidr)", re.M)
 
 
 def upstream_behavior(path: Path) -> str | None:
@@ -151,6 +155,18 @@ def main() -> int:
             errors.append(f"{src.relative_to(ROOT / 'dist')}: 无法判断 behavior")
             continue
         ok, why = convert(mihomo, src, behavior)
+        if ok:
+            made += 1
+        else:
+            errors.append(f"{src.relative_to(ROOT / 'dist')}: {why}")
+
+    # 自产的 mihomo yaml（surgeset）：头部带 behavior 标记的才编译
+    for src in sorted((ROOT / "dist").glob("*/*/mihomo/*.yaml")):
+        head = src.read_text(encoding="utf-8").split("payload:", 1)[0]
+        m = BEHAVIOR_MARK.search(head)
+        if not m:
+            continue
+        ok, why = convert(mihomo, src, m.group(1))
         if ok:
             made += 1
         else:

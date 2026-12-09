@@ -125,6 +125,7 @@ rules:
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GPL-3.0 | 转换 + 镜像 |
 | [SukkaW/ruleset.skk.moe](https://gitlab.com/SukkaW/ruleset.skk.moe)（GitLab 主源，[GitHub 镜像](https://github.com/SukkaLab/ruleset.skk.moe)备用） | AGPL-3.0 | 原样镜像 |
 | [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) | CC-BY-SA-4.0 | 镜像，并为两端各提供一份适配版 |
+| [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)（`release` 分支） | GPL-3.0 | 转换（上游只发 Surge 成品），`DOMAIN-SET` 原样镜像 |
 
 ## 产物
 
@@ -139,14 +140,62 @@ sukkaw/{egern,loon,qx,shadowrocket}/{domainset,non_ip,ip}/
 aethersailor/rule/                                    上游原样，只作对照
 aethersailor/rule-surge/                              .list 的 Surge 专用版
 aethersailor/rule-mihomo/                             mihomo 专用版（同名文件）
+loyalsoldier/rules/{surge,mihomo,egern,loon,qx,shadowrocket}/        12 个规则集
+loyalsoldier/rules/surge-domainset/                   10 个域名集的上游原样 DOMAIN-SET
 custom/{surge,mihomo,egern,loon,qx,shadowrocket}/
 ```
 
 `surge/` 给 Surge 用，`mihomo/` 给 mihomo 用（geosite 用 `behavior: domain`，geoip 用 `ipcidr`，`mihomo-classical/` 用 `classical`）。
 
+### Loyalsoldier
+
+[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) 按用途分类，不是 geosite 那种按服务分类，一共 12 个：
+
+| 名字 | 内容 | 类型 |
+| --- | --- | --- |
+| `direct` | 国内可直连的域名 | 域名 |
+| `proxy` | 需要代理的域名 | 域名 |
+| `reject` | 广告域名（约 21 万条，体积最大） | 域名 |
+| `gfw` / `greatfire` | GFWList、GreatFire | 域名 |
+| `apple` / `icloud` / `google` | Apple、iCloud、Google 在国内可直连的域名（`google` 上游标注「慎用」） | 域名 |
+| `private` | 私有网络、路由器管理域名 | 域名 |
+| `tld-not-cn` | 非中国大陆使用的顶级域名 | 域名 |
+| `cncidr` / `telegramcidr` | 中国大陆 IP、Telegram IP | IP |
+
+上游只发布 Surge 成品，其余客户端由本项目转换。每个规则集都有 Surge、mihomo（`.yaml` 与 `.mrs`）、Egern、Loon、圈 X、小火箭七种产物，路径是 `loyalsoldier/rules/<格式>/<名字>.<后缀>`。mihomo 的域名集用 `behavior: domain`，`cncidr` 与 `telegramcidr` 用 `ipcidr`；`direct.mrs` 约 0.5 MB，同名 `.yaml` 有 2.2 MB，优先用 `.mrs`。
+
+Surge 引用大表时优先用 `surge-domainset/` 里的 `DOMAIN-SET`（与上游逐字节一致，`.` 开头表示后缀匹配，不带点表示精确匹配），`surge/` 里是同内容的 `RULE-SET` 写法：
+
+```ini
+[Rule]
+DOMAIN-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/surge-domainset/reject.txt,REJECT
+DOMAIN-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/surge-domainset/direct.txt,DIRECT
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/surge/cncidr.conf,DIRECT,no-resolve
+```
+
+```yaml
+rule-providers:
+  ls-direct:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/mihomo/direct.mrs
+    path: ./provider/rule-set/ls-direct.mrs
+    interval: 86400
+  ls-cncidr:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/mihomo/cncidr.mrs
+    path: ./provider/rule-set/ls-cncidr.mrs
+    interval: 86400
+```
+
+这套数据和 MetaCubeX 的 `geosite/cn` 来源不同（后者的 `cn` 取自 blackmatrix7 的 ChinaMax），覆盖范围不完全一致，切换前建议先对比。`direct` 不是 `cn` 的同名替换，两者目前并存。
+
 ### Egern / Loon / 圈 X / 小火箭
 
-这些客户端的规则集由本项目从上游数据转换，MetaCubeX、Sukka、`custom/` 都有对应版本（Sukka 的 FAQ 明确说不会支持 Loon 和圈 X，所以只能在这里转）：
+这些客户端的规则集由本项目从上游数据转换，MetaCubeX、Sukka、Loyalsoldier、`custom/` 都有对应版本（Sukka 的 FAQ 明确说不会支持 Loon 和圈 X，所以只能在这里转）：
 
 | 客户端 | 目录 | 文件 | 引用方式 |
 | --- | --- | --- | --- |
@@ -290,6 +339,7 @@ Aethersailor 的原样镜像 `rule/` 里有两端都加载不了的条目，只�
 | MetaCubeX/meta-rules-dat | GPL-3.0 | 署名、保留协议、衍生作品以同协议开源 |
 | SukkaLab/ruleset.skk.moe | AGPL-3.0 | 同上，并且通过网络提供服务也要开源 |
 | Aethersailor/Custom_OpenClash_Rules | CC-BY-SA-4.0 | 署名、相同方式共享 |
+| Loyalsoldier/surge-rules | GPL-3.0 | 署名、保留协议、衍生作品以同协议开源 |
 
 例外：SukkaW 的 `sukkaw/surge/ip/china_ip.conf` 和 `sukkaw/mihomo/ip/china_ip.txt` 按作者声明使用 CC BY-SA 2.0，不适用 AGPL-3.0。
 

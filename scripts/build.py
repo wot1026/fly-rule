@@ -5,6 +5,8 @@
 
     release/<上游>/<数据集>/surge/*.conf       我们转换的 Surge 规则
     release/<上游>/<数据集>/mihomo/*.mrs|…     上游格式原样镜像
+    release/loyalsoldier/<数据集>/…            上游只发 Surge 成品，自己转出各端
+                                               （含 mihomo 的 yaml + mrs）
     release/custom/*.conf                      自定义规则
 
 域名侧（kind: domain）优先读上游 classical/ 目录（带规则类型的完整版）：
@@ -205,6 +207,167 @@ def convert_ip(text: str) -> tuple[list[str], list[str]]:
             seen.add(rule)
             rules.append(rule)
     return rules, bad
+
+
+def convert_ip_classical(text: str) -> tuple[list[str], list[str]]:
+    """classical 的 IP-CIDR / IP-CIDR6 行 -> Surge。返回 (规则, 无法转换的行)。"""
+    values, bad = [], []
+    for raw in text.splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        kind, _, value = line.partition(",")
+        if kind in ("IP-CIDR", "IP-CIDR6") and value:
+            values.append(value)
+        else:
+            bad.append(line)
+    rules, bad_values = convert_ip("\n".join(values))
+    return rules, bad + bad_values
+
+
+def surgeset_kind(name: str, text: str) -> str:
+    """按内容判断 surgeset 的一个规则集是 domain 还是 ip。
+
+    上游每个文件只有一种形态，mihomo 也只能按单一 behavior 编译。出现别的规则
+    类型（DOMAIN-KEYWORD、域名与 IP 混写……）说明上游改了形态，直接停下构建，
+    不悄悄丢规则。
+    """
+    kinds = {
+        ln.split(",", 1)[0]
+        for raw in text.splitlines()
+        if (ln := raw.split("#", 1)[0].strip())
+    }
+    if kinds and kinds <= {"DOMAIN", "DOMAIN-SUFFIX"}:
+        return "domain"
+    if kinds and kinds <= {"IP-CIDR", "IP-CIDR6"}:
+        return "ip"
+    sys.exit(f"surgeset {name}: 上游形态变了（规则类型 {sorted(kinds) or '为空'}）")
+
+
+def mihomo_payload(kind: str, rules: list[str]) -> tuple[list[str], int]:
+    """Surge 规则 -> mihomo domain / ipcidr 的 payload。返回 (条目, 跳过数)。"""
+    items: list[str] = []
+    skipped = 0
+    for rule in rules:
+        k, _, v = rule.partition(",")
+        item = custom.to_domain_value(k, v) if kind == "domain" else v
+        if item is None:
+            skipped += 1
+        else:
+            items.append(item)
+    return items, skipped
+
+
+def build_surgeset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) -> dict:
+    """上游发布的是 Surge classical 成品（每个文件一个规则集）。
+
+    产物：Surge 的 .conf、Egern / Loon / 圈 X / 小火箭，以及 mihomo 的 yaml + mrs
+    （domain 与 ipcidr 两种 behavior，由 mrs.py 编译）。domain 规则集另外原样镜像
+    上游的 DOMAIN-SET 版（`domainset` 指向的目录），大表用它比 RULE-SET 轻。
+    """
+    src_dir = WORK / src["key"] / ds["path"]
+    base = dist / src["key"] / ds["name"]
+    out_dir = base / "surge"
+    mih_dir = base / "mihomo"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    mih_dir.mkdir(parents=True, exist_ok=True)
+
+    rulesets, empty, bad_total = [], [], 0
+    domain_sets: list[str] = []
+    client_total = dict.fromkeys(clients.CLIENTS, 0)
+    client_skipped = dict.fromkeys(clients.CLIENTS, 0)
+
+    for f in sorted(src_dir.glob("*.txt")):
+        name = f.stem
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        kind = surgeset_kind(name, text)
+        upstream = f"{ds['path']}/{f.name}"
+        if kind == "domain":
+            rules, bad, _ = convert_domain_classical(text)
+            domain_sets.append(name)
+        else:
+            rules, bad = convert_ip_classical(text)
+        bad_total += len(bad)
+        if not rules:
+            empty.append(name)
+            continue
+        header = (
+            f"# {name}\n"
+            f"# 由 fly-rule 自 {src['key']}@{rev} 转换，请勿手工编辑\n"
+            f"# 上游: {upstream} | 规则数: {len(rules)}\n"
+        )
+        if bad:
+            header += f"# 跳过无法转换的 {len(bad)} 行，例: {bad[0]!r}\n"
+        (out_dir / f"{name}.conf").write_text(
+            header + "\n".join(rules) + "\n", encoding="utf-8"
+        )
+        for client, (written, skipped) in clients.emit(
+            clients.parse_lines(rules),
+            base,
+            name,
+            name,
+            f"{src['key']}@{rev} {upstream}",
+        ).items():
+            client_total[client] += written
+            client_skipped[client] += skipped
+
+        behavior = "domain" if kind == "domain" else "ipcidr"
+        items, skipped = mihomo_payload(kind, rules)
+        (mih_dir / f"{name}.yaml").write_text(
+            custom.yaml_payload(
+                items,
+                f"# {name}\n"
+                f"# 由 fly-rule 自 {src['key']}@{rev} 转换，请勿手工编辑\n"
+                f"# 规则数: {len(items)}\n"
+                f"# mihomo 引用时须写 behavior: {behavior}，写错会整表静默丢弃\n",
+            ),
+            encoding="utf-8",
+        )
+        rulesets.append(
+            {
+                "category": name,
+                "rules": len(rules),
+                "skipped": len(bad),
+                "regex_skipped": 0,
+                "mihomo_skipped": skipped,
+            }
+        )
+
+    mirror = {}
+    if not no_mirror and ds.get("domainset"):
+        dset_dir = WORK / src["key"] / ds["domainset"]
+        dout = base / "surge-domainset"
+        dout.mkdir(parents=True, exist_ok=True)
+        for name in domain_sets:
+            up = dset_dir / f"{name}.txt"
+            if up.is_file():
+                shutil.copy2(up, dout / up.name)
+        mirror["surge-domainset"] = len(list(dout.glob("*.txt")))
+
+    total = sum(r["rules"] for r in rulesets)
+    print(
+        f"  {ds['name']:<18} {len(rulesets):>5} 个规则集 / {total:>7} 条"
+        + (f"，镜像 {sum(mirror.values())} 个文件" if mirror else "")
+    )
+    print(
+        "  "
+        + " ".join(
+            f"{c}: {client_total[c]} 条（跳过 {client_skipped[c]}）"
+            for c in clients.CLIENTS
+        )
+    )
+    return {
+        "dataset": ds["name"],
+        "path": ds["path"],
+        "kind": ds["kind"],
+        "categories": len(rulesets),
+        "total_rules": total,
+        "skipped_lines": bad_total,
+        "regex_skipped": 0,
+        "empty_categories": empty,
+        "mirrored": mirror,
+        "rulesets": rulesets,
+    }
 
 
 WILDCARD_KEYWORD = re.compile(r"^\*([^*]+)\*$")
@@ -485,6 +648,9 @@ def build_dataset(src: dict, ds: dict, rev: str, dist: Path, no_mirror: bool) ->
             "mirrored": {"files": n},
             "rulesets": [],
         }
+
+    if ds["kind"] == "surgeset":
+        return build_surgeset(src, ds, rev, dist, no_mirror)
 
     out_dir = base / "surge"
     out_dir.mkdir(parents=True, exist_ok=True)

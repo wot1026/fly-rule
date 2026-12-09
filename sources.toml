@@ -94,3 +94,23 @@ surge_out = "rule-surge"
 # 另出 mihomo 专用版，把关键字按 MetaCubeX geosite 已收录的域名展开。
 mihomo_out = "rule-mihomo"
 keyword_index = "metacubex/geo/geosite/classical"
+
+# Loyalsoldier 只发布 Surge 的成品（release 分支，数据来自 v2ray-rules-dat 与
+# v2fly/domain-list-community），没有 Egern / Loon / 圈 X / 小火箭 / mihomo 的
+# 格式，所以由这里自己转：每个规则集产出 Surge .conf、四个客户端各一份，以及
+# mihomo 的 yaml + mrs。clash-rules 与它同源同内容，不单独同步。
+#
+# kind = "surgeset"：path 下每个 <名字>.txt 是一个 classical 规则集，要么全是
+#   DOMAIN / DOMAIN-SUFFIX，要么全是 IP-CIDR / IP-CIDR6（别的形态会让构建失败）。
+# domainset：上游仓库根目录里同名的 DOMAIN-SET 版，domain 规则集原样镜像到
+#   surge-domainset/，Surge 引用大表时用它。
+[[sources]]
+key = "loyalsoldier"
+repo = "https://github.com/Loyalsoldier/surge-rules.git"
+branch = "release"
+
+[[sources.datasets]]
+name = "rules"
+path = "ruleset"
+kind = "surgeset"
+domainset = "."

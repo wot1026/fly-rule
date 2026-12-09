@@ -6,9 +6,9 @@ mihomo 遇到解析不了的条目只打一行 warning 就跳过，整表照常�
 静态校验只能覆盖已知的坑，这里直接问内核：起一个只挂规则集的 mihomo，
 从 /providers/rules 读 ruleCount，少于文件去重条数就是被丢了。
 
-查的范围：custom/mihomo 与 aethersailor/rule-mihomo（自产，丢条即失败），
-sukkaw/mihomo（镜像，丢条只告警）。metacubex 的 mihomo 产物由上游用
-mihomo 自己生成，不在此列。
+查的范围：custom/mihomo、aethersailor/rule-mihomo 与 loyalsoldier/*/mihomo
+（自产，丢条即失败），sukkaw/mihomo（镜像，丢条只告警）。metacubex 的 mihomo
+产物由上游用 mihomo 自己生成，不在此列。
 
     python3 scripts/loadcheck.py                  # 全部
     python3 scripts/loadcheck.py --only-custom    # 只查 custom/
@@ -82,6 +82,8 @@ def targets(only_custom: bool) -> list[tuple[Path, bool]]:
             for f in sorted((DIST / "aethersailor" / "rule-mihomo").rglob("*"))
         ]
         out += [(f, False) for f in sorted((DIST / "sukkaw" / "mihomo").rglob("*"))]
+        # Loyalsoldier 的 mihomo 产物是我们自己转的（surgeset），丢条即失败
+        out += [(f, True) for f in sorted((DIST / "loyalsoldier").glob("*/mihomo/*"))]
     return [(f, own) for f, own in out if f.is_file() and f.suffix in FORMAT]
 
 

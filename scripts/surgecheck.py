@@ -9,7 +9,7 @@ surge_line_problem() 是按 surge-cli --check 实测结果写的白名单，Surg
     python3 scripts/surgecheck.py
 
 CI 跑不了（Surge 只有 macOS 应用），改了转换逻辑或 Surge 升级后在本地跑一次。
-自产文件（metacubex/*/surge、custom/surge、aethersailor/rule-surge）有问题
+自产文件（metacubex/*/surge、loyalsoldier/*/surge、custom/surge、aethersailor/rule-surge）有问题
 返回非零；镜像只列出来。
 """
 
@@ -34,13 +34,17 @@ def surge_files() -> tuple[list[Path], list[Path]]:
     """(RULE-SET 文件, DOMAIN-SET 文件)。"""
     rule = [
         *DIST.glob("metacubex/*/surge/*.conf"),
+        *DIST.glob("loyalsoldier/*/surge/*.conf"),
         *DIST.glob("custom/surge/*.conf"),
         *DIST.glob("sukkaw/surge/non_ip/*.conf"),
         *DIST.glob("sukkaw/surge/ip/*.conf"),
         # Aethersailor 的镜像 .list 按 mihomo 写法，Surge 引用的是转换后的 rule-surge/
         *DIST.glob("aethersailor/rule-surge/**/*.list"),
     ]
-    domainset = list(DIST.glob("sukkaw/surge/domainset/*.conf"))
+    domainset = [
+        *DIST.glob("sukkaw/surge/domainset/*.conf"),
+        *DIST.glob("loyalsoldier/*/surge-domainset/*.txt"),
+    ]
     return sorted(rule), sorted(domainset)
 
 
@@ -113,7 +117,7 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         bad = check(rules, Path(tmp) / "check.conf")
 
-    own = ("metacubex/", "custom/", "aethersailor/rule-surge/")
+    own = ("metacubex/", "loyalsoldier/", "custom/", "aethersailor/rule-surge/")
     failed = False
     for line in bad:
         files = sorted(src[line])

@@ -133,6 +133,7 @@ For `custom/`, see [`custom/README.md`](custom/README.md) (Chinese).
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GPL-3.0 | converted + mirrored |
 | [SukkaW/ruleset.skk.moe](https://gitlab.com/SukkaW/ruleset.skk.moe) (GitLab primary; [GitHub mirror](https://github.com/SukkaLab/ruleset.skk.moe) as fallback) | AGPL-3.0 | mirrored as-is |
 | [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) | CC-BY-SA-4.0 | mirrored + an adapted copy for each client |
+| [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) (`release` branch) | GPL-3.0 | converted (upstream only ships Surge), `DOMAIN-SET` mirrored as-is |
 
 ## Outputs
 
@@ -146,8 +147,41 @@ sukkaw/{surge,mihomo}/{domainset,non_ip,ip}/
 aethersailor/rule/                                    upstream as-is, reference only
 aethersailor/rule-surge/                              Surge-specific build of the .list files
 aethersailor/rule-mihomo/                             mihomo-specific build (same file names)
+loyalsoldier/rules/{surge,mihomo,egern,loon,qx,shadowrocket}/        12 rule sets
+loyalsoldier/rules/surge-domainset/                   upstream DOMAIN-SET for the 10 domain sets, as-is
 custom/{surge,mihomo}/
 ```
+
+### Loyalsoldier
+
+[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) is
+organised by purpose rather than by service like geosite. It has 12 sets:
+`direct` (domains reachable directly from mainland China), `proxy`, `reject`
+(ads, about 210k entries, the largest), `gfw`, `greatfire`, `apple`, `icloud`,
+`google` (marked "use with caution" upstream), `private`, `tld-not-cn`, and the
+two IP sets `cncidr` and `telegramcidr`.
+
+Upstream only publishes Surge files; this project converts the rest. Every set
+has Surge, mihomo (`.yaml` and `.mrs`), Egern, Loon, Quantumult X and
+Shadowrocket outputs at `loyalsoldier/rules/<format>/<name>.<ext>`. In mihomo,
+domain sets use `behavior: domain`, and `cncidr` / `telegramcidr` use `ipcidr`.
+`direct.mrs` is about 0.5 MB against 2.2 MB for the `.yaml`, so prefer `.mrs`.
+
+For large Surge lists use the `DOMAIN-SET` files in `surge-domainset/`
+(byte-identical to upstream: a leading `.` means suffix match, no dot means
+exact match); `surge/` has the same content as `RULE-SET`.
+
+```ini
+[Rule]
+DOMAIN-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/surge-domainset/reject.txt,REJECT
+DOMAIN-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/surge-domainset/direct.txt,DIRECT
+RULE-SET,https://raw.githubusercontent.com/wot1026/fly-rule/release/loyalsoldier/rules/surge/cncidr.conf,DIRECT,no-resolve
+```
+
+This data comes from a different source than MetaCubeX's `geosite/cn` (whose
+`cn` is taken from blackmatrix7's ChinaMax), so coverage is not identical;
+compare them before switching. `direct` is not a drop-in replacement for `cn`,
+and the two currently coexist.
 
 `surge/` is for Surge and `mihomo/` for mihomo (geosite uses `behavior: domain`,
 geoip uses `ipcidr`, `mihomo-classical/` uses `classical`).
@@ -333,6 +367,7 @@ records the source repository and upstream commit.
 | MetaCubeX/meta-rules-dat | GPL-3.0 | attribution, keep the license, derivatives open-sourced under the same license |
 | SukkaLab/ruleset.skk.moe | AGPL-3.0 | same as above, and providing it as a network service also requires releasing source |
 | Aethersailor/Custom_OpenClash_Rules | CC-BY-SA-4.0 | attribution, share-alike |
+| Loyalsoldier/surge-rules | GPL-3.0 | attribution, keep the license, derivatives open-sourced under the same license |
 
 Exception: SukkaW's `sukkaw/surge/ip/china_ip.conf` and
 `sukkaw/mihomo/ip/china_ip.txt` are licensed CC BY-SA 2.0 per their
