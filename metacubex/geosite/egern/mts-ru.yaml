@@ -1,0 +1,19 @@
+# mts-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mts-ru.list 转换，请勿手工编辑
+# 规则数: 15
+domain_suffix_set:
+  - 'mts-ws.net'
+  - 'mts.ru'
+  - 'mymts.ru'
+  - 'mgts.ru'
+  - 'spd-mgts.ru'
+  - 'dbo-dengi.online'
+  - 'mtsbank.ru'
+  - 'mtsdengi.ru'
+  - 'tvoyodbo.online'
+  - 'kion.ru'
+  - 'mtsmedia.ru'
+  - 'on-media.ru'
+  - 'mts-link.ru'
+  - 'a.mts.ru'
+  - 'obs.mts.ru'

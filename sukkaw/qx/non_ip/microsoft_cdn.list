@@ -1,0 +1,53 @@
+# non_ip/microsoft_cdn
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 48
+# 跳过该客户端表达不了的 2 条（URL-REGEX），例: URL-REGEX,^http://www\.microsoft\.com/pki/
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, sdx.microsoft.com, proxy
+host, res.cdn.office.net, proxy
+host, res-1.cdn.office.net, proxy
+host, res-2.cdn.office.net, proxy
+host-suffix, b.c2r.ts.cdn.office.net, proxy
+host-suffix, ctldl.windowsupdate.com, proxy
+host-suffix, f.c2r.ts.cdn.office.net, proxy
+host-suffix, officecdn.microsoft.com, proxy
+host-suffix, storeedge.microsoft.com, proxy
+host-suffix, download.windowsupdate.com, proxy
+host-suffix, dl.delivery.mp.microsoft.com, proxy
+host, res-h3.public.cdn.office.net, proxy
+host, statics.teams.cdn.office.net, proxy
+host-suffix, vz.download.prss.microsoft.com, proxy
+host-suffix, lex.download.prss.microsoft.com, proxy
+host-suffix, mbs.download.prss.microsoft.com, proxy
+host-suffix, rsm.download.prss.microsoft.com, proxy
+host-suffix, myvs.download.prss.microsoft.com, proxy
+host-suffix, volic.download.prss.microsoft.com, proxy
+host-suffix, lexuat.download.prss.microsoft.com, proxy
+host-suffix, oemsoc.download.prss.microsoft.com, proxy
+host-suffix, vscode.download.prss.microsoft.com, proxy
+host-suffix, windbg.download.prss.microsoft.com, proxy
+host-suffix, download.visualstudio.microsoft.com, proxy
+host-suffix, cbdstest.download.prss.microsoft.com, proxy
+host-suffix, software.download.prss.microsoft.com, proxy
+host-suffix, surface.downloads.prss.microsoft.com, proxy
+host-suffix, vlportal.download.prss.microsoft.com, proxy
+host-suffix, itacademy.download.prss.microsoft.com, proxy
+host-suffix, msproduct.download.prss.microsoft.com, proxy
+host-suffix, oemsocuat.download.prss.microsoft.com, proxy
+host-suffix, officemkt.download.prss.microsoft.com, proxy
+host-suffix, osrelease.download.prss.microsoft.com, proxy
+host-suffix, dreamspark.download.prss.microsoft.com, proxy
+host-suffix, msdprod-ad.download.prss.microsoft.com, proxy
+host-suffix, collaborate.download.prss.microsoft.com, proxy
+host-suffix, mpnbenefits.download.prss.microsoft.com, proxy
+host-suffix, azuremigrate.download.prss.microsoft.com, proxy
+host-suffix, itacademyuat.download.prss.microsoft.com, proxy
+host-suffix, officemktuat.download.prss.microsoft.com, proxy
+host-suffix, azurestackhub.download.prss.microsoft.com, proxy
+host-suffix, dreamsparkuat.download.prss.microsoft.com, proxy
+host-suffix, mpnbenefitsrtl.download.prss.microsoft.com, proxy
+host-suffix, azuremigratetest.download.prss.microsoft.com, proxy
+host-suffix, azurestackhubuat.download.prss.microsoft.com, proxy
+host-suffix, mpnbenefitsrtluat.download.prss.microsoft.com, proxy
+host-suffix, storecorefulfillment.download.prss.microsoft.com, proxy

@@ -1,0 +1,17 @@
+# meitu
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/meitu.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'meitu.com'
+  - 'meitudata.com'
+  - 'designkit.cn'
+  - 'kaipai.com'
+  - 'meipai.com'
+  - 'meituxiuxiu.com'
+  - 'meiyan.com'
+  - 'miraclevision.com'
+  - 'roboneo.com'
+  - 'whee.com'
+  - 'wink.cn'
+  - 'zcool.com.cn'
+  - 'meitustat.com'

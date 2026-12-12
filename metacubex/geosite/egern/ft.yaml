@@ -1,0 +1,26 @@
+# ft
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ft.list 转换，请勿手工编辑
+# 规则数: 22
+domain_suffix_set:
+  - 'gisplanning.com'
+  - 'globalriskregulator.com'
+  - 'exec-appointments.com'
+  - 'fdiintelligence.com'
+  - 'financialadvisoriq.com'
+  - 'ft.com'
+  - 'ftadviser.com'
+  - 'ftchinese.com'
+  - 'ftiecla.com'
+  - 'ignites.com'
+  - 'excedo.com'
+  - 'agendaweek.com'
+  - 'fundfire.com'
+  - 'ignitesasia.com'
+  - 'igniteseurope.com'
+  - 'thenextweb.com'
+  - 'mandatewire.com'
+  - 'pensions-expert.com'
+  - 'pwmnet.com'
+  - 'thebanker.com'
+  - 'thebankerdatabase.com'
+  - 'investorschronicle.co.uk'

@@ -1,0 +1,16 @@
+# trae
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/trae.list 转换，请勿手工编辑
+# 规则数: 12
+domain_suffix_set:
+  - 'doudou.com'
+  - 'marscode.cn'
+  - 'mcbaas.work'
+  - 'mcdemo.show'
+  - 'mchost.guru'
+  - 'mcprev.cn'
+  - 'tcwqqdy.guru'
+  - 'trae.cn'
+  - 'trae.guru'
+  - 'yoma.cn'
+  - 'marscode.com.cn'
+  - 'trae.com.cn'

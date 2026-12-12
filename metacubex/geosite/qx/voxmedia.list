@@ -1,0 +1,20 @@
+# voxmedia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/voxmedia.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cstatic.net, proxy
+host-suffix, curbed.com, proxy
+host-suffix, eater.com, proxy
+host-suffix, funnyordie.com, proxy
+host-suffix, meridian.net, proxy
+host-suffix, polygon.com, proxy
+host-suffix, racked.com, proxy
+host-suffix, recode.net, proxy
+host-suffix, sbnation.com, proxy
+host-suffix, theverge.com, proxy
+host-suffix, vox-cdn.com, proxy
+host-suffix, vox.com, proxy
+host-suffix, voxcreative.com, proxy
+host-suffix, voxfieldguide.com, proxy
+host-suffix, voxmedia.com, proxy
+host-suffix, voxops.net, proxy

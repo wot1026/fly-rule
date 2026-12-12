@@ -1,0 +1,19 @@
+# mts-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mts-ru.list 转换，请勿手工编辑
+# 规则数: 15
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, mts-ws.net, proxy
+host-suffix, mts.ru, proxy
+host-suffix, mymts.ru, proxy
+host-suffix, mgts.ru, proxy
+host-suffix, spd-mgts.ru, proxy
+host-suffix, dbo-dengi.online, proxy
+host-suffix, mtsbank.ru, proxy
+host-suffix, mtsdengi.ru, proxy
+host-suffix, tvoyodbo.online, proxy
+host-suffix, kion.ru, proxy
+host-suffix, mtsmedia.ru, proxy
+host-suffix, on-media.ru, proxy
+host-suffix, mts-link.ru, proxy
+host-suffix, a.mts.ru, proxy
+host-suffix, obs.mts.ru, proxy

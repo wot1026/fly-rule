@@ -1,0 +1,17 @@
+# hkt
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hkt.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'hkt'
+  - 'hkt.com'
+  - 'esmarthealth.com'
+  - 'hkcsl.com'
+  - 'hkt-enterprise.com'
+  - 'hkt-eye.com'
+  - 'hkteducation.com'
+  - 'hktpremier.com'
+  - 'hktshop.com'
+  - 'netvigator.com'
+  - 'uhub.com'
+  - '1010.com.hk'
+  - 'theclub.com.hk'

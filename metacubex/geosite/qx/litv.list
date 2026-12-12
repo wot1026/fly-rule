@@ -1,0 +1,15 @@
+# litv
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/litv.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, ntdfreemobile-tgc.cdn.hinet.net, proxy
+host, ntdfreepc-tgc.cdn.hinet.net, proxy
+host, ntdfreetv-tgc.cdn.hinet.net, proxy
+host, ntdfreevcpc-tgc.cdn.hinet.net, proxy
+host, ntdofifreemobile-tgc.cdn.hinet.net, proxy
+host, ntdofifreepc-tgc.cdn.hinet.net, proxy
+host, ntdofifreetv-tgc.cdn.hinet.net, proxy
+host, ntdofifreevcpc-tgc.cdn.hinet.net, proxy
+host-suffix, litv.tv, proxy
+host-suffix, ofiii.com, proxy
+host-suffix, litvfreepc.akamaized.net, proxy

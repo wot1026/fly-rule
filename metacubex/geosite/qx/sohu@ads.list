@@ -1,0 +1,20 @@
+# sohu@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/sohu@ads.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, adnet.sohu.com, proxy
+host-suffix, ads.sohu.com, proxy
+host-suffix, adv-sv-show.focus.cn, proxy
+host-suffix, adv-sv-stat.focus.cn, proxy
+host-suffix, assp.sohu.com, proxy
+host-suffix, bdu.focus.cn, proxy
+host-suffix, fpb.sohu.com, proxy
+host-suffix, imp.go.sohu.com, proxy
+host-suffix, m.aty.sohu.com, proxy
+host-suffix, p.aty.sohu.com, proxy
+host-suffix, pv.hd.sohu.com, proxy
+host-suffix, pv.sohu.com, proxy
+host-suffix, qpb.sohu.com, proxy
+host-suffix, qpb1.sohu.com, proxy
+host-suffix, reke.at.sohu.com, proxy
+host-suffix, track.sohu.com, proxy

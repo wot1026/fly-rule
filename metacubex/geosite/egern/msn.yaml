@@ -1,0 +1,25 @@
+# msn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/msn.list 转换，请勿手工编辑
+# 规则数: 21
+domain_suffix_set:
+  - 'microsoftnews.cc'
+  - 'microsoftnews.com'
+  - 'microsoftnews.net'
+  - 'microsoftnews.org'
+  - 'microsoftnewsforkids.com'
+  - 'microsoftnewsforkids.net'
+  - 'microsoftnewsforkids.org'
+  - 'microsoftnewskids.com'
+  - 'microsoftnewskids.net'
+  - 'microsoftnewskids.org'
+  - 'msn.com'
+  - 'msnewskids.com'
+  - 'msnewskids.net'
+  - 'msnewskids.org'
+  - 'msnkids.com'
+  - 'microsoftstart.com'
+  - 'start.com'
+  - 'microsoftnews.cn'
+  - 'msn.cn'
+  - 'browser.events.data.msn.cn'
+  - 'browser.events.data.msn.com'

@@ -1,0 +1,8 @@
+# 54647
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/54647.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 54647.global, proxy
+host-suffix, 54647.io, proxy
+host-suffix, 54647.online, proxy
+host-suffix, 54647.org, proxy

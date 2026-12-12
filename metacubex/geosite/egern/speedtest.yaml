@@ -1,0 +1,27 @@
+# speedtest
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/speedtest.list 转换，请勿手工编辑
+# 规则数: 21
+domain_set:
+  - 'www.speedtest.net.cdn.cloudflare.net'
+domain_suffix_set:
+  - 'cdnst.net'
+  - 'cellmaps.com'
+  - 'ekahau.cloud'
+  - 'ekahau.com'
+  - 'ookla.com'
+  - 'ooklaserver.net'
+  - 'pingtest.net'
+  - 'speedtest.app'
+  - 'speedtest.cc'
+  - 'speedtest.co'
+  - 'speedtest.ee'
+  - 'speedtest.in'
+  - 'speedtest.me'
+  - 'speedtest.net'
+  - 'speedtest.ng'
+  - 'speedtest.tv'
+  - 'speedtestcustom.com'
+  - 'webtest.net'
+  - 'ookla-speedtest-central.hgconair.hgc.com.hk'
+domain_regex_set:
+  - '^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$'

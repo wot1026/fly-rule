@@ -1,0 +1,23 @@
+# dmm
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dmm.list 转换，请勿手工编辑
+# 规则数: 18
+domain_set:
+  - 'api-p.videomarket.jp'
+domain_suffix_set:
+  - 'dmm.com'
+  - 'dmm-extension.com'
+  - 'dmmapis.com'
+  - 'dmmrex.com'
+  - 'fanza.jp'
+  - 'dmm.co.jp'
+  - 'ad.games.dmm.com'
+  - 'bluekai.com'
+  - 'fout.jp'
+  - 'gmossp-sp.jp'
+  - 'i-mobile.co.jp'
+  - 'im-apps.net'
+  - 'impact-ad.jp'
+  - 'ladsp.com'
+  - 'microad.co.jp'
+  - 'microad.jp'
+  - 'socdm.com'

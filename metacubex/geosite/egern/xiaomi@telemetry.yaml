@@ -1,0 +1,12 @@
+# xiaomi@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xiaomi@telemetry.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'data.mistat.india.xiaomi.com'
+  - 'data.mistat.intl.xiaomi.com'
+  - 'data.mistat.rus.xiaomi.com'
+  - 'data.mistat.xiaomi.com'
+  - 'logupdate.avlyun.sec.miui.com'
+  - 'sentry.d.mi.com'
+  - 'sentry.d.xiaomi.net'
+  - 'stats.music.xiaomi.com'

@@ -1,0 +1,10 @@
+# yunlaopo
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yunlaopo.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, doure.net, proxy
+host-suffix, kuaipa.net, proxy
+host-suffix, miaopa.net, proxy
+host-suffix, yunlaopo.cc, proxy
+host-suffix, yunlaopo.com, proxy
+host-suffix, yunlaopo.net, proxy

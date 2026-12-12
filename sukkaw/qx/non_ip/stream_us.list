@@ -1,0 +1,57 @@
+# non_ip/stream_us
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 52
+# 跳过该客户端表达不了的 1 条（PROCESS-NAME），例: PROCESS-NAME,com.hulu.plus
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, fox.com, proxy
+host-suffix, hulu.jp, proxy
+host-suffix, hulu.tv, proxy
+host-suffix, hulu.us, proxy
+host-suffix, sho.com, proxy
+host, tubi.tv, proxy
+host-suffix, cbsi.com, proxy
+host-suffix, hulu.com, proxy
+host-suffix, pluto.tv, proxy
+host, vudu.com, proxy
+host-suffix, dnitv.com, proxy
+host-suffix, foxdcg.com, proxy
+host-suffix, happyon.jp, proxy
+host-suffix, huluim.com, proxy
+host, tubitv.com, proxy
+host-suffix, uplynk.com, proxy
+host-suffix, foxplus.com, proxy
+host, www.tubi.tv, proxy
+host-suffix, showtime.com, proxy
+host-suffix, cbsivideo.com, proxy
+host-suffix, disco-api.com, proxy
+host-suffix, encoretvb.com, proxy
+host-suffix, hjholdings.jp, proxy
+host-suffix, peacocktv.com, proxy
+host-suffix, cbsaavideo.com, proxy
+host-suffix, hulustream.com, proxy
+host, www.tubitv.com, proxy
+host-suffix, theplatform.com, proxy
+host-suffix, discoveryplus.in, proxy
+host-suffix, discoveryplus.com, proxy
+host-suffix, paramountplus.com, proxy
+host, athome.fandango.com, proxy
+host-suffix, discoveryplus.co.uk, proxy
+host, prod-api.crackle.com, proxy
+host, edge.api.brightcove.com, proxy
+host, cbsi.live.ott.irdeto.com, proxy
+host, dashasiafox.akamaized.net, proxy
+host-suffix, production-public.tubi.io, proxy
+host, cbsservice.aws.syncbak.com, proxy
+host, staticasiafox.akamaized.net, proxy
+host, bcbolt446c5271-a.akamaihd.net, proxy
+host, cbsplaylistserver.aws.syncbak.com, proxy
+user-agent, FOX NOW*, proxy
+user-agent, FOXPlus*, proxy
+user-agent, Hulu*, proxy
+user-agent, encoreTVB*, proxy
+user-agent, TVer-Release*, proxy
+user-agent, DPlus*, proxy
+user-agent, discovery+*, proxy
+user-agent, PPlus*, proxy
+user-agent, PeacockMobile*, proxy

@@ -1,0 +1,16 @@
+# xd
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xd.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ro.com, proxy
+host-suffix, xd.cn, proxy
+host-suffix, xd.com, proxy
+host-suffix, xdcdn.net, proxy
+host-suffix, xindong.com, proxy
+host-suffix, tapapks.com, proxy
+host-suffix, tapimg.com, proxy
+host-suffix, tapimg.net, proxy
+host-suffix, taptap.cn, proxy
+host-suffix, taptap.com, proxy
+host-suffix, taptapdada.com, proxy
+host-suffix, taptap.io, proxy

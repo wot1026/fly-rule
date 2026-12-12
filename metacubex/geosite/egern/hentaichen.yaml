@@ -1,0 +1,10 @@
+# hentaichen
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hentaichen.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'h-chan.me'
+  - 'hentai-chan.com'
+  - 'hentai-chan.live'
+  - 'hentaichan.live'
+  - 'hentaichan.me'
+  - 'imgschan.xyz'

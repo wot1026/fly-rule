@@ -1,0 +1,13 @@
+# bohemia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/bohemia.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'arma3.com'
+  - 'armaplatform.com'
+  - 'bistudio.com'
+  - 'bohemia.net'
+  - 'dayz.com'
+  - 'makearmanotwar.com'
+  - 'silicagame.com'
+  - 'vigorgame.com'
+  - 'ylands.com'

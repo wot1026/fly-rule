@@ -1,0 +1,13 @@
+# razer
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/razer.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, razer.com, proxy
+host-suffix, razerofficial.com, proxy
+host-suffix, razersupport.com, proxy
+host-suffix, razerzone.jp, proxy
+host-suffix, respawnbyrazer.com, proxy
+host-suffix, rzr.to, proxy
+host-suffix, razerapi.com, proxy
+host-suffix, razersynapse.com, proxy
+host-suffix, razerzone.com, proxy

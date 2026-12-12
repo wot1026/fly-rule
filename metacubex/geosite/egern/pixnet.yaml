@@ -1,0 +1,13 @@
+# pixnet
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pixnet.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'pimg.tw'
+  - 'pixanalytics.com'
+  - 'pixfs.net'
+  - 'pixnet.cc'
+  - 'pixnet.net'
+  - 'pixnet.pro'
+  - 'pixnet.tw'
+  - 'pixplug.in'
+  - 'pixinsight.com.tw'

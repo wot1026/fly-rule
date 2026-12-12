@@ -1,0 +1,21 @@
+# non_ip/my_proxy
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 17
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host, ip.cn, proxy
+host-suffix, ip.sb, proxy
+host-suffix, ipwho.is, proxy
+host-suffix, db-ip.com, proxy
+host-suffix, ipdata.co, proxy
+host-suffix, ip-api.com, proxy
+host-suffix, nextdns.io, proxy
+host-suffix, ipstack.com, proxy
+host-suffix, ipregistry.co, proxy
+host, fonts.gstatic.cn, proxy
+host-suffix, ipgeolocation.io, proxy
+host, sglong.wechat.com, proxy
+host, sgshort.wechat.com, proxy
+host, fonts.googleapis.cn, proxy
+host-suffix, services.googleapis.cn, proxy
+host, sgminorshort.wechat.com, proxy

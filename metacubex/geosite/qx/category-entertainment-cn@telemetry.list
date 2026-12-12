@@ -1,0 +1,22 @@
+# category-entertainment-cn@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-entertainment-cn@telemetry.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, log-sdk.gifshow.com, proxy
+host, wlog.kuaishou.com, proxy
+host, apilog-web.acfun.cn, proxy
+host-suffix, log.hunantv.com, proxy
+host-suffix, log.v2.hunantv.com, proxy
+host-suffix, monitor.music.qq.com, proxy
+host-suffix, report.tencentmusic.com, proxy
+host-suffix, stat.y.qq.com, proxy
+host, log3-applog-hl.fqnovel.com, proxy
+host, log3-applog.fqnovel.com, proxy
+host, log5-applog-hl.fqnovel.com, proxy
+host, log5-applog.fqnovel.com, proxy
+host, rtlog3-applog-hl.fqnovel.com, proxy
+host, rtlog3-applog.fqnovel.com, proxy
+host, rtlog5-applog-hl.fqnovel.com, proxy
+host, rtlog5-applog.fqnovel.com, proxy
+host-suffix, log-upload.mihoyo.com, proxy
+host-suffix, shuqistat.com, proxy

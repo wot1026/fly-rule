@@ -1,0 +1,20 @@
+# non_ip/my_plus
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, kxcdn.com, proxy
+host-suffix, sososo.io, proxy
+host, hanime1.me, proxy
+host-suffix, 18comic.org, proxy
+host-suffix, 18comic.vip, proxy
+host-suffix, azurefd.net, proxy
+host-suffix, akamaihd.net, proxy
+host-suffix, akamaized.net, proxy
+host, simpcraft.com, proxy
+host-suffix, vo.msecnd.net, proxy
+host-suffix, hentaiverse.org, proxy
+host, api.wakatime.com, proxy
+host, hv-monster-submit.skk.moe, proxy
+host-suffix, akamai-content-networks.com, proxy
+host, a1ewuiz2p7wdvw-ats.iot.us-west-2.amazonaws.com, proxy

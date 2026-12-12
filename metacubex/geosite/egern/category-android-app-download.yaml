@@ -1,0 +1,16 @@
+# category-android-app-download
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-android-app-download.list 转换，请勿手工编辑
+# 规则数: 11
+domain_set:
+  - 'apkmirror.disqus.com'
+domain_suffix_set:
+  - 'uptodown.com'
+  - 'utdstc.com'
+  - 'apkcombo.com'
+  - 'apkmirror.com'
+  - 'apkpure.com'
+  - 'apkpure.net'
+  - 'apkpures.xyz'
+  - 'cdnpure.com'
+  - 'pureapk.com'
+  - 'winudf.com'

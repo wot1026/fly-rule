@@ -1,0 +1,24 @@
+# softbank
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/softbank.list 转换，请勿手工编辑
+# 规则数: 20
+domain_suffix_set:
+  - 'softbank'
+  - 'sb-mobile.jp'
+  - 'sb-telecom.net'
+  - 'softbank-ipo.com'
+  - 'softbank-jp.com'
+  - 'softbank-robotics.com'
+  - 'softbank-telecom.com'
+  - 'softbank-telecom.net'
+  - 'softbank.jp'
+  - 'softbank.tv'
+  - 'softbankbb.com'
+  - 'softbankbb.net'
+  - 'softbankci.com'
+  - 'softbankhawksstore.jp'
+  - 'softbankmobile.net'
+  - 'softbankrobotics.com'
+  - 'softbanktelecom.com'
+  - 'softbankusa.net'
+  - 'softbankventuresasia.com'
+  - 'softbankworld.com'

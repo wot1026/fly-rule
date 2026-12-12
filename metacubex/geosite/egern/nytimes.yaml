@@ -1,0 +1,13 @@
+# nytimes
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/nytimes.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'nyt.com'
+  - 'nyt.net'
+  - 'nytchina.com'
+  - 'nytcn.me'
+  - 'nytco.com'
+  - 'nyti.ms'
+  - 'nytimes.com'
+  - 'nytstyle.com'
+  - 'timestalks.com'

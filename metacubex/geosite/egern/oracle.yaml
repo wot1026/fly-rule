@@ -1,0 +1,23 @@
+# oracle
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/oracle.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'oracle'
+  - 'java'
+  - 'oraclefoundation.org'
+  - 'sun.com'
+  - 'covid19rx.org'
+  - 'custhelp.com'
+  - 'oracle.com'
+  - 'oraclecloud.com'
+  - 'bronto.com'
+  - 'oracleimg.com'
+  - 'oracleinfinity.io'
+  - 'covid19-rx.org'
+  - 'virtualbox.org'
+  - 'addthis.com'
+  - 'addthiscdn.com'
+  - 'addthisedge.com'
+  - 'ateam-oracle.com'
+  - 'java.com'
+  - 'java.net'

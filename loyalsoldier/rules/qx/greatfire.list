@@ -1,0 +1,16 @@
+# greatfire
+# 由 fly-rule 自 loyalsoldier@46b588e ruleset/greatfire.txt 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, applecensorship.com, proxy
+host-suffix, freebrowser.org, proxy
+host-suffix, freewechat.com, proxy
+host-suffix, freeweibo.com, proxy
+host-suffix, freezhihu.org, proxy
+host-suffix, googlecensorship.org, proxy
+host-suffix, googleplaycensorship.com, proxy
+host-suffix, greatfire.org, proxy
+host-suffix, greatfirevpn.com, proxy
+host-suffix, manyvoices.news, proxy
+host-suffix, pao-pao.net, proxy
+host-suffix, wikiunblocked.org, proxy

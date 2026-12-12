@@ -1,0 +1,14 @@
+# walmart
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/walmart.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, walmart, proxy
+host-suffix, w-mt.co, proxy
+host-suffix, wal-mart.com, proxy
+host-suffix, wal.co, proxy
+host-suffix, walmart-content.com, proxy
+host-suffix, walmart.com, proxy
+host-suffix, walmart.pharmacy, proxy
+host-suffix, walmartimages.com, proxy
+host-suffix, wmt.co, proxy
+host-suffix, walmart.cn, proxy

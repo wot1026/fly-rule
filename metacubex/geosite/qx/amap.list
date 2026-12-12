@@ -1,0 +1,20 @@
+# amap
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/amap.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, a-map.cn, proxy
+host-suffix, a-map.co, proxy
+host-suffix, a-map.link, proxy
+host-suffix, a-map.vip, proxy
+host-suffix, acloudrender.com, proxy
+host-suffix, amap.com, proxy
+host-suffix, amap.net, proxy
+host-suffix, amapauto.com, proxy
+host-suffix, anav.com, proxy
+host-suffix, autonavi.com, proxy
+host-suffix, gaode.com, proxy
+host-suffix, adashx.ut.amap.com, proxy
+host-suffix, dualstack-logs.amap.com, proxy
+host-suffix, logs.amap.com, proxy
+host-suffix, optimus-ads.amap.com, proxy
+host-suffix, v6-adashx.ut.amap.com, proxy

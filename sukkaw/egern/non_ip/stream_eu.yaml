@@ -1,0 +1,18 @@
+# non_ip/stream_eu
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 11
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+  - 'bbc.mp-pxcdn.com'
+  - 'itvpnpmobile-a.akamaihd.net'
+domain_suffix_set:
+  - 'itv.com'
+  - 'bbc.co.uk'
+  - 'bbci.co.uk'
+  - 'tvlicensing.co.uk'
+domain_keyword_set:
+  - 'bbcfmt'
+  - 'uk-live'
+user_agent_set:
+  - 'ITV_Player*'
+  - 'BBCiPlayer*'

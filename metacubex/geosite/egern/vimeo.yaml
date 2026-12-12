@@ -1,0 +1,22 @@
+# vimeo
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/vimeo.list 转换，请勿手工编辑
+# 规则数: 17
+domain_suffix_set:
+  - 'vhx.tv'
+  - 'vhxqa1.com'
+  - 'vhxqa2.com'
+  - 'vhxqa3.com'
+  - 'vhxqa4.com'
+  - 'vhxqa6.com'
+  - 'vimeo-staging.com'
+  - 'vimeo-staging2.com'
+  - 'vimeo.com'
+  - 'vimeo.fr'
+  - 'vimeobusiness.com'
+  - 'vimeocdn.com'
+  - 'vimeogoods.com'
+  - 'vimeoondemand.com'
+  - 'vimeostatus.com'
+  - 'livestream.com'
+domain_regex_set:
+  - '^[0-9]+vod-adaptive\.akamaized\.net$'

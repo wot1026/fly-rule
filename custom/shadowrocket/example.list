@@ -1,0 +1,9 @@
+# example
+# 由 fly-rule 自 custom/example.list 转换，请勿手工编辑
+# 规则数: 5
+# 跳过该客户端表达不了的 1 条（PROCESS-NAME），例: PROCESS-NAME,Transmission
+DOMAIN,foo.example.org
+DOMAIN-SUFFIX,example.com
+DOMAIN-KEYWORD,tracker
+IP-CIDR,192.0.2.0/24,no-resolve
+IP-CIDR,2001:db8::/32,no-resolve

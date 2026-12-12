@@ -1,0 +1,9 @@
+# symantec-pki
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/symantec-pki.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, symauth.com, proxy
+host-suffix, symcb.com, proxy
+host-suffix, symcd.com, proxy
+host-suffix, pki.symantec.com, proxy
+host-suffix, ws.symantec.com, proxy

@@ -1,0 +1,9 @@
+# pubg
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pubg.list 转换，请勿手工编辑
+# 规则数: 4
+domain_set:
+  - 'pubg1.battleye.com'
+domain_suffix_set:
+  - 'kraftonde.com'
+  - 'playbattlegrounds.com'
+  - 'pubg.com'

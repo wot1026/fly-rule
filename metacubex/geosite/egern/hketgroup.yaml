@@ -1,0 +1,17 @@
+# hketgroup
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hketgroup.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'etwealth.com'
+  - 'hket.com'
+  - 'hketgroup.com'
+  - 'apexprint.com.hk'
+  - 'eprc.com.hk'
+  - 'etbc.com.hk'
+  - 'etnet.com.hk'
+  - 'etpress.com.hk'
+  - 'ettrade.com.hk'
+  - 'ulifestyle.com.hk'
+  - 'umagazine.com.hk'
+  - 'etnet.com.cn'
+  - 'etnetchina.com.cn'

@@ -1,0 +1,17 @@
+# google-registry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/google-registry.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'charlestonroadregistry.com'
+  - 'crr.com'
+  - 'registry.google'
+  - 'get.app'
+  - 'get.dev'
+  - 'get.how'
+  - 'get.new'
+  - 'get.page'
+  - 'get.rsvp'
+  - 'hey.boo'
+  - 'iam.soy'
+  - 'new.day'
+  - 'xn--p8j9a0d9c9a.xn--q9jyb4c'

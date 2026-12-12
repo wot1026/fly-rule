@@ -1,0 +1,24 @@
+# category-education-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-education-ru.list 转换，请勿手工编辑
+# 规则数: 20
+domain_suffix_set:
+  - 'hse.ru'
+  - 'kakpishem.ru'
+  - 'kartaslov.ru'
+  - 'mel.fm'
+  - 'melfm.ru'
+  - 'pishi-pravilno.ru'
+  - 'pravilno-pishem.ru'
+  - 'tak-pravilno.com'
+  - 'chelyabinsk-sgo-edu-74.ru'
+  - 'altaiobr04.ru'
+  - 'setevoygorodkrasnodar.ru'
+  - 'obr03.ru'
+  - 'gramotei.online'
+  - 'sgo-egov66.ru'
+  - 'ulyanovsk-sgo-cit73.ru'
+  - 'sgo12.ru'
+  - 'sgo171.ru'
+  - 'sgo41.ru'
+  - 'sgoedu74.ru'
+  - 'sgo.tvobr.ru'

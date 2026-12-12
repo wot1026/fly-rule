@@ -1,0 +1,18 @@
+# aisiku
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/aisiku.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'learnywhere.cn'
+  - 'bbdc.cn'
+  - 'beingfine.cn'
+  - '1tyy.cn'
+  - 'qtyy.cn'
+  - 'coolab.top'
+  - 'is-cool.cn'
+  - 'qlisten.cn'
+  - 'langeasy.cn'
+  - 'beingfine.com.cn'
+  - 'langeasy.com.cn'
+  - 'learnywhere.com.cn'
+  - 'is-cool.com.cn'
+  - 'bubei.com.cn'

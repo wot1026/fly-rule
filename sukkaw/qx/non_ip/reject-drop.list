@@ -1,0 +1,35 @@
+# non_ip/reject-drop
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 31
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, null, proxy
+host-suffix, jpush.cn, proxy
+host-suffix, jpush.io, proxy
+host-suffix, getui.com, proxy
+host-suffix, getui.net, proxy
+host-suffix, undefined, proxy
+host-suffix, gepush.com, proxy
+host-suffix, slackb.com, proxy
+host-suffix, trace.qq.com, proxy
+host-suffix, beacon.qq.com, proxy
+host, api.segment.io, proxy
+host-suffix, geo2.adobe.com, proxy
+host, data.bilibili.com, proxy
+host-suffix, easytomessage.com, proxy
+host-suffix, femetrics.qagr.io, proxy
+host, stats.grafana.org, proxy
+host-suffix, tracking.miui.com, proxy
+host-suffix, data.grammarly.com, proxy
+host-suffix, data.microsoft.com, proxy
+host-suffix, gnar.grammarly.com, proxy
+host, stat.youpin.mi.com, proxy
+host, dataflow.biliapi.com, proxy
+host, nom.telemetrydeck.com, proxy
+host-suffix, telemetry.mozilla.org, proxy
+host-suffix, femetrics.grammarly.io, proxy
+host-suffix, tracking.intl.miui.com, proxy
+host-suffix, f-log-assistant.grammarly.io, proxy
+host-suffix, f-log-extension.grammarly.io, proxy
+host-suffix, in.applicationinsights.azure.com, proxy
+host-wildcard, f-log*.grammarly.io, proxy

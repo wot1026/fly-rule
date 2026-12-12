@@ -1,0 +1,6 @@
+# duolingo@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/duolingo@telemetry.list 转换，请勿手工编辑
+# 规则数: 2
+domain_suffix_set:
+  - 'analytics.vpc.duolingo.com'
+  - 'metrics.duolingo.com'

@@ -1,0 +1,14 @@
+# lg
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/lg.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, lgelectronics.122.2o7.net, proxy
+host-suffix, lg.com, proxy
+host-suffix, lgappstv.com, proxy
+host-suffix, lge.com, proxy
+host-suffix, lgecareers.com, proxy
+host-suffix, lghvac.com, proxy
+host-suffix, lghvacstory.com, proxy
+host-suffix, lgrecyclingprogram.com, proxy
+host-suffix, lgsalesportal.com, proxy
+host-suffix, lge.co.kr, proxy

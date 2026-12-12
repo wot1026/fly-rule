@@ -1,0 +1,20 @@
+# voxmedia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/voxmedia.list 转换，请勿手工编辑
+# 规则数: 16
+domain_suffix_set:
+  - 'cstatic.net'
+  - 'curbed.com'
+  - 'eater.com'
+  - 'funnyordie.com'
+  - 'meridian.net'
+  - 'polygon.com'
+  - 'racked.com'
+  - 'recode.net'
+  - 'sbnation.com'
+  - 'theverge.com'
+  - 'vox-cdn.com'
+  - 'vox.com'
+  - 'voxcreative.com'
+  - 'voxfieldguide.com'
+  - 'voxmedia.com'
+  - 'voxops.net'

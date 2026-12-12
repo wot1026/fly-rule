@@ -1,0 +1,15 @@
+# non_ip/stream_eu
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, itv.com, proxy
+host-suffix, bbc.co.uk, proxy
+host-suffix, bbci.co.uk, proxy
+host, bbc.mp-pxcdn.com, proxy
+host-suffix, tvlicensing.co.uk, proxy
+host, itvpnpmobile-a.akamaihd.net, proxy
+host-keyword, bbcfmt, proxy
+host-keyword, uk-live, proxy
+user-agent, ITV_Player*, proxy
+user-agent, BBCiPlayer*, proxy

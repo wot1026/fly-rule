@@ -1,0 +1,18 @@
+# category-consent-management
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-consent-management.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'appconsent.io'
+  - 'axept.io'
+  - 'cdn-cookieyes.com'
+  - 'consentmanager.net'
+  - 'consentpro.com'
+  - 'cookiebot.com'
+  - 'cookielaw.org'
+  - 'cookiepro.com'
+  - 'cookieyes.com'
+  - 'onetrust.com'
+  - 'osano.com'
+  - 'termly.io'
+  - 'trustarc.com'
+  - 'usercentrics.eu'

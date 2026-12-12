@@ -1,0 +1,9 @@
+# netcraze
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/netcraze.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, crazedns.ru, proxy
+host-suffix, netcraze.club, proxy
+host-suffix, netcraze.link, proxy
+host-suffix, netcraze.pro, proxy
+host-suffix, netcraze.ru, proxy

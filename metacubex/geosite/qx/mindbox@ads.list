@@ -1,0 +1,14 @@
+# mindbox@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mindbox@ads.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, e.mindbox.ru, proxy
+host-suffix, g.mindbox.ru, proxy
+host-suffix, s.mindbox.ru, proxy
+host, api-js.mindbox.ru, proxy
+host, api-ru.mindbox.cloud, proxy
+host, api-staging.mindbox.ru, proxy
+host, api.mindbox.cloud, proxy
+host, api.mindbox.ru, proxy
+host, sentry.mindbox.ru, proxy
+host, sentry.popmechanic.ru, proxy

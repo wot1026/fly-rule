@@ -1,0 +1,18 @@
+# dwion
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dwion.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, fastcdn.com, proxy
+host-suffix, tlgslb.cn, proxy
+host-suffix, bbbcdns.com, proxy
+host-suffix, dlgslb.cn, proxy
+host-suffix, dlgslb.net, proxy
+host-suffix, dwion.com, proxy
+host-suffix, flxdns.cn, proxy
+host-suffix, acadn.cn, proxy
+host-suffix, acadn.com, proxy
+host-suffix, flxdns.com, proxy
+host-suffix, globalcdn.cn, proxy
+host-suffix, mcadn.cn, proxy
+host-suffix, tlgslb.com, proxy
+host-suffix, fastcdn.com.cn, proxy

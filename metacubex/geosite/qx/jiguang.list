@@ -1,0 +1,22 @@
+# jiguang
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jiguang.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 42r.cn, proxy
+host-suffix, 5566ua.com, proxy
+host-suffix, aurorapush.cn, proxy
+host-suffix, e0n.cn, proxy
+host-suffix, easytomessage.com, proxy
+host-suffix, japps.cn, proxy
+host-suffix, jchat.io, proxy
+host-suffix, jiguang.cn, proxy
+host-suffix, jmlk.co, proxy
+host-suffix, jpush.cn, proxy
+host-suffix, jpush.io, proxy
+host-suffix, jpushoa.com, proxy
+host-suffix, jsurvey.cn, proxy
+host-suffix, jvoice.cn, proxy
+host-suffix, kc9.cn, proxy
+host-suffix, n0q.cn, proxy
+host-suffix, pushcfg.com, proxy
+host-suffix, s0n.cn, proxy

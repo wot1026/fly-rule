@@ -1,0 +1,29 @@
+# vatsim
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/vatsim.list 转换，请勿手工编辑
+# 规则数: 25
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, vatsim.me, proxy
+host-suffix, vatssa.com, proxy
+host-suffix, vatcan.ca, proxy
+host-suffix, vatcar.net, proxy
+host-suffix, vateud.net, proxy
+host-suffix, vathk.com, proxy
+host-suffix, vatwa.net, proxy
+host-suffix, vatjpn.org, proxy
+host-suffix, vatkor.net, proxy
+host-suffix, vatusa.net, proxy
+host-suffix, vatnz.net, proxy
+host-suffix, vatpac.org, proxy
+host-suffix, vatca.org, proxy
+host-suffix, vats.im, proxy
+host-suffix, vatprc.net, proxy
+host-suffix, vatsea.org, proxy
+host-suffix, vatsur.org, proxy
+host-suffix, vatsim.dev, proxy
+host-suffix, vat-apac.com, proxy
+host-suffix, vatsim.net, proxy
+host-suffix, vatsim.uk, proxy
+host-suffix, vatroc.net, proxy
+host-suffix, vatsim.com.br, proxy
+host-suffix, vatmex.com.mx, proxy
+host-suffix, vatil.org.il, proxy

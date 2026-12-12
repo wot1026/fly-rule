@@ -1,0 +1,17 @@
+# alibabacloud
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/alibabacloud.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, alibabacloud.co.in, proxy
+host-suffix, alibabacloud.com, proxy
+host-suffix, alibabacloud.com.au, proxy
+host-suffix, alibabacloud.com.hk, proxy
+host-suffix, alibabacloud.com.my, proxy
+host-suffix, alibabacloud.com.sg, proxy
+host-suffix, alibabacloud.com.tw, proxy
+host-suffix, alibabacloudsso.com, proxy
+host-suffix, alicloud.com, proxy
+host, account-cn.alibabacloud.com, proxy
+host, api.alibabacloud.com, proxy
+host, cn.alibabacloud.com, proxy
+host, status.alibabacloud.com, proxy

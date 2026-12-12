@@ -1,0 +1,17 @@
+# category-ai-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-ai-ru.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, polza.ai, proxy
+host-suffix, copymonkey.app, proxy
+host-suffix, devmachine.ai, proxy
+host-suffix, gerwin.io, proxy
+host-suffix, giga.chat, proxy
+host-suffix, gptunnel.ru, proxy
+host-suffix, aiesa.ru, proxy
+host-suffix, robotext.io, proxy
+host-suffix, rugpt.io, proxy
+host-suffix, tokenator.top, proxy
+host-suffix, alice.yandex.net, proxy
+host-suffix, alice.yandex.ru, proxy
+host-suffix, alicepro.yandex.ru, proxy

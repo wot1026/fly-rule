@@ -1,0 +1,15 @@
+# mindbox@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mindbox@ads.list 转换，请勿手工编辑
+# 规则数: 10
+domain_set:
+  - 'api-js.mindbox.ru'
+  - 'api-ru.mindbox.cloud'
+  - 'api-staging.mindbox.ru'
+  - 'api.mindbox.cloud'
+  - 'api.mindbox.ru'
+  - 'sentry.mindbox.ru'
+  - 'sentry.popmechanic.ru'
+domain_suffix_set:
+  - 'e.mindbox.ru'
+  - 'g.mindbox.ru'
+  - 's.mindbox.ru'

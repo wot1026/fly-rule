@@ -1,0 +1,16 @@
+# paypal@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/paypal@cn.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, anfutong.cn, proxy
+host-suffix, anfutong.com.cn, proxy
+host-suffix, beibao.cn, proxy
+host-suffix, beibao.com.cn, proxy
+host-suffix, paypal.com.cn, proxy
+host-suffix, paypal.net.cn, proxy
+host-suffix, paypal.org.cn, proxy
+host-suffix, paypalcommunity.cn, proxy
+host-suffix, paypalhere.cn, proxy
+host-suffix, paypalhere.com.cn, proxy
+host-suffix, xn--bnq297cix3a.cn, proxy
+host-suffix, xoom.net.cn, proxy

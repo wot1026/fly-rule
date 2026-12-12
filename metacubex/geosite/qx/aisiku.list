@@ -1,0 +1,18 @@
+# aisiku
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/aisiku.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, learnywhere.cn, proxy
+host-suffix, bbdc.cn, proxy
+host-suffix, beingfine.cn, proxy
+host-suffix, 1tyy.cn, proxy
+host-suffix, qtyy.cn, proxy
+host-suffix, coolab.top, proxy
+host-suffix, is-cool.cn, proxy
+host-suffix, qlisten.cn, proxy
+host-suffix, langeasy.cn, proxy
+host-suffix, beingfine.com.cn, proxy
+host-suffix, langeasy.com.cn, proxy
+host-suffix, learnywhere.com.cn, proxy
+host-suffix, is-cool.com.cn, proxy
+host-suffix, bubei.com.cn, proxy

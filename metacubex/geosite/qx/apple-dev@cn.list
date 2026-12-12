@@ -1,0 +1,18 @@
+# apple-dev@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/apple-dev@cn.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, cdn.apple-mapkit.com, proxy
+host, cdn1.apple-mapkit.com, proxy
+host, cdn2.apple-mapkit.com, proxy
+host, cdn3.apple-mapkit.com, proxy
+host, cdn4.apple-mapkit.com, proxy
+host, cdn-cn.apple-mapkit.com, proxy
+host, cdn-cn1.apple-mapkit.com, proxy
+host, cdn-cn2.apple-mapkit.com, proxy
+host, cdn-cn3.apple-mapkit.com, proxy
+host, cdn-cn4.apple-mapkit.com, proxy
+host-suffix, researchkit.cn, proxy
+host-suffix, researchkit.com.cn, proxy
+host-suffix, swiftui.cn, proxy
+host-suffix, swiftui.com.cn, proxy

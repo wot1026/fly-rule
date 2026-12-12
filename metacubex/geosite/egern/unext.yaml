@@ -1,0 +1,8 @@
+# unext
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/unext.list 转换，请勿手工编辑
+# 规则数: 4
+domain_suffix_set:
+  - 'nxtv.jp'
+  - 'unext-info.jp'
+  - 'unext.jp'
+  - 'unext.co.jp'

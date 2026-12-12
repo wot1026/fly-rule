@@ -1,0 +1,23 @@
+# adguard
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/adguard.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, adguard.app, proxy
+host-suffix, adguard.com, proxy
+host-suffix, adguard.info, proxy
+host-suffix, adguard.io, proxy
+host-suffix, adguard.org, proxy
+host-suffix, adguardaccount.com, proxy
+host-suffix, adguardaccount.net, proxy
+host-suffix, adguardcdn.com, proxy
+host-suffix, adtidy.net, proxy
+host-suffix, adtidy.org, proxy
+host-suffix, agrd.eu, proxy
+host-suffix, agrd.io, proxy
+host-suffix, adguard-dns.com, proxy
+host-suffix, adguard-dns.io, proxy
+host-suffix, adguard-mail.com, proxy
+host-suffix, mask.me, proxy
+host-suffix, adguard-vpn.com, proxy
+host-suffix, adguard-vpn.online, proxy
+host-suffix, adguardvpn.com, proxy

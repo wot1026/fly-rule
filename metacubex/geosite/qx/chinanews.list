@@ -1,0 +1,13 @@
+# chinanews
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/chinanews.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, chinanews.com, proxy
+host-suffix, chinaqw.com, proxy
+host-suffix, cnsimg.net, proxy
+host-suffix, ecns.cn, proxy
+host-suffix, inewsweek.cn, proxy
+host-suffix, jwview.com, proxy
+host-suffix, xinmeng.info, proxy
+host-suffix, chinanews.com.cn, proxy
+host-suffix, cns.com.cn, proxy

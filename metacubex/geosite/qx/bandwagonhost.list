@@ -1,0 +1,11 @@
+# bandwagonhost
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/bandwagonhost.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, bandwagonhost.com, proxy
+host-suffix, bwh1.net, proxy
+host-suffix, bwh8.net, proxy
+host-suffix, bwh81.net, proxy
+host-suffix, bwh88.net, proxy
+host-suffix, bwh89.net, proxy
+host-suffix, bwhstatus.com, proxy

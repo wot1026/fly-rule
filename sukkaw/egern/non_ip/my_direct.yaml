@@ -1,0 +1,8 @@
+# non_ip/my_direct
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 2
+# 跳过该客户端表达不了的 1 条（PROCESS-NAME），例: PROCESS-NAME,nmap
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+domain_suffix_set:
+  - 'engage.cloudflareclient.com'

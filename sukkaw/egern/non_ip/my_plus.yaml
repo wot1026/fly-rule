@@ -1,0 +1,21 @@
+# non_ip/my_plus
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 16
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+  - 'hanime1.me'
+  - 'simpcraft.com'
+  - 'api.wakatime.com'
+  - 'hv-monster-submit.skk.moe'
+  - 'a1ewuiz2p7wdvw-ats.iot.us-west-2.amazonaws.com'
+domain_suffix_set:
+  - 'kxcdn.com'
+  - 'sososo.io'
+  - '18comic.org'
+  - '18comic.vip'
+  - 'azurefd.net'
+  - 'akamaihd.net'
+  - 'akamaized.net'
+  - 'vo.msecnd.net'
+  - 'hentaiverse.org'
+  - 'akamai-content-networks.com'

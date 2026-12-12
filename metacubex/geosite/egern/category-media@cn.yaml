@@ -1,0 +1,9 @@
+# category-media@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-media@cn.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'cn-cdn1.skymansion.net'
+  - 'tvbc.com.cn'
+  - 'thetype.cloud'
+  - 'etnet.com.cn'
+  - 'etnetchina.com.cn'

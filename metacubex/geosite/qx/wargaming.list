@@ -1,0 +1,16 @@
+# wargaming
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wargaming.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, masteroforion.com, proxy
+host-suffix, wargaming.com, proxy
+host-suffix, wargaming.net, proxy
+host-suffix, wgcdn.co, proxy
+host-suffix, wgcrowd.io, proxy
+host-suffix, worldoftanks.com, proxy
+host-suffix, worldoftanks.eu, proxy
+host-suffix, worldofwarplanes.com, proxy
+host-suffix, worldofwarships.asia, proxy
+host-suffix, worldofwarships.com, proxy
+host-suffix, wotblitz.com, proxy
+host-suffix, wowsblitz.com, proxy

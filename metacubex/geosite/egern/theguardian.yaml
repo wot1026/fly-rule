@@ -1,0 +1,13 @@
+# theguardian
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/theguardian.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'dev-guardianapis.com'
+  - 'dev-theguardian.com'
+  - 'gu-web.net'
+  - 'guardianapis.com'
+  - 'theguardian.com'
+  - 'theguardiandns.com'
+  - 'guardianapps.co.uk'
+  - 'guim.co.uk'
+  - 'guimcode.co.uk'

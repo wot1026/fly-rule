@@ -1,0 +1,20 @@
+# csdn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/csdn.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, iteye.com, proxy
+host-suffix, gitcode.com, proxy
+host-suffix, csdn.com, proxy
+host-suffix, csdn.net, proxy
+host-suffix, kaifayun.com, proxy
+host-suffix, csdnimg.cn, proxy
+host-suffix, codechina.net, proxy
+host-suffix, gitchat.cn, proxy
+host-suffix, gitbook.cn, proxy
+host-suffix, datasea.cn, proxy
+host-suffix, csto.com, proxy
+host-suffix, gitcode.net, proxy
+host-suffix, atomgit.com, proxy
+host-suffix, csdn.net.cn, proxy
+host-suffix, programmer.com.cn, proxy
+host-suffix, programmer.net.cn, proxy

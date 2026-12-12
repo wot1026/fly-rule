@@ -1,0 +1,15 @@
+# non_ip/download
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 10
+# 跳过该客户端表达不了的 1 条（URL-REGEX），例: URL-REGEX,^http://(.+)\.gvt\d\.com/edgedl
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-wildcard, download*.mediafire.com, proxy
+host-wildcard, ftp.??.debian.org, proxy
+host-wildcard, ftp.??.freebsd.org, proxy
+host-wildcard, s3.*.backblazeb2.com, proxy
+host-wildcard, *.s3.*.backblazeb2.com, proxy
+host-wildcard, cdn-*.comaps.app, proxy
+host-wildcard, cdn-*.comaps.tech, proxy
+host-wildcard, cdn-*.organicmaps.app, proxy
+host-wildcard, dl-*.mypikpak.com, proxy

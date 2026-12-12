@@ -1,0 +1,15 @@
+# category-social-media-ir
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-social-media-ir.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'bale.ai'
+  - 'eitaa.com'
+  - 'eitaa.ir'
+  - 'gap.im'
+  - 'gaplication.com'
+  - 'mizito.ir'
+  - 'niniban.com'
+  - 'ninisite.com'
+  - 'rubika.ir'
+  - 'splus.ir'
+  - 'virasty.com'

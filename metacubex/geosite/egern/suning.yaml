@@ -1,0 +1,10 @@
+# suning
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/suning.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'cnsuning.com'
+  - 'suning.cn'
+  - 'suning.com'
+  - 'suningcloud.com'
+  - 'suningestate.com'
+  - 'suningholdings.com'

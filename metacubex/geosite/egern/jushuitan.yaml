@@ -1,0 +1,28 @@
+# jushuitan
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jushuitan.list 转换，请勿手工编辑
+# 规则数: 24
+domain_suffix_set:
+  - '315dian.com'
+  - 'doucang.cn'
+  - 'doucang.com'
+  - 'drp321.com'
+  - 'erp.cn'
+  - 'erp321.cn'
+  - 'erp321.com'
+  - 'erp321.net'
+  - 'jsterp.cn'
+  - 'jugongdan.com'
+  - 'jushuitan.cn'
+  - 'jushuitan.com'
+  - 'jushuitan.net'
+  - 'jushuitan-inc.com'
+  - 'juxieyun.com'
+  - 'scm121.cn'
+  - 'scm121.com'
+  - 'shopss.com'
+  - 'shuiyaohuo.cn'
+  - 'shuiyaohuo.com'
+  - 'surerp.cn'
+  - 'surerp.com'
+  - 'sursung.cn'
+  - 'sursung.com'

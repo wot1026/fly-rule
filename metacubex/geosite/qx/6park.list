@@ -1,0 +1,11 @@
+# 6park
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/6park.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 6park.com, proxy
+host-suffix, 6parkbbs.com, proxy
+host-suffix, 6parknews.com, proxy
+host-suffix, cool18.com, proxy
+host-suffix, popo8.com, proxy
+host-suffix, parkvv.com, proxy
+host-suffix, xwbo.com, proxy

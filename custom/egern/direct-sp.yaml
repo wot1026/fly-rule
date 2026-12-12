@@ -1,0 +1,8 @@
+# direct-sp
+# 由 fly-rule 自 custom/direct-sp.list 转换，请勿手工编辑
+# 规则数: 4
+domain_suffix_set:
+  - 'ikuyu.com'
+  - 'triotea.com'
+  - 'ebopark.com'
+  - 'scgczm.com'

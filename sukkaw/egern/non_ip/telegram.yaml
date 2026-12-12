@@ -1,0 +1,20 @@
+# non_ip/telegram
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 15
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+domain_suffix_set:
+  - 't.me'
+  - 'tx.me'
+  - 'tg.dev'
+  - 'legra.ph'
+  - 'graph.org'
+  - 'telega.one'
+  - 'telegra.ph'
+  - 'telesco.pe'
+  - 'telegram.me'
+  - 'tdesktop.com'
+  - 'telegram.dog'
+  - 'telegram.org'
+  - 'telegram.space'
+  - 'cdn-telegram.org'

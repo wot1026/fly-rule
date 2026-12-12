@@ -1,0 +1,29 @@
+# category-travel-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-travel-ru.list 转换，请勿手工编辑
+# 规则数: 25
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, bilet.nspk.ru, proxy
+host, metro.spb.ru, proxy
+host, mos.transport.vtb.ru, proxy
+host, podorozhnik.spb.ru, proxy
+host, transport.mos.ru, proxy
+host, arenda.yandex.ru, proxy
+host, taxi.yandex.ru, proxy
+host-suffix, blablacar.ru, proxy
+host-suffix, avtovokzaly.ru, proxy
+host-suffix, greywallpass.com, proxy
+host-suffix, ostrovok.ru, proxy
+host-suffix, 2gis.ru, proxy
+host-suffix, otello.ru, proxy
+host-suffix, sber.ru, proxy
+host-suffix, gorodpay.ru, proxy
+host-suffix, rrtp.ru, proxy
+host-suffix, rzd-bonus.ru, proxy
+host-suffix, rzd.ru, proxy
+host-suffix, tutu.ru, proxy
+host-suffix, fasten.ru, proxy
+host-suffix, avs.io, proxy
+host-suffix, aviasales.ru, proxy
+host-suffix, aviasales.com, proxy
+host-suffix, mosmetro.ru, proxy
+host-suffix, mosmetro.tech, proxy

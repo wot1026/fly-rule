@@ -1,0 +1,7 @@
+# v2ray
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/v2ray.list 转换，请勿手工编辑
+# 规则数: 3
+domain_suffix_set:
+  - 'v2ray.com'
+  - 'v2ray.cool'
+  - 'v2fly.org'

@@ -1,0 +1,15 @@
+# netlify
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/netlify.list 转换，请勿手工编辑
+# 规则数: 10
+domain_set:
+  - 'acd89244c803f7181.awsglobalaccelerator.com'
+  - 'afa7f374f51cc8991.awsglobalaccelerator.com'
+  - 'd33wubrfki0l68.cloudfront.net'
+domain_suffix_set:
+  - 'bitballoon.com'
+  - 'netlify.app'
+  - 'netlify.com'
+  - 'netlifydns.com'
+  - 'netlifystatus.com'
+  - 'netlifyusercontent.com'
+  - 'ntl.fyi'

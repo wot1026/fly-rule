@@ -1,0 +1,16 @@
+# yuanfudao
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yuanfudao.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, banmaaike.com, proxy
+host-suffix, xiaoyuankousuan.com, proxy
+host-suffix, ybccode.com, proxy
+host-suffix, yuanfudao.com, proxy
+host-suffix, yuansouti.com, proxy
+host-suffix, yuantiku.com, proxy
+host-suffix, fbstatic.cn, proxy
+host-suffix, fenbi.com, proxy
+host-suffix, fenbike.cn, proxy
+host-suffix, fenbike.com, proxy
+host-suffix, fenbilantian.cn, proxy
+host-suffix, fenbilantian.com, proxy

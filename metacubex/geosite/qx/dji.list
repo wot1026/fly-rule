@@ -1,0 +1,14 @@
+# dji
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dji.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, dji.com, proxy
+host-suffix, dji.ink, proxy
+host-suffix, dji.net, proxy
+host-suffix, djicdn.com, proxy
+host-suffix, djigate.com, proxy
+host-suffix, djiits.com, proxy
+host-suffix, djiops.com, proxy
+host-suffix, djiservice.org, proxy
+host-suffix, skypixel.com, proxy
+host-suffix, robomaster.com, proxy

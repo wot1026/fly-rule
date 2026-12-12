@@ -1,0 +1,35 @@
+# epicgames
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/epicgames.list 转换，请勿手工编辑
+# 规则数: 30
+# 跳过该客户端表达不了的 3 条（DOMAIN-REGEX），例: DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, playparagon.com, proxy
+host-suffix, shadowcomplex.com, proxy
+host-suffix, cubicmotion.com, proxy
+host-suffix, battlebreakers.com, proxy
+host-suffix, eac-cdn.com, proxy
+host-suffix, easy.ac, proxy
+host-suffix, easyanticheat.net, proxy
+host-suffix, epicgames.com, proxy
+host-suffix, epicgames.dev, proxy
+host-suffix, epicgamescdn.com, proxy
+host-suffix, fab.com, proxy
+host-suffix, fortnite.com, proxy
+host-suffix, hyprsense.com, proxy
+host-suffix, paragon.com, proxy
+host-suffix, capturingreality.com, proxy
+host-suffix, 3lateral.com, proxy
+host-suffix, spyjinx.com, proxy
+host-suffix, radgametools.com, proxy
+host-suffix, realityscan.com, proxy
+host-suffix, roborecall.com, proxy
+host-suffix, quixel.com, proxy
+host-suffix, sketchfab.com, proxy
+host-suffix, quixel.se, proxy
+host-suffix, twinmotion.com, proxy
+host-suffix, unrealengine.com, proxy
+host-suffix, unrealtournament.com, proxy
+host-suffix, artstationmedia.com, proxy
+host-suffix, artstation.com, proxy
+host-suffix, fortnite-vod.akamaized.net, proxy
+host-suffix, egdownload.fastly-edge.com, proxy

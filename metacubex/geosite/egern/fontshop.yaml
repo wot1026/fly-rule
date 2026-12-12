@@ -1,0 +1,9 @@
+# fontshop
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/fontshop.list 转换，请勿手工编辑
+# 规则数: 4
+domain_set:
+  - 'fontshop-prod-responsive-images.s3.amazonaws.com'
+domain_suffix_set:
+  - 'fontbook.com'
+  - 'fontshop.com'
+  - 'fstopimages.com'

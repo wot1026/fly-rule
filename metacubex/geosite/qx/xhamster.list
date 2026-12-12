@@ -1,0 +1,23 @@
+# xhamster
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xhamster.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, widgets.stripst.com, proxy
+host-suffix, freexh.blog, proxy
+host-suffix, freexh.live, proxy
+host-suffix, netxh.blog, proxy
+host-suffix, xhamster.com, proxy
+host-suffix, xhamster.desi, proxy
+host-suffix, xhamster.xxx, proxy
+host-suffix, xhamster18.com, proxy
+host-suffix, xhamster18.desi, proxy
+host-suffix, xhamster19.com, proxy
+host-suffix, xhamster2.com, proxy
+host-suffix, xhamster3.com, proxy
+host-suffix, xhamsterlive.com, proxy
+host-suffix, xhapp.live, proxy
+host-suffix, xhcdn.com, proxy
+host-suffix, xhnews.live, proxy
+host-suffix, xhpingcdn.com, proxy
+host-suffix, xhreal5.com, proxy
+host-suffix, collector.xhamster.com, proxy

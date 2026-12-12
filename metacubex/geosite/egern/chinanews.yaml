@@ -1,0 +1,13 @@
+# chinanews
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/chinanews.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'chinanews.com'
+  - 'chinaqw.com'
+  - 'cnsimg.net'
+  - 'ecns.cn'
+  - 'inewsweek.cn'
+  - 'jwview.com'
+  - 'xinmeng.info'
+  - 'chinanews.com.cn'
+  - 'cns.com.cn'

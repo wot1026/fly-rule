@@ -1,0 +1,23 @@
+# yandex@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yandex@telemetry.list 转换，请勿手工编辑
+# 规则数: 18
+domain_set:
+  - 'analytics.mobile.yandex.net'
+  - 'log.strm.yandex.ru'
+  - 'mc.yandex.com'
+  - 'mc.yandex.net'
+  - 'mc.yango.com'
+domain_suffix_set:
+  - 'appmetrica.yandex.com'
+  - 'appmetrica.yandex.net'
+  - 'appmetrica.yandex.ru'
+  - 'appmetrica.yango.com'
+  - 'counter.yandex.ru'
+  - 'mc.yandex.ru'
+  - 'metrika.yandex.com'
+  - 'metrika.yandex.net'
+  - 'metrika.yandex.ru'
+  - 'webvisor.com'
+  - 'webvisor.org'
+  - 'yandex-metrica.ru'
+  - 'yandexmetrica.com'

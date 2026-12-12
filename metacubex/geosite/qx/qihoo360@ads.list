@@ -1,0 +1,14 @@
+# qihoo360@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/qihoo360@ads.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, c.sayhi.360.cn, proxy
+host-suffix, fenxi.360.cn, proxy
+host-suffix, fenxi.com, proxy
+host-suffix, lianmeng.360.cn, proxy
+host-suffix, mediav.com, proxy
+host-suffix, mvad.com, proxy
+host-suffix, qhupdate.com, proxy
+host-suffix, s.360.cn, proxy
+host-suffix, s.so.360.cn, proxy
+host-suffix, s.union.360.cn, proxy

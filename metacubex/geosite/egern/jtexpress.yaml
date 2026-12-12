@@ -1,0 +1,26 @@
+# jtexpress
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jtexpress.list 转换，请勿手工编辑
+# 规则数: 22
+domain_suffix_set:
+  - 'upfos.cn'
+  - 'upfos.com'
+  - 'jtexpress.com'
+  - 'jtfulfillment.cn'
+  - 'jtfulfillment.com'
+  - 'jtjms-ae.com'
+  - 'jtjms-br.com'
+  - 'jtjms-eg.com'
+  - 'jtjms-mx.com'
+  - 'cr-cts.com'
+  - 'jtexpress.cn'
+  - 'yl-scm.com'
+  - 'jtjms-sa.com'
+  - 'crscm.com'
+  - 'jet-ego.com'
+  - 'jet-logistics.com'
+  - 'jetlogistic.com'
+  - 'jtg2g.com'
+  - 'jtexpress.top'
+  - 'jtexpress.com.cn'
+  - 'jnt-express.com.cn'
+  - 'bxexpress.com.cn'

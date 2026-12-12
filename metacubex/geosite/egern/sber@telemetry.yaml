@@ -1,0 +1,10 @@
+# sber@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/sber@telemetry.list 转换，请勿手工编辑
+# 规则数: 5
+domain_set:
+  - 'error-tracking.megamarket.tech'
+  - 'metrics.21-school.ru'
+  - 'sentry.sberauto.com'
+  - 'tracing-http.megamarket.tech'
+domain_suffix_set:
+  - 'clickstream.sberbank.ru'

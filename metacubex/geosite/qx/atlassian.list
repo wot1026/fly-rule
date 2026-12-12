@@ -1,0 +1,15 @@
+# atlassian
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/atlassian.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, atl-paas.net, proxy
+host-suffix, atlassian-dev.net, proxy
+host-suffix, atlassian.com, proxy
+host-suffix, atlassian.net, proxy
+host-suffix, bitbucket.io, proxy
+host-suffix, bitbucket.org, proxy
+host-suffix, jira.com, proxy
+host-suffix, ss-inf.net, proxy
+host-suffix, statuspage.io, proxy
+host-suffix, trello.com, proxy
+host-suffix, trellocdn.com, proxy

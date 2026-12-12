@@ -1,0 +1,8 @@
+# nga
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/nga.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, nga.cn, proxy
+host-suffix, 178.com, proxy
+host-suffix, ngabbs.com, proxy
+host-suffix, ngacn.cc, proxy

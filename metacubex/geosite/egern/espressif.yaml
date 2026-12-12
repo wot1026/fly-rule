@@ -1,0 +1,11 @@
+# espressif
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/espressif.list 转换，请勿手工编辑
+# 规则数: 7
+domain_suffix_set:
+  - 'esp8266.cn'
+  - 'espressif.cn'
+  - 'esp8266.com.cn'
+  - 'espressif.com.cn'
+  - 'esp32.com'
+  - 'esp8266.com'
+  - 'espressif.com'

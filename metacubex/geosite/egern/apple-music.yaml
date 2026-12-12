@@ -1,0 +1,23 @@
+# apple-music
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/apple-music.list 转换，请勿手工编辑
+# 规则数: 18
+domain_set:
+  - 'amp-api-edge.music.apple.com'
+  - 'amp-api.music.apple.com'
+  - 'js-cdn.music.apple.com'
+  - 'music.apple.com'
+  - 'musicstatus.music.apple.com'
+  - 'play.music.apple.com'
+  - 'speedysub.music.apple.com'
+domain_suffix_set:
+  - 'applemusic.berlin'
+  - 'applemusic.co'
+  - 'applemusic.com'
+  - 'applemusic.hamburg'
+  - 'applemusic.wang'
+  - 'applemusicconnect.com'
+  - 'applemusicfestival.com'
+  - 'musickit.net'
+  - 'wwwapplemusic.com'
+  - 'applemusic.com.au'
+  - 'music.apple.com'

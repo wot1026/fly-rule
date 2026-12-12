@@ -1,0 +1,13 @@
+# wix
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wix.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, editorx.com, proxy
+host-suffix, parastorage.com, proxy
+host-suffix, wix-code.com, proxy
+host-suffix, wix.com, proxy
+host-suffix, wixanswers.com, proxy
+host-suffix, wixapps.net, proxy
+host-suffix, wixmp.com, proxy
+host-suffix, wixsite.com, proxy
+host-suffix, wixstatic.com, proxy

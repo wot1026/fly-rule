@@ -1,0 +1,7 @@
+# positive-technologies
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/positive-technologies.list 转换，请勿手工编辑
+# 规则数: 3
+domain_suffix_set:
+  - 'ptcloud.ru'
+  - 'ptsecurity.com'
+  - 'standoff365.com'

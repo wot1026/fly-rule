@@ -1,0 +1,9 @@
+# category-media@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-media@cn.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cn-cdn1.skymansion.net, proxy
+host-suffix, tvbc.com.cn, proxy
+host-suffix, thetype.cloud, proxy
+host-suffix, etnet.com.cn, proxy
+host-suffix, etnetchina.com.cn, proxy

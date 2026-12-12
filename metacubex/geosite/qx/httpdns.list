@@ -1,0 +1,26 @@
+# httpdns
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/httpdns.list 转换，请勿手工编辑
+# 规则数: 22
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, dns.jd.com, proxy
+host, dns.weibo.cn, proxy
+host, dns.weixin.qq.com, proxy
+host, dns.weixin.qq.com.cn, proxy
+host, httpdns-api.aliyuncs.com, proxy
+host, httpdns-sc.aliyuncs.com, proxy
+host, httpdns.alicdn.com, proxy
+host, httpdns.bilivideo.com, proxy
+host, httpdns.c.cdnhwc2.com, proxy
+host, httpdns.calorietech.com, proxy
+host, httpdns.meituan.com, proxy
+host, httpdns.music.163.com, proxy
+host, httpdns.n.netease.com, proxy
+host, httpdns.push.oppomobile.com, proxy
+host, httpdns.volcengineapi.com, proxy
+host, httpdns.yunxindns.com, proxy
+host, lofter.httpdns.c.163.com, proxy
+host, music.httpdns.c.163.com, proxy
+host-suffix, httpdns.pro, proxy
+host-suffix, httpdns.baidu.com, proxy
+host-suffix, httpdns.baidubce.com, proxy
+host-suffix, httpsdns.baidu.com, proxy

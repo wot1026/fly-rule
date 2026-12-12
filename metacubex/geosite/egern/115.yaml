@@ -1,0 +1,18 @@
+# 115
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/115.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - '115.com'
+  - '115cdn.com'
+  - '115cdn.net'
+  - '115cloud.cn'
+  - '115cloud.com'
+  - '115cloud.net'
+  - '115img.com'
+  - '115meta.com'
+  - '115vod.com'
+  - '116cd.cn'
+  - '116cd.com'
+  - '116cd.net'
+  - 'anxia.com'
+  - 'sq.cc'

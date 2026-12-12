@@ -1,0 +1,13 @@
+# rutracker
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/rutracker.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'maintracker.org'
+  - 'rutracker.cc'
+  - 'rutracker.cr'
+  - 'rutracker.me'
+  - 'rutracker.net'
+  - 'rutracker.nl'
+  - 'rutracker.org'
+  - 'rutracker.wiki'
+  - 'rutrk.org'

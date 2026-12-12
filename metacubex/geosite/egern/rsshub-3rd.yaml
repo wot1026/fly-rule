@@ -1,0 +1,23 @@
+# rsshub-3rd
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/rsshub-3rd.list 转换，请勿手工编辑
+# 规则数: 19
+domain_set:
+  - 'holoxx.f5.si'
+  - 'hub.slarker.me'
+  - 'rss.4040940.xyz'
+  - 'rss.datuan.dev'
+  - 'rss.littlebaby.life'
+  - 'rss.owo.nz'
+  - 'rss.wudifeixue.com'
+  - 'rsshub.asailor.org'
+  - 'rsshub.email-once.com'
+  - 'rsshub.henry.wang'
+  - 'rsshub.isrss.com'
+  - 'rsshub.ktachibana.party'
+  - 'rsshub.pseudoyu.com'
+  - 'rsshub.rss.tips'
+  - 'rsshub.rssforever.com'
+  - 'rsshub.umzzz.com'
+  - 'rsshub.woodland.cafe'
+  - 'rsshub2.asailor.org'
+  - 'yangzhi.app'

@@ -1,0 +1,16 @@
+# juejin
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/juejin.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, p1-juejin.byteimg.com, proxy
+host, p2-juejin.byteimg.com, proxy
+host, p3-juejin.byteimg.com, proxy
+host, p4-juejin.byteimg.com, proxy
+host, p5-juejin.byteimg.com, proxy
+host, p6-juejin.byteimg.com, proxy
+host, p7-juejin.byteimg.com, proxy
+host, p8-juejin.byteimg.com, proxy
+host, p9-juejin.byteimg.com, proxy
+host-suffix, juejin.cn, proxy
+host-suffix, juejin.im, proxy
+host-suffix, xitu.io, proxy

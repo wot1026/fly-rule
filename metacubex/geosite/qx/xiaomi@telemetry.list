@@ -1,0 +1,12 @@
+# xiaomi@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xiaomi@telemetry.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, data.mistat.india.xiaomi.com, proxy
+host-suffix, data.mistat.intl.xiaomi.com, proxy
+host-suffix, data.mistat.rus.xiaomi.com, proxy
+host-suffix, data.mistat.xiaomi.com, proxy
+host-suffix, logupdate.avlyun.sec.miui.com, proxy
+host-suffix, sentry.d.mi.com, proxy
+host-suffix, sentry.d.xiaomi.net, proxy
+host-suffix, stats.music.xiaomi.com, proxy

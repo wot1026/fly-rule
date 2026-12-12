@@ -1,0 +1,13 @@
+# talkatone
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/talkatone.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, agkn.com, proxy
+host-suffix, cohere.com, proxy
+host-suffix, inmobi.com, proxy
+host-suffix, ip-api.com, proxy
+host-suffix, kochava.com, proxy
+host-suffix, mobilefuse.com, proxy
+host-suffix, talkatone.com, proxy
+host-suffix, tktn.at, proxy
+host-suffix, tktn.be, proxy

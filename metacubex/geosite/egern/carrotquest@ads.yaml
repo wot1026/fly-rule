@@ -1,0 +1,15 @@
+# carrotquest@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/carrotquest@ads.list 转换，请勿手工编辑
+# 规则数: 11
+domain_set:
+  - 'api-eu.carrotquest.app'
+  - 'api-eu.carrotquest.io'
+  - 'api-ru.carrotquest.app'
+  - 'api-ru.carrotquest.io'
+  - 'api-secure.carrotquest.app'
+  - 'api-secure.carrottrack.app'
+  - 'api.carrotquest.app'
+  - 'api.carrotquest.io'
+  - 'api.carrottrack.app'
+  - 'api.dashly.app'
+  - 'api.dashlytrack.app'

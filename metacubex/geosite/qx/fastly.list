@@ -1,0 +1,13 @@
+# fastly
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/fastly.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, fastly-edge.com, proxy
+host-suffix, fastly-insights.com, proxy
+host-suffix, fastly-terrarium.com, proxy
+host-suffix, fastly.com, proxy
+host-suffix, fastly.io, proxy
+host-suffix, fastly.net, proxy
+host-suffix, fastlydns.net, proxy
+host-suffix, fastlylabs.com, proxy
+host-suffix, fastlylb.net, proxy

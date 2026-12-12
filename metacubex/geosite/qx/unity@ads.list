@@ -1,0 +1,12 @@
+# unity@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/unity@ads.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, analytics.cloud.unity3d.com, proxy
+host-suffix, config.uca.cloud.unity3d.com, proxy
+host-suffix, cdp.cloud.unity3d.com, proxy
+host-suffix, prd-lender.cdp.internal.unity3d.com, proxy
+host-suffix, iads.unity3d.com, proxy
+host-suffix, perf.cloud.unity3d.com, proxy
+host-suffix, perf-events.cloud.unity3d.com, proxy
+host-suffix, unityads.unity3d.com, proxy

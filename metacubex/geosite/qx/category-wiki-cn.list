@@ -1,0 +1,19 @@
+# category-wiki-cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-wiki-cn.list 转换，请勿手工编辑
+# 规则数: 15
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, app.moegirl.org.cn, proxy
+host, storage.moegirl.org.cn, proxy
+host-suffix, allhistory.com, proxy
+host-suffix, fgo.wiki, proxy
+host-suffix, mbalib.com, proxy
+host-suffix, sec-wiki.com, proxy
+host-suffix, shidianbaike.com, proxy
+host-suffix, chaz.fun, proxy
+host-suffix, huijistatic.com, proxy
+host-suffix, huijiwiki.com, proxy
+host-suffix, mcmod.cn, proxy
+host-suffix, pwsannong.com, proxy
+host-suffix, qiuwenbaike.cn, proxy
+host-suffix, qiuwen.wiki, proxy
+host-suffix, zdic.net, proxy

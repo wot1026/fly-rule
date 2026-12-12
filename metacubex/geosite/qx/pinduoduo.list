@@ -1,0 +1,11 @@
+# pinduoduo
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pinduoduo.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, pddcdn.com, proxy
+host-suffix, pddim.com, proxy
+host-suffix, pddpic.com, proxy
+host-suffix, pddugc.com, proxy
+host-suffix, pinduoduo.com, proxy
+host-suffix, pinduoduo.net, proxy
+host-suffix, yangkeduo.com, proxy

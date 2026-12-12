@@ -1,0 +1,13 @@
+# comssone
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/comssone.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, comss.club, proxy
+host-suffix, comss.info, proxy
+host-suffix, comss.me, proxy
+host-suffix, comss.net, proxy
+host-suffix, comss.news, proxy
+host-suffix, comss.one, proxy
+host-suffix, comss.online, proxy
+host-suffix, comss.org, proxy
+host-suffix, comss.ru, proxy

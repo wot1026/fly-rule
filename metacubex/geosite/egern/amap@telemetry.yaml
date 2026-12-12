@@ -1,0 +1,8 @@
+# amap@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/amap@telemetry.list 转换，请勿手工编辑
+# 规则数: 4
+domain_suffix_set:
+  - 'adashx.ut.amap.com'
+  - 'dualstack-logs.amap.com'
+  - 'logs.amap.com'
+  - 'v6-adashx.ut.amap.com'

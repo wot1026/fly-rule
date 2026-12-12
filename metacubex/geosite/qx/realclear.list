@@ -1,0 +1,21 @@
+# realclear
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/realclear.list 转换，请勿手工编辑
+# 规则数: 17
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, realclear.com, proxy
+host-suffix, realclearbooks.com, proxy
+host-suffix, realcleardefense.com, proxy
+host-suffix, realcleareducation.com, proxy
+host-suffix, realclearenergy.org, proxy
+host-suffix, realclearfoundation.org, proxy
+host-suffix, realclearhealth.com, proxy
+host-suffix, realclearhistory.com, proxy
+host-suffix, realclearinvestigations.com, proxy
+host-suffix, realclearlife.com, proxy
+host-suffix, realclearmarkets.com, proxy
+host-suffix, realclearpolicy.com, proxy
+host-suffix, realclearpolitics.com, proxy
+host-suffix, realclearpublicaffairs.com, proxy
+host-suffix, realclearreligion.org, proxy
+host-suffix, realclearscience.com, proxy
+host-suffix, realclearworld.com, proxy

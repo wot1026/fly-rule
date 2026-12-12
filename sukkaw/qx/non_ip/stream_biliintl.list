@@ -1,0 +1,11 @@
+# non_ip/stream_biliintl
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 6
+# 跳过该客户端表达不了的 1 条（PROCESS-NAME），例: PROCESS-NAME,com.bstar.intl
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, this_ruleset_is_made_by_sukkaw.ruleset.skk.moe, proxy
+host-suffix, bilibili.tv, proxy
+host-suffix, biliintl.com, proxy
+host, apm-misaka.biliapi.net, proxy
+host, upos-bstar-mirrorakam.akamaized.net, proxy
+host, upos-bstar1-mirrorakam.akamaized.net, proxy

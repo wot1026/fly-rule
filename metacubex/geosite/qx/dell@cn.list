@@ -1,0 +1,11 @@
+# dell@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dell@cn.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, dell-brand.com, proxy
+host-suffix, dell.com.cn, proxy
+host-suffix, dell-alw.com, proxy
+host-suffix, dellemc.com.cn, proxy
+host-suffix, dellmobile.cn, proxy
+host-suffix, delltechnologies.com.cn, proxy
+host-suffix, platform.dell.com, proxy

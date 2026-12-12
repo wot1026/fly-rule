@@ -1,0 +1,23 @@
+# ok
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ok.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, st-ok-pts.cdn-vk.ru, proxy
+host, st-ok.cdn-vk.ru, proxy
+host-suffix, odnoklassniki.eu, proxy
+host-suffix, odnoklassniki.lv, proxy
+host-suffix, odkl.ru, proxy
+host-suffix, odnoklasniki.by, proxy
+host-suffix, odnoklasniki.ua, proxy
+host-suffix, odnoklassniki.am, proxy
+host-suffix, odnoklassniki.by, proxy
+host-suffix, okcdn.ru, proxy
+host-suffix, insideok.ru, proxy
+host-suffix, odnoklassniki.ru, proxy
+host-suffix, apiok.ru, proxy
+host-suffix, odnoklassniki.tj, proxy
+host-suffix, ok.me, proxy
+host-suffix, ok.ru, proxy
+host-suffix, okl.lt, proxy
+host-suffix, oktech.ru, proxy
+host-suffix, odnoklassniki.co.ee, proxy

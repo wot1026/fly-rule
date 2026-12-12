@@ -1,0 +1,17 @@
+# zto-express
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/zto-express.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ztoapp.com, proxy
+host-suffix, izto.com, proxy
+host-suffix, tuxi.com, proxy
+host-suffix, zt-express.com, proxy
+host-suffix, zto.cn, proxy
+host-suffix, zto.com, proxy
+host-suffix, zto.net, proxy
+host-suffix, 95311.com, proxy
+host-suffix, ztoglobal.com, proxy
+host-suffix, ztogroup.com, proxy
+host-suffix, ztoyh.com, proxy
+host-suffix, izto.com.cn, proxy
+host-suffix, mlzt.com.cn, proxy

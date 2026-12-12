@@ -1,0 +1,11 @@
+# hanyi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hanyi.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, hellofontpreview.oss-cn-beijing.aliyuncs.com, proxy
+host, hellowebfonts.oss-cn-beijing.aliyuncs.com, proxy
+host-suffix, hanyi.com, proxy
+host-suffix, hellofont.cn, proxy
+host-suffix, hellowebfont.com, proxy
+host-suffix, hanyi.com.cn, proxy
+host-suffix, fontstar.com.cn, proxy

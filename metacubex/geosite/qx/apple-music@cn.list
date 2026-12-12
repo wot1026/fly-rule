@@ -1,0 +1,11 @@
+# apple-music@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/apple-music@cn.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, amp-api-edge.music.apple.com, proxy
+host, amp-api.music.apple.com, proxy
+host, js-cdn.music.apple.com, proxy
+host, music.apple.com, proxy
+host, musicstatus.music.apple.com, proxy
+host, play.music.apple.com, proxy
+host, speedysub.music.apple.com, proxy

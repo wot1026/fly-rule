@@ -1,0 +1,17 @@
+# google-registry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/google-registry.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, charlestonroadregistry.com, proxy
+host-suffix, crr.com, proxy
+host-suffix, registry.google, proxy
+host-suffix, get.app, proxy
+host-suffix, get.dev, proxy
+host-suffix, get.how, proxy
+host-suffix, get.new, proxy
+host-suffix, get.page, proxy
+host-suffix, get.rsvp, proxy
+host-suffix, hey.boo, proxy
+host-suffix, iam.soy, proxy
+host-suffix, new.day, proxy
+host-suffix, xn--p8j9a0d9c9a.xn--q9jyb4c, proxy

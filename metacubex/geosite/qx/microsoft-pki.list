@@ -1,0 +1,10 @@
+# microsoft-pki
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/microsoft-pki.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, crl.microsoft.com, proxy
+host, mscrl.microsoft.com, proxy
+host, ocsp.microsoft.com, proxy
+host, oneocsp.microsoft.com, proxy
+host, www.microsoft.com, proxy
+host-suffix, msocsp.com, proxy

@@ -1,0 +1,10 @@
+# meadjohnson
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/meadjohnson.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, meadjohnson.com, proxy
+host-suffix, meadjohnson.net, proxy
+host-suffix, meadjohnson.com.hk, proxy
+host-suffix, meadjohnson.com.tw, proxy
+host-suffix, enfinitas.com.cn, proxy
+host-suffix, meadjohnson.com.cn, proxy

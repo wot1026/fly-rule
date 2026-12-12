@@ -1,0 +1,11 @@
+# asahi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/asahi.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, asahishimbun.sc.omtrdc.net, proxy
+host-suffix, aiasahi.jp, proxy
+host-suffix, asagaku.com, proxy
+host-suffix, asahi.com, proxy
+host-suffix, asahicom.jp, proxy
+host-suffix, nikkansports.com, proxy
+host-suffix, asakonet.co.jp, proxy

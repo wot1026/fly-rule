@@ -1,0 +1,14 @@
+# tcl@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/tcl@ads.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'ads-uo.api.leiniao.com'
+  - 'ads-ut.api.leiniao.com'
+  - 'ads.api.my7v.com'
+  - 'euads-o.api.leiniao.com'
+  - 'hwads-t.api.my7v.com'
+  - 'testads.api.my7v.com'
+  - 'ads-api-o.api.leiniao.com'
+  - 'ads-o.res.leiniao.com'
+  - 'ads-api-t.my7v.com'
+  - 'isms-o.api.my7v.com'

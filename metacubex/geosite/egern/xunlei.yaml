@@ -1,0 +1,17 @@
+# xunlei
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xunlei.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - '8uri.cn'
+  - 'kanimg.com'
+  - 'sandai.net'
+  - 'thunderurl.com'
+  - 'xunlei.com'
+  - '00cdn.com'
+  - '88cdn.com'
+  - 'p2cdn.com'
+  - 'thundercdn.com'
+  - 'xycloud.com'
+  - 'xycdn.com'
+  - 'guangyacdn.com'
+  - 'guangyapan.com'

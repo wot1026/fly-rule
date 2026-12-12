@@ -1,0 +1,12 @@
+# category-scholar-ir
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-scholar-ir.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'ac.ir'
+  - 'edu.ir'
+  - 'iranlms.ir'
+  - 'jtt.ir'
+  - 'sanjesh.org'
+  - 'sharif.edu'
+  - 'sharif.ir'
+  - 'srttu.edu'

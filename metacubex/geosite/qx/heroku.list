@@ -1,0 +1,16 @@
+# heroku
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/heroku.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, heroku.co, proxy
+host-suffix, heroku.com, proxy
+host-suffix, heroku.me, proxy
+host-suffix, herokuapp.com, proxy
+host-suffix, herokucdn.com, proxy
+host-suffix, herokucharge.com, proxy
+host-suffix, herokussl.com, proxy
+host-suffix, heroku-app.com, proxy
+host-suffix, heroku-charge.com, proxy
+host-suffix, codei.sh, proxy
+host-suffix, codeish.co, proxy
+host-suffix, codeish.io, proxy

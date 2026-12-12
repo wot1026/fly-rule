@@ -1,0 +1,24 @@
+# iqiyi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/iqiyi.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 71.am, proxy
+host-suffix, iqiyi.com, proxy
+host-suffix, iqiyipic.com, proxy
+host-suffix, pps.tv, proxy
+host-suffix, ppsimg.com, proxy
+host-suffix, qiyi.com, proxy
+host-suffix, qiyipic.com, proxy
+host-suffix, qy.net, proxy
+host-suffix, 71edge.com, proxy
+host-suffix, iq.com, proxy
+host-suffix, ad.m.iqiyi.com, proxy
+host-suffix, afp.iqiyi.com, proxy
+host-suffix, c.uaa.iqiyi.com, proxy
+host-suffix, cloudpush.iqiyi.com, proxy
+host-suffix, cupid.iqiyi.com, proxy
+host-suffix, ifacelog.iqiyi.com, proxy
+host-suffix, mbdlog.iqiyi.com, proxy
+host-suffix, msg.video.qiyi.com, proxy
+host-suffix, msg2.video.qiyi.com, proxy
+host-suffix, policy.video.iqiyi.com, proxy

@@ -1,0 +1,12 @@
+# gmo-internet@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/gmo-internet@cn.list 转换，请勿手工编辑
+# 规则数: 7
+domain_set:
+  - 'cdn.globalsigncdn.com.cdn.cloudflare.net'
+  - 'crl.globalsign.net'
+domain_suffix_set:
+  - 'alphassl.com'
+  - 'easy-signing.com'
+  - 'globalsign.cn'
+  - 'globalsign.com'
+  - 'globalsigncdn.com'

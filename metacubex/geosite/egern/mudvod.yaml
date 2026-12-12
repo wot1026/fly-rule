@@ -1,0 +1,14 @@
+# mudvod
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mudvod.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'biggggg.com'
+  - 'mudvod.tv'
+  - 'nbys.tv'
+  - 'nbys1.tv'
+  - 'nbyy.tv'
+  - 'newpppp.com'
+  - 'nivod.tv'
+  - 'nivodi.tv'
+  - 'nivodz.com'
+  - 'vod360.net'

@@ -1,0 +1,16 @@
+# trae
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/trae.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, doudou.com, proxy
+host-suffix, marscode.cn, proxy
+host-suffix, mcbaas.work, proxy
+host-suffix, mcdemo.show, proxy
+host-suffix, mchost.guru, proxy
+host-suffix, mcprev.cn, proxy
+host-suffix, tcwqqdy.guru, proxy
+host-suffix, trae.cn, proxy
+host-suffix, trae.guru, proxy
+host-suffix, yoma.cn, proxy
+host-suffix, marscode.com.cn, proxy
+host-suffix, trae.com.cn, proxy

@@ -1,0 +1,9 @@
+# bitwarden
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/bitwarden.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, bitwarden.com, proxy
+host-suffix, bitwarden.eu, proxy
+host-suffix, bitwarden.net, proxy
+host-suffix, btwrdn.co, proxy
+host-suffix, btwrdn.com, proxy

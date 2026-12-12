@@ -1,0 +1,22 @@
+# category-enhance-gaming
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-enhance-gaming.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, battleye.com, proxy
+host-suffix, bluestacks.com, proxy
+host-suffix, maa.plus, proxy
+host-suffix, prts.plus, proxy
+host-suffix, poi.moe, proxy
+host-suffix, thetrackernetwork.com, proxy
+host-suffix, tracker.gg, proxy
+host-suffix, tracker.network, proxy
+host-suffix, playcover.io, proxy
+host-suffix, fflogs.com, proxy
+host-suffix, rpglogs.com, proxy
+host-suffix, playcover.workers.dev, proxy
+host-suffix, ldmnq.com, proxy
+host-suffix, lsplayer.com, proxy
+host-suffix, yeshen.com, proxy
+host-suffix, heavenlywind.cc, proxy
+host-suffix, steampp.net, proxy
+host-suffix, rpglogs.cn, proxy

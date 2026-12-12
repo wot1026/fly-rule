@@ -1,0 +1,18 @@
+# pchome
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pchome.list 转换，请勿手工编辑
+# 规则数: 13
+domain_set:
+  - 'ecapi-pchome.cdn.hinet.net'
+  - 'pchomeonline.com.tw'
+domain_suffix_set:
+  - 'ecimg.tw'
+  - 'pchomeec.tw'
+  - 'pcloud.tw'
+  - 'pchome.com.tw'
+  - 'pchomeonline.com.tw'
+  - 'pchomepay.com.tw'
+  - 'pcstore.com.tw'
+  - 'piapp.com.tw'
+  - 'rakuya.com.tw'
+  - 'tagapie.com.tw'
+  - 'toget.com.tw'

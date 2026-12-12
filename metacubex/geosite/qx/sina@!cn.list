@@ -1,0 +1,11 @@
+# sina@!cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/sina@!cn.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hk.weibo.com, proxy
+host-suffix, my.weibo.com, proxy
+host-suffix, overseas.weibo.com, proxy
+host-suffix, sg.weibo.com, proxy
+host-suffix, th.weibo.com, proxy
+host-suffix, tw.weibo.com, proxy
+host-suffix, us.weibo.com, proxy

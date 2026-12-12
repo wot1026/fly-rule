@@ -1,0 +1,18 @@
+# category-consent-management
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-consent-management.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, appconsent.io, proxy
+host-suffix, axept.io, proxy
+host-suffix, cdn-cookieyes.com, proxy
+host-suffix, consentmanager.net, proxy
+host-suffix, consentpro.com, proxy
+host-suffix, cookiebot.com, proxy
+host-suffix, cookielaw.org, proxy
+host-suffix, cookiepro.com, proxy
+host-suffix, cookieyes.com, proxy
+host-suffix, onetrust.com, proxy
+host-suffix, osano.com, proxy
+host-suffix, termly.io, proxy
+host-suffix, trustarc.com, proxy
+host-suffix, usercentrics.eu, proxy

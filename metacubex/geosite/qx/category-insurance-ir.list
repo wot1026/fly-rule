@@ -1,0 +1,23 @@
+# category-insurance-ir
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-insurance-ir.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, iraninsurance.ir, proxy
+host-suffix, mellatinsurance.com, proxy
+host-suffix, bimehasia.com, proxy
+host-suffix, karafarin-insurance.ir, proxy
+host-suffix, dana-insurance.com, proxy
+host-suffix, dayins.com, proxy
+host-suffix, hafezinsurance.ir, proxy
+host-suffix, tins.ir, proxy
+host-suffix, bimeh.com, proxy
+host-suffix, alborzinsurance.ir, proxy
+host-suffix, bimeonline.com, proxy
+host-suffix, novininsurance.com, proxy
+host-suffix, omid-insurance.ir, proxy
+host-suffix, parsianinsurance.ir, proxy
+host-suffix, razi-insurance.ir, proxy
+host-suffix, risc.ir, proxy
+host-suffix, sinainsurance.com, proxy
+host-suffix, tamin.ir, proxy
+host-suffix, ihio.gov.ir, proxy

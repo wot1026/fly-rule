@@ -1,0 +1,24 @@
+# nike@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/nike@cn.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, just-do-it.cn, proxy
+host-suffix, nike-shox.cn, proxy
+host-suffix, nike.cn, proxy
+host-suffix, nikebetterworld.cn, proxy
+host-suffix, nikebetterworld.com.cn, proxy
+host-suffix, nikechina.cn, proxy
+host-suffix, nikegolf.cn, proxy
+host-suffix, nikeid.cn, proxy
+host-suffix, nikeid.com.cn, proxy
+host-suffix, nikeinc.com.cn, proxy
+host-suffix, nikelab.cn, proxy
+host-suffix, nikelab.com.cn, proxy
+host-suffix, nikeliuxiang.cn, proxy
+host-suffix, nikeliuxiang.com.cn, proxy
+host-suffix, nikemall.cn, proxy
+host-suffix, nikemall.com.cn, proxy
+host-suffix, nikerunclub.cn, proxy
+host-suffix, nikerunclub.com.cn, proxy
+host-suffix, nikerunning.com.cn, proxy
+host-suffix, nikestore.cn, proxy

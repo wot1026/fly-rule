@@ -1,0 +1,17 @@
+# non_ip/my_tw
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host, javdb.com, proxy
+host, mhgui.com, proxy
+host, avbebe.com, proxy
+host, yymanhua.com, proxy
+host-suffix, cdn.hinet.net, proxy
+host, av.jkforum.net, proxy
+host, www.yymanhua.com, proxy
+host, www.manhuagui.com, proxy
+host-wildcard, *.ffzy-online?.com, proxy
+host-wildcard, *.ffzy-play?.com, proxy
+host-wildcard, *.lz-cdn?.com, proxy
+host-wildcard, *.lz-cdn??.com, proxy

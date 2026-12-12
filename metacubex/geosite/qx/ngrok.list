@@ -1,0 +1,15 @@
+# ngrok
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ngrok.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, equinox.io, proxy
+host-suffix, ngrok-agent.com, proxy
+host-suffix, ngrok-free.app, proxy
+host-suffix, ngrok-free.dev, proxy
+host-suffix, ngrok-free.pizza, proxy
+host-suffix, ngrok.app, proxy
+host-suffix, ngrok.com, proxy
+host-suffix, ngrok.dev, proxy
+host-suffix, ngrok.io, proxy
+host-suffix, ngrok.pizza, proxy
+host-suffix, ngrok.pro, proxy

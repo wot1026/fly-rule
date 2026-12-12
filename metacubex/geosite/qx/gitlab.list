@@ -1,0 +1,9 @@
+# gitlab
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/gitlab.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, gitlab-assets.oss-cn-hongkong.aliyuncs.com, proxy
+host-suffix, gitlab.com, proxy
+host-suffix, gitlab.io, proxy
+host-suffix, gitlab.net, proxy
+host-suffix, gitlab-static.net, proxy

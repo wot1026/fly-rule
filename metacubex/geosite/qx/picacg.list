@@ -1,0 +1,17 @@
+# picacg
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/picacg.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, bikaa.xyz, proxy
+host-suffix, bikac.xyz, proxy
+host-suffix, bikaios.xyz, proxy
+host-suffix, manhuabika.com, proxy
+host-suffix, picacgp.com, proxy
+host-suffix, picacgy.com, proxy
+host-suffix, picacn.xyz, proxy
+host-suffix, picacomic.com, proxy
+host-suffix, picacomic.xyz, proxy
+host-suffix, wikawika.xyz, proxy
+host-suffix, diwodiwo.xyz, proxy
+host, ad-channel.diwodiwo.xyz, proxy
+host, ad-display.diwodiwo.xyz, proxy

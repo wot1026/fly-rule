@@ -1,0 +1,17 @@
+# kurogames
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kurogames.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, kurobbs.com, proxy
+host-suffix, kurogame.com, proxy
+host-suffix, kurogame.xyz, proxy
+host-suffix, kurogames.com, proxy
+host-suffix, aki-game.com, proxy
+host-suffix, aki-game2.com, proxy
+host-suffix, wutheringwaves.cn, proxy
+host-suffix, kurogame-service.com, proxy
+host-suffix, kurogame.net, proxy
+host-suffix, kurogames-ads.com, proxy
+host-suffix, kurogames.net, proxy
+host-suffix, aki-game.net, proxy
+host-suffix, aki-game2.net, proxy

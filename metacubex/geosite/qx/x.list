@@ -1,0 +1,32 @@
+# x
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/x.list 转换，请勿手工编辑
+# 规则数: 28
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, twitter.com, proxy
+host-suffix, twttr.com, proxy
+host-suffix, grokipedia.com, proxy
+host-suffix, x.ai, proxy
+host-suffix, grok.com, proxy
+host-suffix, twitter.jp, proxy
+host-suffix, twitter.biz, proxy
+host-suffix, pscp.tv, proxy
+host-suffix, t.co, proxy
+host-suffix, tellapart.com, proxy
+host-suffix, tweetdeck.com, proxy
+host-suffix, twimg.com, proxy
+host-suffix, grokbot.com, proxy
+host-suffix, twittercommunity.com, proxy
+host-suffix, vine.co, proxy
+host-suffix, periscope.tv, proxy
+host-suffix, cms-twdigitalassets.com, proxy
+host-suffix, twitpic.com, proxy
+host-suffix, twitterflightschool.com, proxy
+host-suffix, twitterinc.com, proxy
+host-suffix, twitteroauth.com, proxy
+host-suffix, twitterstat.us, proxy
+host-suffix, twtrdns.net, proxy
+host-suffix, x.com, proxy
+host-suffix, twttr.net, proxy
+host-suffix, twvid.com, proxy
+host-suffix, twitter.map.fastly.net, proxy
+host-suffix, ads-twitter.com, proxy

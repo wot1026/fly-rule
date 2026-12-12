@@ -1,0 +1,9 @@
+# hinet-eca
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hinet-eca.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, eca.hinet.net, proxy
+host-suffix, pki.hinet.net, proxy
+host-suffix, publicca.hinet.net, proxy
+host-suffix, tls.hinet.net, proxy
+host-suffix, gtlsca.nat.gov.tw, proxy

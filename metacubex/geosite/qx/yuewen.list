@@ -1,0 +1,26 @@
+# yuewen
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yuewen.list 转换，请勿手工编辑
+# 规则数: 22
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, aireads.cn, proxy
+host-suffix, chatdrama.cn, proxy
+host-suffix, chatdrama.net, proxy
+host-suffix, chatqidian.cn, proxy
+host-suffix, chatqidian.net, proxy
+host-suffix, chattext.cn, proxy
+host-suffix, chatwrite.net, proxy
+host-suffix, chatxiaoxiang.com, proxy
+host-suffix, chatyuewen.cn, proxy
+host-suffix, dishu3.com, proxy
+host-suffix, hongxiu.com, proxy
+host-suffix, qdmm.com, proxy
+host-suffix, qidian.com, proxy
+host-suffix, readnovel.com, proxy
+host-suffix, rongshuxia.com, proxy
+host-suffix, tingbook.com, proxy
+host-suffix, xs.cn, proxy
+host-suffix, xs8.cn, proxy
+host-suffix, xxsy.net, proxy
+host-suffix, xxsypro.com, proxy
+host-suffix, yuewen.com, proxy
+host-suffix, webnovel.com, proxy

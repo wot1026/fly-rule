@@ -1,0 +1,12 @@
+# annas-archive
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/annas-archive.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'annas-archive.gd'
+  - 'annas-archive.gl'
+  - 'annas-archive.in'
+  - 'annas-archive.li'
+  - 'annas-archive.org'
+  - 'annas-archive.pk'
+  - 'annas-archive.pm'
+  - 'annas-archive.se'

@@ -1,0 +1,23 @@
+# adguard
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/adguard.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'adguard.app'
+  - 'adguard.com'
+  - 'adguard.info'
+  - 'adguard.io'
+  - 'adguard.org'
+  - 'adguardaccount.com'
+  - 'adguardaccount.net'
+  - 'adguardcdn.com'
+  - 'adtidy.net'
+  - 'adtidy.org'
+  - 'agrd.eu'
+  - 'agrd.io'
+  - 'adguard-dns.com'
+  - 'adguard-dns.io'
+  - 'adguard-mail.com'
+  - 'mask.me'
+  - 'adguard-vpn.com'
+  - 'adguard-vpn.online'
+  - 'adguardvpn.com'

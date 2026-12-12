@@ -1,0 +1,15 @@
+# dingtalk
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dingtalk.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ddurl.to, proxy
+host-suffix, dingding.xin, proxy
+host-suffix, dingstore.cn, proxy
+host-suffix, dingtalk.cn, proxy
+host-suffix, dingtalk.com, proxy
+host-suffix, dingtalk.net, proxy
+host-suffix, dingtalkapps.com, proxy
+host-suffix, dingtalkcloud.com, proxy
+host-suffix, laiwang.com, proxy
+host-suffix, lwurl.to, proxy
+host-suffix, ztna-dingtalk.com, proxy

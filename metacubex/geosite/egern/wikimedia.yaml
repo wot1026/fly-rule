@@ -1,0 +1,22 @@
+# wikimedia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wikimedia.list 转换，请勿手工编辑
+# 规则数: 18
+domain_suffix_set:
+  - 'mediawiki.org'
+  - 'wikibooks.org'
+  - 'wikidata.org'
+  - 'wikimediafoundation.org'
+  - 'wikimedia.org'
+  - 'wikinews.org'
+  - 'wikipedia.org'
+  - 'wikiquote.org'
+  - 'wikisource.org'
+  - 'wikiversity.org'
+  - 'wikivoyage.org'
+  - 'wiktionary.org'
+  - 'wmfusercontent.org'
+  - 'w.wiki'
+  - 'toolforge.org'
+  - 'wikimediacloud.org'
+  - 'wmcloud.org'
+  - 'wmflabs.org'

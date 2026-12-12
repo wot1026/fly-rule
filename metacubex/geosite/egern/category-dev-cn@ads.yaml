@@ -1,0 +1,10 @@
+# category-dev-cn@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-dev-cn@ads.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'badjs.weixinbridge.com'
+  - 'ads.unitychina.cn'
+  - 'splash-ads.cdn.unity.cn'
+  - 'splash-ads.unitychina.cn'
+  - 'unityads.unity.cn'
+  - 'unityads.unitychina.cn'

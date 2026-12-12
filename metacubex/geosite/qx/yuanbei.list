@@ -1,0 +1,9 @@
+# yuanbei
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yuanbei.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, i2oo.cn, proxy
+host-suffix, laoban100.com, proxy
+host-suffix, shengyi.ai, proxy
+host-suffix, shengyizhuanjia.com, proxy
+host-suffix, yuanbei.biz, proxy

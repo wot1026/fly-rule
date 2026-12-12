@@ -1,0 +1,9 @@
+# xvideos
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xvideos.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'xv-ru.com'
+  - 'xvideos-ar.com'
+  - 'xvideos-cdn.com'
+  - 'xvideos-india.com'
+  - 'xvideos.com'

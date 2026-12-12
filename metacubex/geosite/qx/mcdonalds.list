@@ -1,0 +1,47 @@
+# mcdonalds
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mcdonalds.list 转换，请勿手工编辑
+# 规则数: 43
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, aboutmcdonalds.com, proxy
+host-suffix, mcdonaldsarabia.com, proxy
+host-suffix, mcdonaldsapps.com, proxy
+host-suffix, mcdonalds.hk, proxy
+host-suffix, mcdonalds.com, proxy
+host-suffix, mcdonalds.se, proxy
+host-suffix, mcdindia.com, proxy
+host-suffix, mcdonalds.no, proxy
+host-suffix, mcdindonesia.com, proxy
+host-suffix, mcdonalds.it, proxy
+host-suffix, mcdonalds.ca, proxy
+host-suffix, mcdonalds-online.com, proxy
+host-suffix, mcdonalds.be, proxy
+host-suffix, mcd.com, proxy
+host-suffix, happymealdigital.com, proxy
+host-suffix, happymeal.com, proxy
+host-suffix, mcdonalds.co.id, proxy
+host-suffix, happymeal.com.au, proxy
+host-suffix, happymeal.co.nz, proxy
+host-suffix, mcdelivery.com.tw, proxy
+host-suffix, mcdonalds.co.kr, proxy
+host-suffix, mcdelivery.co.kr, proxy
+host-suffix, mcdelivery.com.my, proxy
+host-suffix, mcdelivery.com.ph, proxy
+host-suffix, mcdelivery.com.sg, proxy
+host-suffix, mcd-holdings.co.jp, proxy
+host-suffix, mcdonalds.co.jp, proxy
+host-suffix, mcdonalds.com.tw, proxy
+host-suffix, mcdelivery.co.id, proxy
+host-suffix, mcdelivery.co.in, proxy
+host-suffix, mcdonalds.co.nz, proxy
+host-suffix, mcdonalds.co.uk, proxy
+host-suffix, mcdonalds.com.hk, proxy
+host-suffix, mcdonalds.com.lb, proxy
+host-suffix, mcdonalds.com.my, proxy
+host-suffix, mcdonalds.com.ph, proxy
+host-suffix, mcdonalds.com.au, proxy
+host-suffix, mcdelivery.com.au, proxy
+host-suffix, mcdonaldsparties.co.nz, proxy
+host-suffix, 4008-517-517.cn, proxy
+host-suffix, mcd.cn, proxy
+host-suffix, mcdchina.net, proxy
+host-suffix, mcdonalds.com.cn, proxy

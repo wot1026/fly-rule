@@ -1,0 +1,38 @@
+# misskey
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/misskey.list 转换，请勿手工编辑
+# 规则数: 34
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, misskey.io, proxy
+host-suffix, misskeyusercontent.jp, proxy
+host-suffix, oekakiskey.com, proxy
+host-suffix, misskey-square.net, proxy
+host-suffix, gyutte.site, proxy
+host-suffix, trpger.us, proxy
+host-suffix, maniakey.homes, proxy
+host-suffix, mfmf.club, proxy
+host-suffix, sushi.ski, proxy
+host-suffix, submarin.online, proxy
+host-suffix, buicha.social, proxy
+host-suffix, nijimiss.moe, proxy
+host-suffix, misskey.gg, proxy
+host-suffix, misskey.stream, proxy
+host-suffix, misskey.art, proxy
+host-suffix, misskey.cloud, proxy
+host-suffix, misskey.design, proxy
+host-suffix, misskey.flowers, proxy
+host-suffix, 9ineverse.com, proxy
+host-suffix, misskey.gamelore.fun, proxy
+host-suffix, misskey.noellabo.jp, proxy
+host-suffix, misskey.ranranhome.info, proxy
+host-suffix, misskey.always-we-need.games, proxy
+host-suffix, misskey.yukineko.me, proxy
+host-suffix, mk.shrimpia.network, proxy
+host-suffix, mk.yopo.work, proxy
+host-suffix, mof.kemomi.me, proxy
+host-suffix, msk.ilnk.info, proxy
+host-suffix, msk.kitazawa.me, proxy
+host-suffix, misskey.04.si, proxy
+host-suffix, mi.nakn.jp, proxy
+host-suffix, mi.mashiro.site, proxy
+host-suffix, mi.kochudaho.me, proxy
+host-suffix, labo.wovs.tk, proxy

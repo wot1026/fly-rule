@@ -1,0 +1,10 @@
+# cambridge
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/cambridge.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cambridge.org, proxy
+host-suffix, cambridgeschoolshakespeare.com, proxy
+host-suffix, cambridgedigital.net, proxy
+host-suffix, cambridgemaths.org, proxy
+host-suffix, cam.ac.uk, proxy
+host-suffix, dlib.eastview.com, proxy

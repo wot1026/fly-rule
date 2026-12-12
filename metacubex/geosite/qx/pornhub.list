@@ -1,0 +1,13 @@
+# pornhub
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pornhub.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, gaytube.com, proxy
+host-suffix, phncdn.com, proxy
+host-suffix, phprcdn.com, proxy
+host-suffix, porngub.com, proxy
+host-suffix, pornhub-deutsch.net, proxy
+host-suffix, pornhubapparel.com, proxy
+host-suffix, pornhub.com, proxy
+host-suffix, pornhub.org, proxy
+host-suffix, pornhubpremium.com, proxy

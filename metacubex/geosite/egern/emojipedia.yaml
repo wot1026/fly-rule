@@ -1,0 +1,8 @@
+# emojipedia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/emojipedia.list 转换，请勿手工编辑
+# 规则数: 4
+domain_suffix_set:
+  - 'emojipedia.org'
+  - 'worldemojiawards.com'
+  - 'worldemojiday.com'
+  - 'xn--yt8h.la'

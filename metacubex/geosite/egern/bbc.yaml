@@ -1,0 +1,33 @@
+# bbc
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/bbc.list 转换，请勿手工编辑
+# 规则数: 28
+domain_set:
+  - 'aod-pod-uk-live.akamaized.net'
+  - 'as-dash-uk-live.akamaized.net'
+  - 'as-hls-uk-live.akamaized.net'
+  - 've-dash-uk-live.akamaized.net'
+  - 've-uhd-push-uk-live.akamaized.net'
+  - 'vod-dash-uk-live.akamaized.net'
+  - 'vod-dash-ww-live.akamaized.net'
+  - 'vod-hls-uk-live.akamaized.net'
+  - 'vod-sub-uk-live.akamaized.net'
+  - 'vod-thumb-uk-live.akamaized.net'
+  - 'vod-thumb-ww-live.akamaized.net'
+  - 'vs-cmaf-push-uk-live.akamaized.net'
+  - 'vs-cmaf-pushb-ww-live.akamaized.net'
+  - 'vs-hls-push-uk-live.akamaized.net'
+  - 'vs-hls-pushb-uk-live.akamaized.net'
+domain_suffix_set:
+  - 'bbc'
+  - 'bbc-reporting-api.app'
+  - 'bbcverticals.com'
+  - 'bbc.com'
+  - 'bbc.in'
+  - 'bbcpersian.com'
+  - 'bbc.net.uk'
+  - 'bbci.co.uk'
+  - 'bbcmedia.co.uk'
+  - 'bbc.mp-pxcdn.com'
+  - 'bbc.co.uk'
+  - 'bidi.net.uk'
+  - 'bbcfmt.s.llnwi.net'

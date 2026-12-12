@@ -1,0 +1,10 @@
+# oreilly
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/oreilly.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, oreil.ly, proxy
+host-suffix, oreilly.com, proxy
+host-suffix, oreilly.review, proxy
+host-suffix, oreillystatic.com, proxy
+host-suffix, orl.ly, proxy
+host-suffix, oreilly.com.cn, proxy

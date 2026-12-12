@@ -1,0 +1,13 @@
+# rutracker
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/rutracker.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, maintracker.org, proxy
+host-suffix, rutracker.cc, proxy
+host-suffix, rutracker.cr, proxy
+host-suffix, rutracker.me, proxy
+host-suffix, rutracker.net, proxy
+host-suffix, rutracker.nl, proxy
+host-suffix, rutracker.org, proxy
+host-suffix, rutracker.wiki, proxy
+host-suffix, rutrk.org, proxy

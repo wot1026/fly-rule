@@ -1,0 +1,29 @@
+# blizzard
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/blizzard.list 转换，请勿手工编辑
+# 规则数: 25
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, blizzard.nefficient.co.kr, proxy
+host, blzddist1-a.akamaihd.net, proxy
+host, blzddistkr1-a.akamaihd.net, proxy
+host, bnetcmsus-a.akamaihd.net, proxy
+host, bnetproduct-a.akamaihd.net, proxy
+host, bnetshopus.akamaized.net, proxy
+host, blizzcon-a.akamaihd.net, proxy
+host, blzmedia-a.akamaihd.net, proxy
+host, blznav.akamaized.net, proxy
+host-suffix, blizzard.com, proxy
+host-suffix, blizzardgearstore.com, proxy
+host-suffix, blz-contentstack.com, proxy
+host-suffix, battle.net, proxy
+host-suffix, diablo.com, proxy
+host-suffix, diablo3.com, proxy
+host-suffix, diablo4.com, proxy
+host-suffix, diabloimmortal.com, proxy
+host-suffix, firesidegatherings.com, proxy
+host-suffix, playhearthstone.com, proxy
+host-suffix, heroesofthestorm.com, proxy
+host-suffix, playoverwatch.com, proxy
+host-suffix, starcraft.com, proxy
+host-suffix, starcraft2.com, proxy
+host-suffix, playwarcraft3.com, proxy
+host-suffix, worldofwarcraft.com, proxy

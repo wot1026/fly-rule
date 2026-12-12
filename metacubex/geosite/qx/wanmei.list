@@ -1,0 +1,18 @@
+# wanmei
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wanmei.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, laohu.com, proxy
+host-suffix, pwrd.com, proxy
+host-suffix, wanmei.com, proxy
+host-suffix, wmsj.cn, proxy
+host-suffix, wmupd.com, proxy
+host-suffix, allhistory.com, proxy
+host-suffix, chengjiaxiangqin.cn, proxy
+host-suffix, perfectlingo.com, proxy
+host-suffix, pwcinema.com, proxy
+host-suffix, pwesports.cn, proxy
+host-suffix, 111.com, proxy
+host-suffix, 88.com, proxy
+host-suffix, 88y.cn, proxy
+host-suffix, email.cn, proxy

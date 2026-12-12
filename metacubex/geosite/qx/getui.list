@@ -1,0 +1,11 @@
+# getui
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/getui.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, gepush.com, proxy
+host-suffix, getui.cn, proxy
+host-suffix, getui.com, proxy
+host-suffix, getui.net, proxy
+host-suffix, igehuo.com, proxy
+host-suffix, igetui.com, proxy
+host-suffix, igexin.com, proxy

@@ -1,0 +1,28 @@
+# jetbrains
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jetbrains.list 转换，请勿手工编辑
+# 规则数: 24
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, datalore.io, proxy
+host-suffix, intellij.com, proxy
+host-suffix, intellij.net, proxy
+host-suffix, intellij.org, proxy
+host-suffix, jb.gg, proxy
+host-suffix, jetbrains.cloud, proxy
+host-suffix, jetbrains.com, proxy
+host-suffix, jetbrains.dev, proxy
+host-suffix, jetbrains.net, proxy
+host-suffix, jetbrains.org, proxy
+host-suffix, jetbrains.ru, proxy
+host-suffix, jetbrains.space, proxy
+host-suffix, jetbrains.team, proxy
+host-suffix, kotl.in, proxy
+host-suffix, kotlinconf.com, proxy
+host-suffix, kotlinlang.org, proxy
+host-suffix, ktor.io, proxy
+host-suffix, myjetbrains.com, proxy
+host-suffix, talkingkotlin.com, proxy
+host-suffix, youtrack.cloud, proxy
+host-suffix, grazie.ai, proxy
+host-suffix, jetbrains.ai, proxy
+host-suffix, jetbrains.com.cn, proxy
+host-suffix, cdn.jetbrains.com, proxy

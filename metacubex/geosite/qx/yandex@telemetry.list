@@ -1,0 +1,22 @@
+# yandex@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yandex@telemetry.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, appmetrica.yandex.com, proxy
+host-suffix, appmetrica.yandex.net, proxy
+host-suffix, appmetrica.yandex.ru, proxy
+host-suffix, appmetrica.yango.com, proxy
+host-suffix, counter.yandex.ru, proxy
+host-suffix, mc.yandex.ru, proxy
+host-suffix, metrika.yandex.com, proxy
+host-suffix, metrika.yandex.net, proxy
+host-suffix, metrika.yandex.ru, proxy
+host-suffix, webvisor.com, proxy
+host-suffix, webvisor.org, proxy
+host-suffix, yandex-metrica.ru, proxy
+host-suffix, yandexmetrica.com, proxy
+host, analytics.mobile.yandex.net, proxy
+host, log.strm.yandex.ru, proxy
+host, mc.yandex.com, proxy
+host, mc.yandex.net, proxy
+host, mc.yango.com, proxy

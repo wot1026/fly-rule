@@ -1,0 +1,9 @@
+# ip/domestic
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 3
+no_resolve: true
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+ip_cidr_set:
+  - '140.205.1.0/24'
+  - '162.14.0.0/18'

@@ -1,0 +1,23 @@
+# kugou
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kugou.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'fanxingliveshow.com'
+  - 'kgimg.com'
+  - 'kglink.cn'
+  - 'ktv.com'
+  - 'kugoo.com'
+  - 'kugou.com'
+  - 'kugou.net'
+  - 'kugouaudio.com'
+  - 'kugouipv6.com'
+  - 'kugoukid.com'
+  - 'kugouliveshow.com'
+  - 'kugouringtone.com'
+  - 'kugousenior.com'
+  - 'kugoustore.com'
+  - 'kugouvoice.com'
+  - 'kugouyouth.com'
+  - 'ads.service.kugou.com'
+  - 'adserviceretry.kglink.cn'
+  - 'adserviceretry.kugou.com'

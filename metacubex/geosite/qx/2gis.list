@@ -1,0 +1,18 @@
+# 2gis
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/2gis.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 2gis.cz, proxy
+host-suffix, 2gis.uz, proxy
+host-suffix, 2gis.az, proxy
+host-suffix, 2gis.by, proxy
+host-suffix, 2gis.com, proxy
+host-suffix, 2gis.tech, proxy
+host-suffix, 2gis.kg, proxy
+host-suffix, 2gis.ae, proxy
+host-suffix, 2gis.am, proxy
+host-suffix, 2gis.kz, proxy
+host-suffix, 2gis.ru, proxy
+host-suffix, 2gis.tj, proxy
+host-suffix, 2gis.ge, proxy
+host-suffix, 2gis.com.cy, proxy

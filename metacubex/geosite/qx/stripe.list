@@ -1,0 +1,12 @@
+# stripe
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/stripe.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, link.com, proxy
+host-suffix, stripe-terminal-local-reader.net, proxy
+host-suffix, stripe.com, proxy
+host-suffix, stripe.dev, proxy
+host-suffix, stripe.events, proxy
+host-suffix, stripe.global, proxy
+host-suffix, stripe.network, proxy
+host-suffix, stripecdn.com, proxy

@@ -1,0 +1,34 @@
+# category-bank-mm
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-bank-mm.list 转换，请勿手工编辑
+# 规则数: 30
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, tuncommercialbank.com, proxy
+host-suffix, kbzpay.com, proxy
+host-suffix, agdbank.com, proxy
+host-suffix, ayabank.com, proxy
+host-suffix, ysx-mm.com, proxy
+host-suffix, yomabank.com, proxy
+host-suffix, ablmm.com, proxy
+host-suffix, nptsibinbank.com, proxy
+host-suffix, mmtourismbank.com, proxy
+host-suffix, kbzbank.com, proxy
+host-suffix, shwebank.com, proxy
+host-suffix, mabbank.com, proxy
+host-suffix, mwdbank.com, proxy
+host-suffix, mdbankpublic.com, proxy
+host-suffix, mobmyanmar.com, proxy
+host-suffix, firstprivatebank.com.mm, proxy
+host-suffix, mmbbank.com.mm, proxy
+host-suffix, mmftb.gov.mm, proxy
+host-suffix, mminsurance.gov.mm, proxy
+host-suffix, micb.gov.mm, proxy
+host-suffix, meb.gov.mm, proxy
+host-suffix, mcb.com.mm, proxy
+host-suffix, gbank.com.mm, proxy
+host-suffix, abank.com.mm, proxy
+host-suffix, smedevelopmentbank.com.mm, proxy
+host-suffix, chid.com.mm, proxy
+host-suffix, uab.com.mm, proxy
+host-suffix, waveomoney.com.mm, proxy
+host-suffix, cbm.com.mm, proxy
+host-suffix, cbbank.com.mm, proxy

@@ -1,0 +1,12 @@
+# kuaishou@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kuaishou@ads.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, adbkwai.com, proxy
+host-suffix, adkwai.com, proxy
+host-suffix, adukwai.com, proxy
+host-suffix, e.kuaishou.cn, proxy
+host-suffix, e.kuaishou.com, proxy
+host, log-sdk.gifshow.com, proxy
+host, wlog.kuaishou.com, proxy
+host, apilog-web.acfun.cn, proxy

@@ -1,0 +1,9 @@
+# 51job
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/51job.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - '51job.com'
+  - '51jobcdn.com'
+  - 'yingjiesheng.com'
+  - 'yingjiesheng.net'
+  - 'zhiding.com.cn'

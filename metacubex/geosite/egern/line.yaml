@@ -1,0 +1,24 @@
+# line
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/line.list 转换，请勿手工编辑
+# 规则数: 20
+domain_suffix_set:
+  - 'linemobile.com'
+  - 'lin.ee'
+  - 'line-apps-beta.com'
+  - 'line-apps-rc.com'
+  - 'line-apps.com'
+  - 'line-beta.me'
+  - 'line-cdn.net'
+  - 'line-scdn.net'
+  - 'line.me'
+  - 'line.biz'
+  - 'linefriends.com'
+  - 'linecorp.com'
+  - 'nhncorp.jp'
+  - 'linetv.tw'
+  - 'linegame.jp'
+  - 'gcld-line.com'
+  - 'linemyshop.com'
+  - 'lineshoppingseller.com'
+  - 'linefriends.com.tw'
+  - 'line.naver.jp'

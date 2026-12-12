@@ -1,0 +1,12 @@
+# seasun
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/seasun.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, seasungames.cn, proxy
+host-suffix, seasungames.com, proxy
+host-suffix, seasunwbl.com, proxy
+host-suffix, xishanju.com, proxy
+host-suffix, xoyo.com, proxy
+host-suffix, xoyocdn.com, proxy
+host-suffix, cbjq.com, proxy
+host-suffix, testplus.cn, proxy

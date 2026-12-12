@@ -1,0 +1,9 @@
+# patreon
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/patreon.list 转换，请勿手工编辑
+# 规则数: 4
+domain_set:
+  - 'live-patreon-marketing.pantheonsite.io'
+domain_suffix_set:
+  - 'patreon.com'
+  - 'patreoncommunity.com'
+  - 'patreonusercontent.com'

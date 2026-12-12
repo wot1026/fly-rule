@@ -1,0 +1,18 @@
+# visualarts
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/visualarts.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, kamisama-day.jp, proxy
+host-suffix, kamisama-maeda-lab.com, proxy
+host-suffix, anigema.jp, proxy
+host-suffix, charlotte-anime.jp, proxy
+host-suffix, clannad-movie.jp, proxy
+host-suffix, heaven-burns-red.com, proxy
+host-suffix, koubaibu.jp, proxy
+host-suffix, abow.jp, proxy
+host-suffix, angelbeats.jp, proxy
+host-suffix, litbus-anime.com, proxy
+host-suffix, visual-arts.jp, proxy
+host-suffix, rewrite-anime.tv, proxy
+host-suffix, visualarts.gr.jp, proxy
+host-suffix, product.co.jp, proxy

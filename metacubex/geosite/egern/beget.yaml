@@ -1,0 +1,18 @@
+# beget
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/beget.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'beget.app'
+  - 'beget.cloud'
+  - 'beget.com'
+  - 'beget.de'
+  - 'beget.email'
+  - 'beget.hosting'
+  - 'beget.pro'
+  - 'beget.ru'
+  - 'beget.tech'
+  - 'begetcdn.cloud'
+  - 'beserver.ru'
+  - 'bget.ru'
+  - 'sprut.io'
+  - 'xn--90aefb9d.xn--p1ai'

@@ -1,0 +1,9 @@
+# gannett
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/gannett.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, gannett-cdn.com, proxy
+host-suffix, gannett.com, proxy
+host-suffix, gannettdigital.com, proxy
+host-suffix, usatoday.com, proxy
+host-suffix, usatodaynetworkservice.com, proxy

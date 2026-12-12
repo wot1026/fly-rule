@@ -1,0 +1,38 @@
+# tiktok
+# 由 fly-rule 自 metacubex@8600f49 geo-lite/geosite/classical/tiktok.list 转换，请勿手工编辑
+# 规则数: 34
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, bytedapm.com, proxy
+host-suffix, bytegecko-i18n.com, proxy
+host-suffix, byteintlapi.com, proxy
+host-suffix, byteoversea.com, proxy
+host-suffix, capcut.com, proxy
+host-suffix, capcutapi.com, proxy
+host-suffix, capcutapi.us, proxy
+host-suffix, capcutstatic.com, proxy
+host-suffix, ibytedtos.com, proxy
+host-suffix, ibyteimg.com, proxy
+host-suffix, ipstatp.com, proxy
+host-suffix, isnssdk.com, proxy
+host-suffix, marscode.com, proxy
+host-suffix, muscdn.com, proxy
+host-suffix, musical.ly, proxy
+host-suffix, sgpstatp.com, proxy
+host-suffix, snssdk.com, proxy
+host-suffix, tik-tokapi.com, proxy
+host-suffix, tiktok.com, proxy
+host-suffix, tiktokcdn-us.com, proxy
+host-suffix, tiktokcdn.com, proxy
+host-suffix, tiktokd.net, proxy
+host-suffix, tiktokd.org, proxy
+host-suffix, tiktokmusic.app, proxy
+host-suffix, tiktokv.com, proxy
+host-suffix, tiktokv.us, proxy
+host-suffix, trae.ai, proxy
+host-suffix, ttwebview.com, proxy
+host, lf16-effectcdn.byteeffecttos-g.com, proxy
+host, lf16-pkgcdn.pitaya-clientai.com, proxy
+host, p16-tiktokcdn-com.akamaized.net, proxy
+host, trae-api-sg.mchost.guru, proxy
+host-keyword, musical.ly, proxy
+host-keyword, tiktok, proxy

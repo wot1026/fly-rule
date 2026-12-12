@@ -1,0 +1,13 @@
+# baishancloud
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/baishancloud.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, baishan.com, proxy
+host-suffix, baishancdnx.cn, proxy
+host-suffix, baishancloud.com, proxy
+host-suffix, bsclink.cn, proxy
+host-suffix, qingcdn.com, proxy
+host-suffix, trpcdn.com, proxy
+host-suffix, trpcdn.net, proxy
+host-suffix, yundun.com, proxy
+host-suffix, saxyit.com, proxy

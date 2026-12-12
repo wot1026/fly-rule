@@ -1,0 +1,10 @@
+# non_ip/apple_intelligence
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host, cp4.cloudflare.com, proxy
+host, apple-relay.apple.com, proxy
+host, gspe1-ssl.ls.apple.com, proxy
+host, apple-relay.cloudflare.com, proxy
+host, apple-relay.fastly-edge.com, proxy

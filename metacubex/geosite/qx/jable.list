@@ -1,0 +1,7 @@
+# jable
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jable.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cdnlab.live, proxy
+host-suffix, jable.tv, proxy
+host-suffix, mushroomtrack.com, proxy

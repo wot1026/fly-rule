@@ -1,0 +1,13 @@
+# ruanmei
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ruanmei.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - '6655.com'
+  - 'cooldock.com'
+  - 'ithome.com'
+  - 'lapin365.com'
+  - 'ruanmei.com'
+  - 'saayaa.com'
+  - 'win7china.com'
+  - 'win8china.com'
+  - 'zuihuimai.com'

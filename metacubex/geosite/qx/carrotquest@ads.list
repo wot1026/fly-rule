@@ -1,0 +1,15 @@
+# carrotquest@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/carrotquest@ads.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, api-eu.carrotquest.app, proxy
+host, api-eu.carrotquest.io, proxy
+host, api-ru.carrotquest.app, proxy
+host, api-ru.carrotquest.io, proxy
+host, api-secure.carrotquest.app, proxy
+host, api-secure.carrottrack.app, proxy
+host, api.carrotquest.app, proxy
+host, api.carrotquest.io, proxy
+host, api.carrottrack.app, proxy
+host, api.dashly.app, proxy
+host, api.dashlytrack.app, proxy

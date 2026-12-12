@@ -1,0 +1,13 @@
+# vilavpn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/vilavpn.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'vilavpn.com'
+  - 'vilavpn.xyz'
+  - 'vilavpn1.xyz'
+  - 'vilavpn2.xyz'
+  - 'vilavpn3.xyz'
+  - 'vilavpn4.xyz'
+  - 'vilavpn5.xyz'
+  - 'vilavpn6.xyz'
+  - 'vilavpn7.xyz'

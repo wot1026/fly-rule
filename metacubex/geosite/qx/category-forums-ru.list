@@ -1,0 +1,15 @@
+# category-forums-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-forums-ru.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, dtf.ru, proxy
+host-suffix, joyreactor.cc, proxy
+host-suffix, opennet.dev, proxy
+host-suffix, opennet.ru, proxy
+host-suffix, pikabu.ru, proxy
+host-suffix, prodota.ru, proxy
+host-suffix, tischenko.su, proxy
+host-suffix, vc.ru, proxy
+host-suffix, yap.ru, proxy
+host-suffix, yapfiles.ru, proxy
+host-suffix, yaplakal.com, proxy

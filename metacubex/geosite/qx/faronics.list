@@ -1,0 +1,22 @@
+# faronics
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/faronics.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, faronics.kayako.com, proxy
+host-suffix, faronics.eu, proxy
+host-suffix, faronics.com, proxy
+host-suffix, deepfreeze.com, proxy
+host-suffix, faronicswise.com, proxy
+host-suffix, deepfreeze.eu, proxy
+host-suffix, deepfreeze.net, proxy
+host-suffix, deepfreeze.tech, proxy
+host-suffix, faronics.ca, proxy
+host-suffix, faronicslabs.com, proxy
+host-suffix, faronics.tech, proxy
+host-suffix, faronics.co.uk, proxy
+host-suffix, faronics.com.sg, proxy
+host-suffix, clickedu.co.uk, proxy
+host-suffix, faronics.com.au, proxy
+host-suffix, deepfreeze.co.uk, proxy
+host-suffix, faronicswise.co.uk, proxy
+host-suffix, deepfreeze.com.br, proxy

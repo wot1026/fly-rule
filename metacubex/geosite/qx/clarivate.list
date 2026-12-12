@@ -1,0 +1,9 @@
+# clarivate
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/clarivate.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, clarivate.com, proxy
+host-suffix, webofknowledge.com, proxy
+host-suffix, webofscience.com, proxy
+host-suffix, newisiknowledge.com, proxy
+host-suffix, isiknowledge.com, proxy

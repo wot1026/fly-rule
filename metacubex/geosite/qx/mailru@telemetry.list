@@ -1,0 +1,18 @@
+# mailru@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mailru@telemetry.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, apptracer.ru, proxy
+host-suffix, metrics.viqeo.tv, proxy
+host, sentry-ng.g.smailru.net, proxy
+host, srch-telemeter10.g.smailru.net, proxy
+host, sentry.dev-my.com, proxy
+host, sentry.dev-my.games, proxy
+host, sentry.rustore.ru, proxy
+host, sentry.viqeo.tv, proxy
+host, stats.dahlmessenger.com, proxy
+host, stats.dev.telega.info, proxy
+host, stats.rustore.ru, proxy
+host, stats.telega.info, proxy
+host-suffix, log.dzen.ru, proxy
+host, stats.vk-portal.net, proxy

@@ -1,0 +1,17 @@
+# fandom
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/fandom.list 转换，请勿手工编辑
+# 规则数: 12
+domain_set:
+  - 'fandom.zendesk.com'
+domain_suffix_set:
+  - 'cursecdn.com'
+  - 'fandom.com'
+  - 'wikia.com'
+  - 'wikia.org'
+  - 'dndbeyond.com'
+  - 'futhead.com'
+  - 'gamepedia.com'
+  - 'muthead.com'
+  - 'cortexrpg.com'
+  - 'fanatical.com'
+  - 'wikia.nocookie.net'

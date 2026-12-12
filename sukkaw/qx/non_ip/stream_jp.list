@@ -1,0 +1,32 @@
+# non_ip/stream_jp
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 28
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, dmm.com, proxy
+host-suffix, hulu.jp, proxy
+host-suffix, tver.jp, proxy
+host-suffix, abema.io, proxy
+host-suffix, abema.tv, proxy
+host-suffix, ameba.jp, proxy
+host-suffix, dmc.nico, proxy
+host-suffix, ameblo.jp, proxy
+host-suffix, dmm.co.jp, proxy
+host-suffix, socdm.com, proxy
+host-suffix, happyon.jp, proxy
+host-suffix, amebame.com, proxy
+host-suffix, hayabusa.io, proxy
+host-suffix, abema-tv.com, proxy
+host-suffix, hayabusa.dev, proxy
+host-suffix, nicovideo.jp, proxy
+host-suffix, winticket.jp, proxy
+host-suffix, amebaownd.com, proxy
+host-suffix, hjholdings.jp, proxy
+host-suffix, hayabusa.media, proxy
+host-suffix, amebaowndme.com, proxy
+host-suffix, dmm-extension.com, proxy
+host-suffix, dokusho-ojikan.jp, proxy
+host-suffix, location-plus.nhk.jp, proxy
+host, ds-linear-abematv.akamaized.net, proxy
+user-agent, AbemaTV*, proxy
+user-agent, Niconico*, proxy

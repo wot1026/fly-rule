@@ -1,0 +1,8 @@
+# sxl
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/sxl.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, mysxl.cn, proxy
+host-suffix, sxl.cn, proxy
+host-suffix, sxlcdn.cn, proxy
+host-suffix, sxlcdn.com, proxy

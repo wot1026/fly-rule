@@ -1,0 +1,9 @@
+# ip/telegram_asn
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 6
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+IP-ASN,62041,no-resolve
+IP-ASN,62014,no-resolve
+IP-ASN,59930,no-resolve
+IP-ASN,44907,no-resolve
+IP-ASN,211157,no-resolve

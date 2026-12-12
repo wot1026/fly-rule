@@ -1,0 +1,15 @@
+# espn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/espn.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, espn.api.edge.bamgrid.com, proxy
+host, espn.hb.omtrdc.net, proxy
+host, espndotcom.tt.omtrdc.net, proxy
+host-suffix, dtci.co, proxy
+host-suffix, dtci.technology, proxy
+host-suffix, espn.com, proxy
+host-suffix, espn.net, proxy
+host-suffix, espncdn.com, proxy
+host-suffix, espnqa.com, proxy
+host-suffix, watchespn.com, proxy
+host-suffix, espn.co.uk, proxy

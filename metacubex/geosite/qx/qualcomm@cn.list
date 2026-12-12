@@ -1,0 +1,10 @@
+# qualcomm@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/qualcomm@cn.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, gpsonextra.net, proxy
+host-suffix, izatcloud.net, proxy
+host-suffix, qceventscenter.com.cn, proxy
+host-suffix, qualcomm.cn, proxy
+host-suffix, qualcomm.cn.cdn.cloudflare.net, proxy
+host-suffix, xtracloud.cn, proxy

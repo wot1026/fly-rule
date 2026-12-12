@@ -1,0 +1,14 @@
+# huobi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/huobi.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'htx.com'
+  - 'hbabit.com'
+  - 'hbfile.net'
+  - 'huobi.com'
+  - 'huobi.me'
+  - 'huobi.pro'
+  - 'huobi.sc'
+  - 'huobiasia.vip'
+  - 'huobigroup.com'
+  - 'huobitoken.com'

@@ -1,0 +1,21 @@
+# rossiyasegodnya
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/rossiyasegodnya.list 转换，请勿手工编辑
+# 规则数: 17
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 1prime.ru, proxy
+host-suffix, sputnikimages.com, proxy
+host-suffix, rossiyasegodnya.com, proxy
+host-suffix, xn--c1acbl2abdlkab1og.xn--p1ai, proxy
+host-suffix, arctic.ru, proxy
+host-suffix, baltnews.com, proxy
+host-suffix, baltnews.lt, proxy
+host-suffix, inosmi.ru, proxy
+host-suffix, pressria.ru, proxy
+host-suffix, ukraina.ru, proxy
+host-suffix, ria.ru, proxy
+host-suffix, radiosputnik.ru, proxy
+host-suffix, sputnikglobe.com, proxy
+host-suffix, jinrieluosi.cn, proxy
+host-suffix, sputnikmediabank.com, proxy
+host-suffix, sputniknews.com, proxy
+host-suffix, tok.media, proxy

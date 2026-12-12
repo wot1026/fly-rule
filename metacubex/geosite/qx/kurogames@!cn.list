@@ -1,0 +1,9 @@
+# kurogames@!cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kurogames@!cn.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, kurogame-service.com, proxy
+host-suffix, kurogame.net, proxy
+host-suffix, kurogames.net, proxy
+host-suffix, aki-game.net, proxy
+host-suffix, aki-game2.net, proxy

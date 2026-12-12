@@ -1,0 +1,37 @@
+# nbcuniversal
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/nbcuniversal.list 转换，请勿手工编辑
+# 规则数: 33
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, nbc.co, proxy
+host-suffix, nbc.com, proxy
+host-suffix, nbcunicareers.com, proxy
+host-suffix, nbcuniversal.com, proxy
+host-suffix, nbcuniversalprivacy.com, proxy
+host-suffix, udxfpp.com, proxy
+host-suffix, universalbeijingresort.com, proxy
+host-suffix, universalhorrorunleashed.com, proxy
+host-suffix, universalkidsresort.com, proxy
+host-suffix, universalorlando.com, proxy
+host-suffix, universalproductsexperiences.com, proxy
+host-suffix, universalstudioshollywood.com, proxy
+host-suffix, uphe.com, proxy
+host-suffix, universalpicturesinternational.com, proxy
+host-suffix, bravotv.com, proxy
+host-suffix, hayu.com, proxy
+host-suffix, nbcuni.com, proxy
+host-suffix, nbcolympics.com, proxy
+host-suffix, nbcudigitaladops.com, proxy
+host-suffix, nbcsports.com, proxy
+host-suffix, peacocktv.com, proxy
+host-suffix, nbcnews.com, proxy
+host-suffix, s-nbcnews.com, proxy
+host-suffix, telemundo.com, proxy
+host-suffix, dreamworks.com, proxy
+host-suffix, focusfeatures.com, proxy
+host-suffix, illumination.com, proxy
+host-suffix, nbcumv.com, proxy
+host-suffix, universalpicturesathome.com, proxy
+host-suffix, universalpictures.com, proxy
+host-suffix, universalpictures.co.uk, proxy
+host-suffix, usj.co.jp, proxy
+host-suffix, universalukproject.co.uk, proxy

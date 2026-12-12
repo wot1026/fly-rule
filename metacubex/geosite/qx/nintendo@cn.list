@@ -1,0 +1,16 @@
+# nintendo@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/nintendo@cn.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, legendofzelda.cn, proxy
+host-suffix, legendofzelda.com.cn, proxy
+host-suffix, miitomo.com.cn, proxy
+host-suffix, nintendolabo.cn, proxy
+host-suffix, nintendoswitch.cn, proxy
+host-suffix, nintendoswitch.com.cn, proxy
+host-suffix, supersmashbros.cn, proxy
+host-suffix, supersmashbros.com.cn, proxy
+host-suffix, xn--mts47c3w9b1qr.cn, proxy
+host-suffix, mariokart.cn, proxy
+host-suffix, mariokart.com.cn, proxy
+host-suffix, supermariobros.com.cn, proxy

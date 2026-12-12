@@ -1,0 +1,14 @@
+# mainichi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mainichi.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'machigoto.jp'
+  - 'mainichi-athletepartners.jp'
+  - 'mainichi.jp'
+  - 'mainichibooks.com'
+  - 'meijinsen.jp'
+  - 'mirailab.tech'
+  - 'mottainai.info'
+  - 'newsgawakaru.com'
+  - 'weekly-economist.com'
+  - 'sponichi.co.jp'

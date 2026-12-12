@@ -1,0 +1,14 @@
+# huobi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/huobi.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, htx.com, proxy
+host-suffix, hbabit.com, proxy
+host-suffix, hbfile.net, proxy
+host-suffix, huobi.com, proxy
+host-suffix, huobi.me, proxy
+host-suffix, huobi.pro, proxy
+host-suffix, huobi.sc, proxy
+host-suffix, huobiasia.vip, proxy
+host-suffix, huobigroup.com, proxy
+host-suffix, huobitoken.com, proxy

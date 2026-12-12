@@ -1,0 +1,9 @@
+# tendcloud
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/tendcloud.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, tendcloud.com, proxy
+host-suffix, talkingdata.com, proxy
+host-suffix, talkinggame.com, proxy
+host-suffix, cpatrk.net, proxy
+host-suffix, tdsdk.cpatrk.net, proxy

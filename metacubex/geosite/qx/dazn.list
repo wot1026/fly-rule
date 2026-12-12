@@ -1,0 +1,12 @@
+# dazn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dazn.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, dazn.com, proxy
+host-suffix, dazn-api.com, proxy
+host-suffix, dazndn.com, proxy
+host-suffix, daznfeeds.com, proxy
+host-suffix, daznplayer.com, proxy
+host-suffix, daznservices.com, proxy
+host-suffix, indazn.com, proxy
+host-suffix, indaznlab.com, proxy

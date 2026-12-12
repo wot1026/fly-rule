@@ -1,0 +1,12 @@
+# technogym
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/technogym.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, letsmoveforabetterworld.com, proxy
+host-suffix, technogym.bg, proxy
+host-suffix, technogym.ch, proxy
+host-suffix, technogym.com, proxy
+host-suffix, technogym.ru, proxy
+host-suffix, technogym.su, proxy
+host-suffix, wellnessinstitute.com, proxy
+host-suffix, technogym.com.br, proxy

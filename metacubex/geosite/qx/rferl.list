@@ -1,0 +1,34 @@
+# rferl
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/rferl.list 转换，请勿手工编辑
+# 规则数: 30
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, rferl.org, proxy
+host-suffix, azadiradio.com, proxy
+host-suffix, azadliq.org, proxy
+host-suffix, azathabar.com, proxy
+host-suffix, azatliq.org, proxy
+host-suffix, azattyk.org, proxy
+host-suffix, azattyq.org, proxy
+host-suffix, azatutyun.am, proxy
+host-suffix, currenttime.tv, proxy
+host-suffix, ekhokavkaza.com, proxy
+host-suffix, europalibera.org, proxy
+host-suffix, evropaelire.org, proxy
+host-suffix, factograph.info, proxy
+host-suffix, idelreal.org, proxy
+host-suffix, kavkazr.com, proxy
+host-suffix, krymr.com, proxy
+host-suffix, mashaalradio.com, proxy
+host-suffix, ozodi.org, proxy
+host-suffix, ozodlik.org, proxy
+host-suffix, radiofarda.com, proxy
+host-suffix, radiomarsho.com, proxy
+host-suffix, radiosvoboda.org, proxy
+host-suffix, radiotavisupleba.ge, proxy
+host-suffix, severreal.org, proxy
+host-suffix, sibreal.org, proxy
+host-suffix, slobodnaevropa.mk, proxy
+host-suffix, svaboda.org, proxy
+host-suffix, svoboda.org, proxy
+host-suffix, svobodnaevropa.bg, proxy
+host-suffix, szabadeuropa.hu, proxy

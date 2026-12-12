@@ -1,0 +1,31 @@
+# spotify
+# 由 fly-rule 自 metacubex@8600f49 geo-lite/geosite/classical/spotify.list 转换，请勿手工编辑
+# 规则数: 27
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, audio-ak-spotify-com.akamaized.net, proxy
+host-suffix, byspotify.com, proxy
+host-suffix, heads4-ak-spotify-com.akamaized.net, proxy
+host-suffix, pscdn.co, proxy
+host-suffix, scdn.co, proxy
+host-suffix, spoti.fi, proxy
+host-suffix, spotify-com.akamaized.net, proxy
+host-suffix, spotify-everywhere.com, proxy
+host-suffix, spotify.app.link, proxy
+host-suffix, spotify.com, proxy
+host-suffix, spotify.design, proxy
+host-suffix, spotifycdn.com, proxy
+host-suffix, spotifycdn.net, proxy
+host-suffix, spotifycharts.com, proxy
+host-suffix, spotifycodes.com, proxy
+host-suffix, spotifyforbrands.com, proxy
+host-suffix, spotifyjobs.com, proxy
+host-suffix, spotifynewsroom.jp, proxy
+host-suffix, spotilocal.com, proxy
+host-suffix, tospotify.com, proxy
+host, audio4-ak-spotify-com.akamaized.net, proxy
+host, cdn-spotify-experiments.conductrics.com, proxy
+host, heads-ak-spotify-com.akamaized.net, proxy
+host, spotify.com.edgesuite.net, proxy
+host, spotify.map.fastly.net, proxy
+host, spotify.map.fastlylb.net, proxy
+host-keyword, spotify, proxy

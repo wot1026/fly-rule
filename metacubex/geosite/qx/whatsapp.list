@@ -1,0 +1,15 @@
+# whatsapp
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/whatsapp.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, wa.me, proxy
+host-suffix, whatsapp-plus.info, proxy
+host-suffix, whatsapp-plus.me, proxy
+host-suffix, whatsapp-plus.net, proxy
+host-suffix, whatsapp.cc, proxy
+host-suffix, whatsapp.com, proxy
+host-suffix, whatsapp.info, proxy
+host-suffix, whatsapp.net, proxy
+host-suffix, whatsapp.org, proxy
+host-suffix, whatsapp.tv, proxy
+host-suffix, whatsappbrand.com, proxy

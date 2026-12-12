@@ -1,0 +1,28 @@
+# carrotquest
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/carrotquest.list 转换，请勿手工编辑
+# 规则数: 23
+domain_set:
+  - 'api-eu.carrotquest.app'
+  - 'api-eu.carrotquest.io'
+  - 'api-ru.carrotquest.app'
+  - 'api-ru.carrotquest.io'
+  - 'api-secure.carrotquest.app'
+  - 'api-secure.carrottrack.app'
+  - 'api.carrotquest.app'
+  - 'api.carrotquest.io'
+  - 'api.carrottrack.app'
+  - 'api.dashly.app'
+  - 'api.dashlytrack.app'
+domain_suffix_set:
+  - 'carrot-mail.io'
+  - 'carrotquest-mail.io'
+  - 'carrotquest.app'
+  - 'carrotquest.io'
+  - 'carrottrack.app'
+  - 'dashly.app'
+  - 'dashly.help'
+  - 'dashly.io'
+  - 'dashly.me'
+  - 'dashlytrack.app'
+  - 'mail-carrotquest.io'
+  - 'pushgrow.io'

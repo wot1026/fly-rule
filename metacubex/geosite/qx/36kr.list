@@ -1,0 +1,10 @@
+# 36kr
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/36kr.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 36dianping.com, proxy
+host-suffix, 36linkr.com, proxy
+host-suffix, 36kr.com, proxy
+host-suffix, 36krcdn.com, proxy
+host-suffix, 36krcnd.com, proxy
+host-suffix, adx.36kr.com, proxy

@@ -1,0 +1,24 @@
+# xhamster
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xhamster.list 转换，请勿手工编辑
+# 规则数: 19
+domain_set:
+  - 'widgets.stripst.com'
+domain_suffix_set:
+  - 'freexh.blog'
+  - 'freexh.live'
+  - 'netxh.blog'
+  - 'xhamster.com'
+  - 'xhamster.desi'
+  - 'xhamster.xxx'
+  - 'xhamster18.com'
+  - 'xhamster18.desi'
+  - 'xhamster19.com'
+  - 'xhamster2.com'
+  - 'xhamster3.com'
+  - 'xhamsterlive.com'
+  - 'xhapp.live'
+  - 'xhcdn.com'
+  - 'xhnews.live'
+  - 'xhpingcdn.com'
+  - 'xhreal5.com'
+  - 'collector.xhamster.com'

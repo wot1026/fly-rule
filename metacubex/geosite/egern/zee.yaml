@@ -1,0 +1,27 @@
+# zee
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/zee.list 转换，请勿手工编辑
+# 规则数: 22
+domain_set:
+  - 'zeenews-fonts.s3.amazonaws.com'
+domain_suffix_set:
+  - 'bgr.in'
+  - 'bollywoodlife.com'
+  - 'careerfundas.com'
+  - 'cricketcountry.com'
+  - 'dnai.in'
+  - 'dnaindia.com'
+  - 'earngeek.com'
+  - 'ekhindi.com'
+  - 'ind.sh'
+  - 'india.com'
+  - 'indiancolleges.com'
+  - 'itripto.com'
+  - 'oncars.in'
+  - 'prepsure.com'
+  - 'thehealthsite.com'
+  - 'wionews.com'
+  - 'yo1health.com'
+  - 'zee.com'
+  - 'zeebiz.com'
+  - 'zeeentertainment.com'
+  - 'zeenews.com'

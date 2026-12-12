@@ -1,0 +1,13 @@
+# category-remote-control
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-remote-control.list 转换，请勿手工编辑
+# 规则数: 8
+domain_set:
+  - 'client-teamviewer-com.trafficmanager.net'
+  - 'teamviewer.com.cdn.cloudflare.net'
+domain_suffix_set:
+  - 'anydesk.com'
+  - 'nomachine.com'
+  - 'rustdesk.com'
+  - 'teamviewer.com'
+  - 'teamviewer.us'
+  - 'teamviewer.cn'

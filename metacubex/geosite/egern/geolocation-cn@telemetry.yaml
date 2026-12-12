@@ -1,0 +1,16 @@
+# geolocation-cn@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/geolocation-cn@telemetry.list 转换，请勿手工编辑
+# 规则数: 12
+domain_suffix_set:
+  - 'cloudflareinsights-cn.com'
+  - 'base.api.my7v.com'
+  - 'dc-conf-o.api.leiniao.com'
+  - 'dc-conf-t.api.leiniao.com'
+  - 'dc-o.api.leiniao.com'
+  - 'dc-t.api.leiniao.com'
+  - 'dc-uo.api.leiniao.com'
+  - 'dc-ut.api.leiniao.com'
+  - 'qms-report-o.api.leiniao.com'
+  - 'qms-report-t.api.leiniao.com'
+  - 'meitustat.com'
+  - 'shuqistat.com'

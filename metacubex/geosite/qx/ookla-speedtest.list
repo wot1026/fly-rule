@@ -1,0 +1,25 @@
+# ookla-speedtest
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ookla-speedtest.list 转换，请勿手工编辑
+# 规则数: 20
+# 跳过该客户端表达不了的 1 条（DOMAIN-REGEX），例: DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, www.speedtest.net.cdn.cloudflare.net, proxy
+host-suffix, cdnst.net, proxy
+host-suffix, cellmaps.com, proxy
+host-suffix, ekahau.cloud, proxy
+host-suffix, ekahau.com, proxy
+host-suffix, ookla.com, proxy
+host-suffix, ooklaserver.net, proxy
+host-suffix, pingtest.net, proxy
+host-suffix, speedtest.app, proxy
+host-suffix, speedtest.cc, proxy
+host-suffix, speedtest.co, proxy
+host-suffix, speedtest.ee, proxy
+host-suffix, speedtest.in, proxy
+host-suffix, speedtest.me, proxy
+host-suffix, speedtest.net, proxy
+host-suffix, speedtest.ng, proxy
+host-suffix, speedtest.tv, proxy
+host-suffix, speedtestcustom.com, proxy
+host-suffix, webtest.net, proxy
+host-suffix, ookla-speedtest-central.hgconair.hgc.com.hk, proxy

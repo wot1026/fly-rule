@@ -1,0 +1,13 @@
+# thetimes
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/thetimes.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, thetimes.ie, proxy
+host-suffix, timesmembership.com, proxy
+host-suffix, driving.co.uk, proxy
+host-suffix, mytimesplus.co.uk, proxy
+host-suffix, sportswomanoftheyear.co.uk, proxy
+host-suffix, sportswomenoftheyear.co.uk, proxy
+host-suffix, the-tls.co.uk, proxy
+host-suffix, thesundaytimes.co.uk, proxy
+host-suffix, thetimes.co.uk, proxy

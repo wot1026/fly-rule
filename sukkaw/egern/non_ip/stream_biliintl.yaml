@@ -1,0 +1,12 @@
+# non_ip/stream_biliintl
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 6
+# 跳过该客户端表达不了的 1 条（PROCESS-NAME），例: PROCESS-NAME,com.bstar.intl
+domain_set:
+  - 'this_ruleset_is_made_by_sukkaw.ruleset.skk.moe'
+  - 'apm-misaka.biliapi.net'
+  - 'upos-bstar-mirrorakam.akamaized.net'
+  - 'upos-bstar1-mirrorakam.akamaized.net'
+domain_suffix_set:
+  - 'bilibili.tv'
+  - 'biliintl.com'

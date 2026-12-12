@@ -1,0 +1,24 @@
+# category-education-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-education-ru.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hse.ru, proxy
+host-suffix, kakpishem.ru, proxy
+host-suffix, kartaslov.ru, proxy
+host-suffix, mel.fm, proxy
+host-suffix, melfm.ru, proxy
+host-suffix, pishi-pravilno.ru, proxy
+host-suffix, pravilno-pishem.ru, proxy
+host-suffix, tak-pravilno.com, proxy
+host-suffix, chelyabinsk-sgo-edu-74.ru, proxy
+host-suffix, altaiobr04.ru, proxy
+host-suffix, setevoygorodkrasnodar.ru, proxy
+host-suffix, obr03.ru, proxy
+host-suffix, gramotei.online, proxy
+host-suffix, sgo-egov66.ru, proxy
+host-suffix, ulyanovsk-sgo-cit73.ru, proxy
+host-suffix, sgo12.ru, proxy
+host-suffix, sgo171.ru, proxy
+host-suffix, sgo41.ru, proxy
+host-suffix, sgoedu74.ru, proxy
+host-suffix, sgo.tvobr.ru, proxy

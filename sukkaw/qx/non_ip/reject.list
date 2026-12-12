@@ -1,0 +1,380 @@
+# non_ip/reject
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 375
+# 跳过该客户端表达不了的 3 条（URL-REGEX），例: URL-REGEX,/igd\.xml
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, data, proxy
+host-suffix, api.bz, proxy
+host-suffix, bgp.co, proxy
+host-suffix, hola.hk, proxy
+host-suffix, hola.ph, proxy
+host-suffix, hola.sk, proxy
+host-suffix, hut1.ru, proxy
+host-suffix, kimo.tw, proxy
+host-suffix, pgi.com, proxy
+host-suffix, hola.org, proxy
+host-suffix, august.tw, proxy
+host-suffix, h-vpn.org, proxy
+host-suffix, juejin.cn, proxy
+host-suffix, juejin.im, proxy
+host-suffix, l-cdn.com, proxy
+host-suffix, l-err.biz, proxy
+host-suffix, lum-cn.io, proxy
+host-suffix, openx.net, proxy
+host-suffix, optmd.com, proxy
+host-suffix, topvpn.io, proxy
+host-suffix, tukif.com, proxy
+host-suffix, brdtest.co, proxy
+host, dns.jd.com, proxy
+host-suffix, esgltc.com, proxy
+host-suffix, l-agent.me, proxy
+host-suffix, lum-api.io, proxy
+host-suffix, lum-ext.io, proxy
+host-suffix, lum-int.io, proxy
+host-suffix, lum-sdk.io, proxy
+host-suffix, moebgp.com, proxy
+host-suffix, omtrdc.net, proxy
+host-suffix, shengen.ru, proxy
+host-suffix, whoisit.co, proxy
+host-suffix, brdtest.com, proxy
+host-suffix, choyoga.com, proxy
+host, dns.m.sm.cn, proxy
+host-suffix, earnapp.com, proxy
+host-suffix, histats.com, proxy
+host-suffix, hola.com.sg, proxy
+host-suffix, holacdn.com, proxy
+host-suffix, httpdns.pro, proxy
+host-suffix, lum-lpm.com, proxy
+host-suffix, luminati.io, proxy
+host-suffix, lumtest.com, proxy
+host-suffix, luxxeeu.com, proxy
+host-suffix, minexmr.com, proxy
+host-suffix, notify6.com, proxy
+host-suffix, svd-cdn.com, proxy
+host-suffix, adincube.com, proxy
+host-suffix, crazyegg.com, proxy
+host, dns.weibo.cn, proxy
+host, doh.zjurl.cn, proxy
+host-suffix, holashop.org, proxy
+host-suffix, lum-bext.com, proxy
+host-suffix, proxyway.com, proxy
+host-suffix, taxility.com, proxy
+host-suffix, brightvpn.com, proxy
+host, dns.iqiyi.com, proxy
+host, doh.iqiyi.com, proxy
+host-suffix, lambda-ix.net, proxy
+host-suffix, net.mydays.de, proxy
+host-suffix, newzgames.com, proxy
+host-suffix, notifysrv.com, proxy
+host-suffix, thecodeil.com, proxy
+host-suffix, bright-sdk.com, proxy
+host-suffix, brightdata.com, proxy
+host, dns.wechat.com, proxy
+host, dns2.q2cdn.com, proxy
+host, hdns.ksyun.com, proxy
+host, log.mmstat.com, proxy
+host-suffix, mynextphone.io, proxy
+host-suffix, wakuwaku.ne.jp, proxy
+host-suffix, advertising.com, proxy
+host-suffix, cnzz.mmstat.com, proxy
+host, js.iterable.com, proxy
+host-suffix, luminatinet.com, proxy
+host, api.iterable.com, proxy
+host, doh.ptqy.gitv.tv, proxy
+host, httpdns.cctv.com, proxy
+host-suffix, proxy-review.com, proxy
+host-suffix, zon-networks.com, proxy
+host-suffix, binaryoptionz.com, proxy
+host, dns.weixin.qq.com, proxy
+host, hd.xiaojukeji.com, proxy
+host-suffix, hola-shopping.com, proxy
+host, httpdns.baidu.com, proxy
+host-suffix, httpdns.c.163.com, proxy
+host, httpdns.kg.qq.com, proxy
+host-suffix, luminati-china.co, proxy
+host-suffix, luminati-china.io, proxy
+host-suffix, luminatichina.net, proxy
+host-suffix, whatismyippro.com, proxy
+host, httpdns.alicdn.com, proxy
+host-suffix, httpdns.qcloud.com, proxy
+host, httpdns.volces.com, proxy
+host, httpdns.zybang.com, proxy
+host, httpsdns.baidu.com, proxy
+host-suffix, kanuassociates.com, proxy
+host-suffix, luminati-china.biz, proxy
+host-suffix, rubiconproject.com, proxy
+host, stun.smartgslb.com, proxy
+host, udns.weixin.qq.com, proxy
+host, aedns.weixin.qq.com, proxy
+host, api-js.mixpanel.com, proxy
+host, httpdns.bcelive.com, proxy
+host, httpdns.meituan.com, proxy
+host, ttnet-dig.feishu.cn, proxy
+host, ttnet-doh.feishu.cn, proxy
+host-suffix, brightinitiative.com, proxy
+host, dns.weixin.qq.com.cn, proxy
+host-suffix, httpdns.aliyuncs.com, proxy
+host, httpdns.baidubce.com, proxy
+host, httpdns.n.shifen.com, proxy
+host-suffix, adtech.redventures.io, proxy
+host, apidns.kwd.inkuai.com, proxy
+host, dns.qiyipic.iqiyi.com, proxy
+host, dotserver.douyucdn.cn, proxy
+host, httpdns.bilivideo.com, proxy
+host, httpdns.c.cdnhwc2.com, proxy
+host, httpdns.music.163.com, proxy
+host-suffix, httpdns.n.netease.com, proxy
+host, httpdns.yunxindns.com, proxy
+host-suffix, scorecardresearch.com, proxy
+host-suffix, telemetry.mozilla.org, proxy
+host, httpdns.kwd.inkuai.com, proxy
+host, httpdnsvip.meituan.com, proxy
+host, resolver.mi.xiaomi.com, proxy
+host, httpdns-sc.aliyuncs.com, proxy
+host, httpdns.calorietech.com, proxy
+host, httpdns.huaweicloud.com, proxy
+host, httpdns1.cc.cdnhwc5.com, proxy
+host, resolver.msg.xiaomi.net, proxy
+host, ttnet-dig.larksuite.com, proxy
+host, ttnet-doh.larksuite.com, proxy
+host, apidns-js.kwd.inkuai.com, proxy
+host, httpdns-api.aliyuncs.com, proxy
+host, httpdns.browser.miui.com, proxy
+host-suffix, resolver.gslb.mi-idc.com, proxy
+host, httpdns-sdk.n.netease.com, proxy
+host, httpdns.volcengineapi.com, proxy
+host, httpdns.danuoyi.tbcache.com, proxy
+host, httpdns.push.heytapmobi.com, proxy
+host, httpdns.push.oppomobile.com, proxy
+host, httpdnsmultiapi.meituan.com, proxy
+host, serveraddr.service.kugou.com, proxy
+host, httpdns-push.heytapmobile.com, proxy
+host, httpdns.ocloud.heytapmobi.com, proxy
+host, httpdns.ocloud.oppomobile.com, proxy
+host, httpdns.platform.dbankcloud.cn, proxy
+host, httpdnsmultiapivip.meituan.com, proxy
+host-suffix, telemetry-coverage.mozilla.org, proxy
+host, httpdns-ocloud.heytapmobile.com, proxy
+host, httpdns.platform.dbankcloud.com, proxy
+host, httpdns-euex-push.heytapmobile.com, proxy
+host-suffix, incoming-telemetry.thunderbird.net, proxy
+host-suffix, classify-client.services.mozilla.com, proxy
+host, httpdns-browser.platform.dbankcloud.cn, proxy
+host-keyword, .estream., proxy
+host-keyword, jshosting, proxy
+host-keyword, hostingcloud, proxy
+host-keyword, flightsy, proxy
+host-keyword, zymerget, proxy
+host-keyword, gettate, proxy
+host-keyword, mighbest, proxy
+host-keyword, nimiqpool, proxy
+host-keyword, .freecontent., proxy
+host-keyword, sunnimiq, proxy
+host-keyword, .nimiq., proxy
+host-keyword, anybest., proxy
+host-keyword, dubester., proxy
+host-keyword, fb-restriction-case, proxy
+host-keyword, fb-restriction-appeal, proxy
+host-keyword, fb-community-standards, proxy
+host-keyword, fb-business-appeal, proxy
+host-keyword, cp-home-pl-, proxy
+host-keyword, tlauncher, proxy
+host-keyword, packetsdk, proxy
+host-keyword, this_rule_set_is_made_by_sukkaw, proxy
+host-keyword, umeng, proxy
+host-keyword, adsby, proxy
+host-keyword, adsdk, proxy
+host-keyword, adserver, proxy
+host-keyword, admaster, proxy
+host-keyword, adserve2, proxy
+host-keyword, admob, proxy
+host-keyword, adspace, proxy
+host-keyword, advertmarket, proxy
+host-keyword, adsyndication, proxy
+host-keyword, doubleclick., proxy
+host-keyword, adjust., proxy
+host-keyword, appsflyer, proxy
+host-keyword, dnserror, proxy
+host-keyword, marketing.net, proxy
+host-keyword, adktrack, proxy
+host-keyword, .msadcenter, proxy
+host-keyword, -txtagstore, proxy
+host-keyword, thetollroads-, proxy
+host-keyword, -go.experian.com, proxy
+host-keyword, -adnow.com, proxy
+host-keyword, dkswshap-, proxy
+host-keyword, .srvqck, proxy
+host-keyword, .fstsrv, proxy
+host-keyword, .sagewwl, proxy
+host-keyword, _vmind.qqvideo.tc.qq.com, proxy
+host-keyword, -logging.nextmedia.com, proxy
+host-keyword, -spiky.clevertap-prod.com, proxy
+host-keyword, engage.3m., proxy
+host-keyword, telemetry.officeapps.live.com, proxy
+host-keyword, -launches.appsflyersdk.com, proxy
+host-keyword, -attr.appsflyersdk.com, proxy
+host-keyword, -s2s.sensic.net, proxy
+host-keyword, -rtb.gravite.net, proxy
+host-keyword, -pia.appsflyersdk.com, proxy
+host-keyword, -skadsdkless.appsflyersdk.com, proxy
+host-keyword, -adrevenue.appsflyersdk.com, proxy
+host-keyword, -ulogl2.kwai-pro.com, proxy
+host-keyword, -ulogl2.kwaipros.com, proxy
+host-keyword, -ulog.kwai-pro.com, proxy
+host-keyword, -ulog.ksapisrv.com, proxy
+host-keyword, -ulog.region.kwai-pro.com, proxy
+host-keyword, -logsdk.kwai-pro.com, proxy
+host-keyword, analytics-cdn., proxy
+host-keyword, backstory.ebay., proxy
+host-keyword, click.rum., proxy
+host-keyword, cmpworker., proxy
+host-keyword, insights-collector., proxy
+host-keyword, track.opentable., proxy
+host-keyword, .net.daraz., proxy
+host-keyword, .zooplus., proxy
+host-keyword, .zoohit., proxy
+host-keyword, .bitiba., proxy
+host-keyword, .stenaline., proxy
+host-keyword, .footlocker., proxy
+host-keyword, dolce-gusto., proxy
+host-keyword, smetric., proxy
+host-keyword, smetrics., proxy
+host-keyword, smetricsadobe., proxy
+host-keyword, sanalytics., proxy
+host-keyword, snalytics., proxy
+host-keyword, somniture., proxy
+host-keyword, sanl.footlocker, proxy
+host-keyword, scookies-adobe., proxy
+host-keyword, secmetrics., proxy
+host-keyword, secureanalytics., proxy
+host-keyword, securemetrics., proxy
+host-keyword, securetags., proxy
+host-keyword, srepdata., proxy
+host-keyword, trcka8net., proxy
+host-keyword, seniorliving., proxy
+host-keyword, a8clk., proxy
+host-keyword, a8cv., proxy
+host-keyword, a8net., proxy
+host-keyword, a8track., proxy
+host-keyword, a8trck., proxy
+host-keyword, a8aspconv., proxy
+host-keyword, adebis., proxy
+host-keyword, plausible., proxy
+host-keyword, utiq., proxy
+host-keyword, aa-metrics., proxy
+host-keyword, adbmetrics., proxy
+host-keyword, adbsmetrics., proxy
+host-keyword, adobeanalytic., proxy
+host-keyword, adobeanalytics., proxy
+host-keyword, adobemarketing., proxy
+host-keyword, adtarget., proxy
+host-keyword, iqmetrics., proxy
+host-keyword, ebis-tracking., proxy
+host-keyword, load.tracking., proxy
+host-keyword, -mktg.vodafone.com, proxy
+host-keyword, -business.vodafone.com, proxy
+host-keyword, -ss.checkoutera.com, proxy
+host-keyword, thegreatesthits., proxy
+host-keyword, load.gtm., proxy
+host-keyword, load.sgtm., proxy
+host-keyword, load.ss., proxy
+host-keyword, load.sst., proxy
+host-keyword, load.ssgtm., proxy
+host-keyword, load.stape., proxy
+host-keyword, wxsnsdy, proxy
+host-keyword, -fin.meituan.com, proxy
+host-keyword, adwords, proxy
+host-keyword, -tracker.biliapi.net, proxy
+host-keyword, -ad.ixigua.com, proxy
+host-keyword, trksvg.business., proxy
+host-keyword, trkgbm.business., proxy
+host-keyword, trkhinv.business., proxy
+host-keyword, trkcmb.business., proxy
+host-keyword, trksvg.sustainablefinance., proxy
+host-keyword, trkgbm.sustainablefinance., proxy
+host-keyword, trkhinv.sustainablefinance., proxy
+host-keyword, trkcmb.sustainablefinance., proxy
+host-keyword, trksvg.gbm., proxy
+host-keyword, trkgbm.gbm., proxy
+host-keyword, trkhinv.gbm., proxy
+host-keyword, trkcmb.gbm., proxy
+host-keyword, -analytics-events.apple.com, proxy
+host-keyword, -ads.realmemobile.com, proxy
+host-keyword, -ad.video.yximgs.com, proxy
+host-keyword, -ad.a.yximgs.com, proxy
+host-keyword, -ad.sm.cn, proxy
+host-keyword, -ad.wtzw.com, proxy
+host-keyword, -be-pack-sign.pglstatp-toutiao.com, proxy
+host-keyword, -be-pack.pglstatp-toutiao.com, proxy
+host-keyword, -normal.zijieapi.com, proxy
+host-keyword, mon.zijieapi.com, proxy
+host-keyword, pangolin-sdk-toutiao, proxy
+host-keyword, httpdns.gslb.yy.com, proxy
+host-keyword, httpdns-v6.gslb.yy.com, proxy
+host-wildcard, info.*.aleragroup.com, proxy
+host-wildcard, f-log*.grammarly.io, proxy
+host-wildcard, *.ad.*.prod.hosts.ooklaserver.net, proxy
+host-wildcard, adv0*.msa.cdn.mediaset.net, proxy
+host-wildcard, v*.thenewstack.io, proxy
+host-wildcard, beacons*.gvt?.com, proxy
+host-wildcard, *-pcdn-*.biliapi.net, proxy
+host-wildcard, tracking.*.miui.com, proxy
+host-wildcard, *.tracking.*.miui.com, proxy
+host-wildcard, ads-*.xhscdn.com, proxy
+host-wildcard, ads-*.tiktok.com, proxy
+host-wildcard, mon-*.byteoversea.com, proxy
+host-wildcard, pixel*.adswizz.com, proxy
+host-wildcard, log*-normal-*.tiktokv.com, proxy
+host-wildcard, analytics-*.aasaam.com, proxy
+ip-cidr, 39.97.128.148/32, proxy, no-resolve
+ip-cidr, 39.97.130.51/32, proxy, no-resolve
+ip-cidr, 42.81.232.18/32, proxy, no-resolve
+ip-cidr, 42.187.182.106/32, proxy, no-resolve
+ip-cidr, 42.187.182.123/32, proxy, no-resolve
+ip-cidr, 42.187.184.154/32, proxy, no-resolve
+ip-cidr, 47.100.123.169/32, proxy, no-resolve
+ip-cidr, 47.101.175.206/32, proxy, no-resolve
+ip-cidr, 59.82.99.47/32, proxy, no-resolve
+ip-cidr, 59.111.239.61/32, proxy, no-resolve
+ip-cidr, 59.111.239.62/32, proxy, no-resolve
+ip-cidr, 101.35.204.35/32, proxy, no-resolve
+ip-cidr, 101.91.140.124/32, proxy, no-resolve
+ip-cidr, 101.91.140.224/32, proxy, no-resolve
+ip-cidr, 101.124.19.122/32, proxy, no-resolve
+ip-cidr, 103.37.152.97/32, proxy, no-resolve
+ip-cidr, 103.37.155.60/32, proxy, no-resolve
+ip-cidr, 103.224.222.208/32, proxy, no-resolve
+ip-cidr, 106.11.25.31/32, proxy, no-resolve
+ip-cidr, 112.64.218.119/32, proxy, no-resolve
+ip-cidr, 112.65.200.117/32, proxy, no-resolve
+ip-cidr, 114.110.97.97/32, proxy, no-resolve
+ip-cidr, 114.116.215.110/32, proxy, no-resolve
+ip-cidr, 115.236.121.51/32, proxy, no-resolve
+ip-cidr, 115.236.121.195/32, proxy, no-resolve
+ip-cidr, 116.63.10.31/32, proxy, no-resolve
+ip-cidr, 116.63.10.135/32, proxy, no-resolve
+ip-cidr, 117.144.238.29/32, proxy, no-resolve
+ip-cidr, 117.185.228.108/32, proxy, no-resolve
+ip-cidr, 118.89.204.198/32, proxy, no-resolve
+ip-cidr, 119.29.29.98/31, proxy, no-resolve
+ip-cidr, 120.46.169.234/32, proxy, no-resolve
+ip-cidr, 121.36.72.124/32, proxy, no-resolve
+ip-cidr, 122.9.7.134/32, proxy, no-resolve
+ip-cidr, 122.9.13.79/32, proxy, no-resolve
+ip-cidr, 122.9.15.129/32, proxy, no-resolve
+ip-cidr, 123.151.54.50/32, proxy, no-resolve
+ip-cidr, 180.76.76.112/32, proxy, no-resolve
+ip-cidr, 180.76.76.200/32, proxy, no-resolve
+ip-cidr, 180.76.76.220/32, proxy, no-resolve
+ip-cidr, 182.254.116.117/32, proxy, no-resolve
+ip-cidr, 182.254.118.119/32, proxy, no-resolve
+ip-cidr, 202.90.108.13/32, proxy, no-resolve
+ip-cidr, 202.90.110.46/32, proxy, no-resolve
+ip-cidr, 203.107.1.0/24, proxy, no-resolve
+ip-cidr, 203.119.204.66/32, proxy, no-resolve
+ip-cidr, 203.119.238.194/32, proxy, no-resolve
+ip6-cidr, 2402:db40:5100:1011::5/128, proxy, no-resolve
+ip6-cidr, 2402:4e00:1900:1700:0:9554:1ad9:c3a/128, proxy, no-resolve
+ip6-cidr, 240e:928:1400:10::25/128, proxy, no-resolve
+ip6-cidr, 2402:4e00:1200:ed00:0:9089:6dac:96b6/128, proxy, no-resolve

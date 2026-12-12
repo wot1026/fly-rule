@@ -1,0 +1,9 @@
+# imdb
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/imdb.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'imdb'
+  - 'boxofficemojo.com'
+  - 'imdb.com'
+  - 'imdb.to'
+  - 'media-imdb.com'

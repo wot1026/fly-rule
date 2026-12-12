@@ -1,0 +1,11 @@
+# 6park
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/6park.list 转换，请勿手工编辑
+# 规则数: 7
+domain_suffix_set:
+  - '6park.com'
+  - '6parkbbs.com'
+  - '6parknews.com'
+  - 'cool18.com'
+  - 'popo8.com'
+  - 'parkvv.com'
+  - 'xwbo.com'

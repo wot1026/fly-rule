@@ -1,0 +1,12 @@
+# hisense
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hisense.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hisense-home.com, proxy
+host-suffix, hisense.com, proxy
+host-suffix, hisensehitachi.com, proxy
+host-suffix, hisensekf.com, proxy
+host-suffix, hismarttv.com, proxy
+host-suffix, juhaokan.org, proxy
+host-suffix, vidda.tv, proxy
+host-suffix, ronshen.com.cn, proxy

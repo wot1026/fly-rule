@@ -1,0 +1,12 @@
+# shopify
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/shopify.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, myshopify.com, proxy
+host-suffix, shop.app, proxy
+host-suffix, shopify.com, proxy
+host-suffix, shopify.dev, proxy
+host-suffix, shopifycdn.com, proxy
+host-suffix, shopifycloud.com, proxy
+host-suffix, shopifystatus.com, proxy
+host-suffix, shopifysvc.com, proxy

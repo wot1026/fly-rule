@@ -1,0 +1,26 @@
+# non_ip/apple_services
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 18
+# 跳过该客户端表达不了的 8 条（PROCESS-NAME），例: PROCESS-NAME,com.apple.geod
+no_resolve: true
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+domain_suffix_set:
+  - 'me.com'
+  - 'apple.co'
+  - 'apple.com'
+  - 'appsto.re'
+  - 'apple.news'
+  - 'icloud.com'
+  - 'itunes.com'
+  - 'aaplimg.com'
+  - 'appstore.com'
+  - 'apple-dns.net'
+  - 'cdn-apple.com'
+  - 'apple-mapkit.com'
+  - 'apple-cloudkit.com'
+  - 'icloud-content.com'
+  - 'organicfruitapps.com'
+  - 'push-apple.com.akadns.net'
+ip_cidr_set:
+  - '17.0.0.0/8'

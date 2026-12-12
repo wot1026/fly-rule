@@ -1,0 +1,9 @@
+# launchpad
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/launchpad.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, launchpad.net, proxy
+host-suffix, launchpadcontent.net, proxy
+host-suffix, launchpadlibrarian.com, proxy
+host-suffix, launchpadlibrarian.net, proxy
+host-suffix, launchpadlibrarian.org, proxy

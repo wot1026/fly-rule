@@ -1,0 +1,11 @@
+# theporndude
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/theporndude.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, porndude2.com, proxy
+host-suffix, porndudecasting.com, proxy
+host-suffix, pornsites.com, proxy
+host-suffix, pornwebmasters.com, proxy
+host-suffix, theporndude.cc, proxy
+host-suffix, theporndude.com, proxy
+host-suffix, theporndude.vip, proxy

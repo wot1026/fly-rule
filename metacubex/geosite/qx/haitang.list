@@ -1,0 +1,21 @@
+# haitang
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/haitang.list 转换，请勿手工编辑
+# 规则数: 17
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, haitangbook.com, proxy
+host-suffix, haitbook.com, proxy
+host-suffix, htlvbooks.com, proxy
+host-suffix, htnewbooks.com, proxy
+host-suffix, htwhbook.com, proxy
+host-suffix, lmbooks.com, proxy
+host-suffix, lmebooks.com, proxy
+host-suffix, longmabook.com, proxy
+host-suffix, longmabookcn.com, proxy
+host-suffix, lovehtbooks.com, proxy
+host-suffix, lvhtebook.com, proxy
+host-suffix, mybookinlm.com, proxy
+host-suffix, myhtebook.com, proxy
+host-suffix, myhtebooks.com, proxy
+host-suffix, myhtlmebook.com, proxy
+host-suffix, newhtbook.com, proxy
+host-suffix, urhtbooks.com, proxy

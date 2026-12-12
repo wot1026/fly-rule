@@ -1,0 +1,13 @@
+# chinabroadnet
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/chinabroadnet.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'cbn.cn'
+  - 'ahitv.com'
+  - 'cqccn.com'
+  - 'sc96655.com'
+  - 'isxtv.com'
+  - 'sdgdwljt.com'
+  - '10099.com.cn'
+  - 'gcable.com.cn'
+  - 'mnc015.mcc460.pub.3gppnetwork.org'

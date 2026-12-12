@@ -1,0 +1,15 @@
+# non_ip/apple_cn
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 10
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+  - 'api.smoot.apple.cn'
+  - 'gs-loc-cn.apple.com'
+  - 'appleintelligencefeedback.care.apple.com'
+domain_suffix_set:
+  - 'apple.com.cn'
+  - 'cn.apple.com'
+  - 'icloud.com.cn'
+  - 'cn.ls.apple.com'
+  - 'cn-ssl.ls.apple.com'
+  - 'gspe19-cn-ssl.ls.apple.com'

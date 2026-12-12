@@ -1,0 +1,15 @@
+# cheetahmobile
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/cheetahmobile.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cheetahfun.com, proxy
+host-suffix, cmcm.com, proxy
+host-suffix, cmcmcdn.com, proxy
+host-suffix, liebao.cn, proxy
+host-suffix, zhhainiao.com, proxy
+host-suffix, drivergenius.com, proxy
+host-suffix, duba.com, proxy
+host-suffix, duba.net, proxy
+host-suffix, ijinshan.com, proxy
+host-suffix, keniu.com, proxy
+host-suffix, yuanqidesk.com, proxy

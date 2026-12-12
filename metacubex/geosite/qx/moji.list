@@ -1,0 +1,11 @@
+# moji
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/moji.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, airnut.com, proxy
+host-suffix, moji.com, proxy
+host-suffix, moji001.com, proxy
+host-suffix, moji002.com, proxy
+host-suffix, mojicdn.com, proxy
+host-suffix, mojichina.com, proxy
+host-suffix, ad.api.moji.com, proxy

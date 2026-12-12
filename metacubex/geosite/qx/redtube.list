@@ -1,0 +1,9 @@
+# redtube
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/redtube.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, livehdcams.com, proxy
+host-suffix, redtube.com, proxy
+host-suffix, redtubepremium.com, proxy
+host-suffix, rdtcdn.com, proxy
+host-suffix, redtube.com.br, proxy

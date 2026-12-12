@@ -1,0 +1,20 @@
+# raiffeisenbank
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/raiffeisenbank.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, aval.ua, proxy
+host-suffix, priorbank.by, proxy
+host-suffix, raiffeisen-kosovo.com, proxy
+host-suffix, raiffeisen-media.ru, proxy
+host-suffix, raiffeisen.al, proxy
+host-suffix, raiffeisen.hu, proxy
+host-suffix, raiffeisen.ro, proxy
+host-suffix, raiffeisen.ru, proxy
+host-suffix, raiffeisen.ua, proxy
+host-suffix, raiffeisenbank.ba, proxy
+host-suffix, raiffeisenbank.rs, proxy
+host-suffix, rb.cz, proxy
+host-suffix, rba.hr, proxy
+host-suffix, rbinternational.com, proxy
+host-suffix, rzb.at, proxy
+host-suffix, tatrabanka.sk, proxy

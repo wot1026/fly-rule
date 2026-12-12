@@ -1,0 +1,41 @@
+# category-browser-!cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-browser-!cn.list 转换，请勿手工编辑
+# 规则数: 37
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, mozilla-ohttp.fastly-edge.com, proxy
+host, mozilla.map.fastly.net, proxy
+host-suffix, chrome, proxy
+host-suffix, opera.com, proxy
+host-suffix, pulsebrowser.app, proxy
+host-suffix, basilisk-browser.org, proxy
+host-suffix, brave.com, proxy
+host-suffix, bromite.org, proxy
+host-suffix, torproject.org, proxy
+host-suffix, cromite.org, proxy
+host-suffix, decentr.net, proxy
+host-suffix, dothq.org, proxy
+host-suffix, floorp.app, proxy
+host-suffix, qutebrowser.org, proxy
+host-suffix, kiwibrowser.com, proxy
+host-suffix, kmeleonbrowser.org, proxy
+host-suffix, minbrowser.org, proxy
+host-suffix, netsurf-browser.org, proxy
+host-suffix, chrome.com, proxy
+host-suffix, chromium.org, proxy
+host-suffix, palemoon.org, proxy
+host-suffix, iridiumbrowser.de, proxy
+host-suffix, vivaldi.com, proxy
+host-suffix, waterfox.net, proxy
+host-suffix, zen-browser.app, proxy
+host-suffix, ceno.app, proxy
+host-suffix, censorship.no, proxy
+host-suffix, epicbrowser.com, proxy
+host-suffix, extendfirefox.com, proxy
+host-suffix, firefox-portal-detection.com, proxy
+host-suffix, firefox.com, proxy
+host-suffix, firefox.hu, proxy
+host-suffix, firefoxtweetmachine.com, proxy
+host-suffix, firefoxusercontent.com, proxy
+host-suffix, librewolf.dev, proxy
+host-suffix, librewolf.net, proxy
+host-suffix, browser.kagi.com, proxy

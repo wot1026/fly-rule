@@ -1,0 +1,14 @@
+# manhuaren
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/manhuaren.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - '1kkk.com'
+  - 'cdndm5.com'
+  - 'dm5.cn'
+  - 'dm5.com'
+  - 'dm9.com'
+  - 'gmanhua.com'
+  - 'hkmanga.com'
+  - 'manben.com'
+  - 'manbenapi.com'
+  - 'manhuaren.com'

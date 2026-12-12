@@ -1,0 +1,24 @@
+# kinopub
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kinopub.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'teleos.club'
+  - 'support-kp.com'
+  - 'kinopub.online'
+  - 'kpdl.link'
+  - 'ahc.ovh'
+  - 'gfw.ovh'
+  - 'tsx.ovh'
+  - 'mos-gorsud.co'
+  - 'kino.watch'
+  - 'smarttvcdn.online'
+  - 'pushbr.com'
+  - 'srvkp.com'
+  - 'kino.pub'
+  - 'cdn-service.space'
+  - 'cdn2cdn.com'
+  - 'cdn2site.com'
+  - 'm.alador.space'
+  - 'api.alador.space'
+domain_regex_set:
+  - '(\w+)-static-[0-9]+\.cdntogo\.net$'

@@ -1,0 +1,26 @@
+# bybit
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/bybit.list 转换，请勿手工编辑
+# 规则数: 22
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, bybit-exchange.github.io, proxy
+host, bybit.ada.support, proxy
+host-suffix, byabcde.com, proxy
+host-suffix, byapis.com, proxy
+host-suffix, byapps.net, proxy
+host-suffix, bybdc6.com, proxy
+host-suffix, bybit-global.com, proxy
+host-suffix, bybit.biz, proxy
+host-suffix, bybit.cloud, proxy
+host-suffix, bybit.com, proxy
+host-suffix, bybit.eu, proxy
+host-suffix, bybit.kz, proxy
+host-suffix, bybit.org, proxy
+host-suffix, bybitglobal.com, proxy
+host-suffix, bycbe.com, proxy
+host-suffix, bycsi.com, proxy
+host-suffix, byd3c3.com, proxy
+host-suffix, bymj.io, proxy
+host-suffix, bytick.com, proxy
+host-suffix, wsot2022.com, proxy
+host-suffix, ffbbbdc6d3c353211fe2ba39c9f744cd.com, proxy
+host-suffix, ffe390afd658c19dcbf707e0597b846d.de, proxy

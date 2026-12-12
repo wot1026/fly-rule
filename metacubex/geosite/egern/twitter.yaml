@@ -1,0 +1,28 @@
+# twitter
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/twitter.list 转换，请勿手工编辑
+# 规则数: 24
+domain_suffix_set:
+  - 'twitter.jp'
+  - 'twitter.biz'
+  - 'pscp.tv'
+  - 't.co'
+  - 'tellapart.com'
+  - 'tweetdeck.com'
+  - 'twimg.com'
+  - 'twittercommunity.com'
+  - 'x.com'
+  - 'twitter.com'
+  - 'periscope.tv'
+  - 'cms-twdigitalassets.com'
+  - 'twitpic.com'
+  - 'twitterflightschool.com'
+  - 'twitterinc.com'
+  - 'twitteroauth.com'
+  - 'twitterstat.us'
+  - 'twtrdns.net'
+  - 'twttr.com'
+  - 'twttr.net'
+  - 'twvid.com'
+  - 'vine.co'
+  - 'twitter.map.fastly.net'
+  - 'ads-twitter.com'

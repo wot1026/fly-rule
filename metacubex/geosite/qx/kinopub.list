@@ -1,0 +1,23 @@
+# kinopub
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kinopub.list 转换，请勿手工编辑
+# 规则数: 18
+# 跳过该客户端表达不了的 1 条（DOMAIN-REGEX），例: DOMAIN-REGEX,(\w+)-static-[0-9]+\.cdntogo\.net$
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, teleos.club, proxy
+host-suffix, support-kp.com, proxy
+host-suffix, kinopub.online, proxy
+host-suffix, kpdl.link, proxy
+host-suffix, ahc.ovh, proxy
+host-suffix, gfw.ovh, proxy
+host-suffix, tsx.ovh, proxy
+host-suffix, mos-gorsud.co, proxy
+host-suffix, kino.watch, proxy
+host-suffix, smarttvcdn.online, proxy
+host-suffix, pushbr.com, proxy
+host-suffix, srvkp.com, proxy
+host-suffix, kino.pub, proxy
+host-suffix, cdn-service.space, proxy
+host-suffix, cdn2cdn.com, proxy
+host-suffix, cdn2site.com, proxy
+host-suffix, m.alador.space, proxy
+host-suffix, api.alador.space, proxy

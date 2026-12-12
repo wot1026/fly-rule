@@ -1,0 +1,14 @@
+# peppy
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/peppy.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, a.ppy.sh, proxy
+host, assets.ppy.sh, proxy
+host, c.ppy.sh, proxy
+host, osu.ppy.sh, proxy
+host, m1.ppy.sh, proxy
+host, lazer.ppy.sh, proxy
+host, notify.ppy.sh, proxy
+host, spectator.ppy.sh, proxy
+host-suffix, ppy.sh, proxy
+host, sentry.ppy.sh, proxy

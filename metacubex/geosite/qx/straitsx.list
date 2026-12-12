@@ -1,0 +1,7 @@
+# straitsx
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/straitsx.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, d3r7nsslvs6aaf.cloudfront.net, proxy
+host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, proxy
+host-suffix, straitsx.com, proxy

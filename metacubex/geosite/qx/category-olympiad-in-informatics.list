@@ -1,0 +1,23 @@
+# category-olympiad-in-informatics
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-olympiad-in-informatics.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hihocoder.com, proxy
+host-suffix, kidsccshow.com, proxy
+host-suffix, lingkou.xyz, proxy
+host-suffix, jisuanke.com, proxy
+host-suffix, lingkou.cn, proxy
+host-suffix, 51nod.com, proxy
+host-suffix, acwing.com, proxy
+host-suffix, adacpp.com, proxy
+host-suffix, leetcode-cn.com, proxy
+host-suffix, leetcode.cn, proxy
+host-suffix, lingkou.com, proxy
+host-suffix, yundouxueyuan.com, proxy
+host-suffix, oi-wiki.com, proxy
+host-suffix, openjudge.cn, proxy
+host-suffix, rqnoj.cn, proxy
+host-suffix, uoj.ac, proxy
+host-suffix, vijos.org, proxy
+host-suffix, xmoj.tech, proxy
+host-suffix, luogu.com.cn, proxy

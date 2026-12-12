@@ -1,0 +1,22 @@
+# category-enhance-gaming
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-enhance-gaming.list 转换，请勿手工编辑
+# 规则数: 18
+domain_suffix_set:
+  - 'battleye.com'
+  - 'bluestacks.com'
+  - 'maa.plus'
+  - 'prts.plus'
+  - 'poi.moe'
+  - 'thetrackernetwork.com'
+  - 'tracker.gg'
+  - 'tracker.network'
+  - 'playcover.io'
+  - 'fflogs.com'
+  - 'rpglogs.com'
+  - 'playcover.workers.dev'
+  - 'ldmnq.com'
+  - 'lsplayer.com'
+  - 'yeshen.com'
+  - 'heavenlywind.cc'
+  - 'steampp.net'
+  - 'rpglogs.cn'

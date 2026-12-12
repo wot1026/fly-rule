@@ -1,0 +1,24 @@
+# boc
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/boc.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, bocgi.com, proxy
+host-suffix, bocichina.cn, proxy
+host-suffix, bankofchina.com, proxy
+host-suffix, bocgins.com, proxy
+host-suffix, bocamchina.com, proxy
+host-suffix, bocaviation.com, proxy
+host-suffix, boccfc.cc, proxy
+host-suffix, boccfc.cn, proxy
+host-suffix, bank-of-china.com, proxy
+host-suffix, boc.cn, proxy
+host-suffix, bocfullertonbank.com, proxy
+host-suffix, bocichina.com, proxy
+host-suffix, bocim.com, proxy
+host-suffix, bocifunds.cn, proxy
+host-suffix, bocifunds.com, proxy
+host-suffix, bocigroup.com, proxy
+host-suffix, bocifunds.com.cn, proxy
+host-suffix, bocichina.com.cn, proxy
+host-suffix, bocservices.com.cn, proxy
+host-suffix, bochk.com, proxy

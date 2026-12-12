@@ -1,0 +1,54 @@
+# non_ip/my_reject
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 49
+# 跳过该客户端表达不了的 7 条（AND, DEST-PORT, PROCESS-NAME），例: PROCESS-NAME,Tencent Lemon
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, pipi.cn, proxy
+host-suffix, ule.com, proxy
+host-suffix, adobe.io, proxy
+host-suffix, jr.mi.com, proxy
+host-suffix, cool3c.com, proxy
+host-suffix, ulecdn.com, proxy
+host, ad.12306.cn, proxy
+host-suffix, tongdun.net, proxy
+host-suffix, look.163.com, proxy
+host-suffix, adobestats.io, proxy
+host-suffix, lmk.mipay.com, proxy
+host-suffix, mall.10010.cn, proxy
+host, push.12306.cn, proxy
+host-suffix, api.miwifi.com, proxy
+host, epay.10010.com, proxy
+host-suffix, httpizza.ele.me, proxy
+host-suffix, mibi.xiaomi.com, proxy
+host-suffix, microfin.ele.me, proxy
+host, daisydiskapp.com, proxy
+host-suffix, game.meituan.com, proxy
+host-suffix, xiaomimobile.com, proxy
+host-suffix, easytomessage.com, proxy
+host-suffix, hybrid.xiaomi.com, proxy
+host-suffix, logan.sankuai.com, proxy
+host-suffix, mtvod.meituan.net, proxy
+host-suffix, unicompayment.com, proxy
+host-suffix, video.goofish.com, proxy
+host-suffix, 0.0.198.in-addr.arpa, proxy
+host-suffix, contents.meituan.com, proxy
+host, fyb-2.cdn.bcebos.com, proxy
+host-suffix, genuine.autodesk.com, proxy
+host, mpush-api.aliyun.com, proxy
+host-suffix, jr.airstarfinance.net, proxy
+host-suffix, mtvod-ali.meituan.net, proxy
+host-suffix, newbuy.chinaunicom.cn, proxy
+host, app-download.fliggy.com, proxy
+host-suffix, expenses-fe.meituan.com, proxy
+host, userlocation.googleapis.com, proxy
+host, loan-supermarket.faas.ele.me, proxy
+host, userlocations.googleapis.com, proxy
+host, locationhistory-pa.googleapis.com, proxy
+host-suffix, video-zb.cloudvideocdn.taobao.com, proxy
+host, locationhistoryaggregates-pa.googleapis.com, proxy
+host, locationhistoryplacedetails-pa.googleapis.com, proxy
+host-keyword, bahoom, proxy
+host-keyword, -flv.meituan.net, proxy
+host-keyword, -live.meituan.net, proxy
+host-keyword, -fin.meituan.com, proxy

@@ -1,0 +1,24 @@
+# ip/stream
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+ip-cidr, 23.246.18.0/23, proxy, no-resolve
+ip-cidr, 35.186.224.47/32, proxy, no-resolve
+ip-cidr, 37.77.184.0/21, proxy, no-resolve
+ip-cidr, 45.57.0.0/17, proxy, no-resolve
+ip-cidr, 64.120.128.0/17, proxy, no-resolve
+ip-cidr, 66.197.128.0/17, proxy, no-resolve
+ip-cidr, 69.53.224.0/19, proxy, no-resolve
+ip-cidr, 108.175.32.0/20, proxy, no-resolve
+ip-cidr, 150.109.28.51/32, proxy, no-resolve
+ip-cidr, 185.2.220.0/22, proxy, no-resolve
+ip-cidr, 185.9.188.0/22, proxy, no-resolve
+ip-cidr, 192.173.64.0/18, proxy, no-resolve
+ip-cidr, 198.38.96.0/19, proxy, no-resolve
+ip-cidr, 198.45.48.0/20, proxy, no-resolve
+ip-cidr, 208.75.76.0/22, proxy, no-resolve
+ip6-cidr, 2607:fb10::/32, proxy, no-resolve
+ip6-cidr, 2620:10c:7000::/44, proxy, no-resolve
+ip6-cidr, 2a00:86c0::/32, proxy, no-resolve
+ip6-cidr, 2a03:5640::/32, proxy, no-resolve

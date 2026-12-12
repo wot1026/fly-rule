@@ -1,0 +1,11 @@
+# beats@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/beats@cn.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, beats1.cn, proxy
+host-suffix, beats1.com.cn, proxy
+host-suffix, beats2.com.cn, proxy
+host-suffix, beats4.cn, proxy
+host-suffix, beatsbydre.com, proxy
+host-suffix, beatsbydre.com.cn, proxy
+host-suffix, beatsep.cn, proxy

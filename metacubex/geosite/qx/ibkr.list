@@ -1,0 +1,25 @@
+# ibkr
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ibkr.list 转换，请勿手工编辑
+# 规则数: 21
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, interactivebrokers.com, proxy
+host-suffix, interactivebrokers.ca, proxy
+host-suffix, interactivebrokers.ie, proxy
+host-suffix, ibkr.com, proxy
+host-suffix, interactivebrokers.eu, proxy
+host-suffix, ibkr.ca, proxy
+host-suffix, ibllc.com, proxy
+host-suffix, ibkr.eu, proxy
+host-suffix, ibkr.ie, proxy
+host-suffix, ibkrguides.com, proxy
+host-suffix, ibkr.com.sg, proxy
+host-suffix, ibkr.co.in, proxy
+host-suffix, interactivebrokers.co.in, proxy
+host-suffix, interactivebrokers.co.jp, proxy
+host-suffix, interactivebrokers.co.uk, proxy
+host-suffix, ibkr.com.hk, proxy
+host-suffix, interactivebrokers.com.au, proxy
+host-suffix, interactivebrokers.com.hk, proxy
+host-suffix, interactivebrokers.com.sg, proxy
+host-suffix, ibkr.com.au, proxy
+host-suffix, ibkr.co.uk, proxy

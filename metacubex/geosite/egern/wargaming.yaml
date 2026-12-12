@@ -1,0 +1,16 @@
+# wargaming
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wargaming.list 转换，请勿手工编辑
+# 规则数: 12
+domain_suffix_set:
+  - 'masteroforion.com'
+  - 'wargaming.com'
+  - 'wargaming.net'
+  - 'wgcdn.co'
+  - 'wgcrowd.io'
+  - 'worldoftanks.com'
+  - 'worldoftanks.eu'
+  - 'worldofwarplanes.com'
+  - 'worldofwarships.asia'
+  - 'worldofwarships.com'
+  - 'wotblitz.com'
+  - 'wowsblitz.com'

@@ -1,0 +1,12 @@
+# gateio
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/gateio.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, gate.com, proxy
+host-suffix, gate.io, proxy
+host-suffix, gate.tv, proxy
+host-suffix, gateapi.io, proxy
+host-suffix, gatedata.org, proxy
+host-suffix, gateimg.com, proxy
+host-suffix, gateio.live, proxy
+host-suffix, gateio.services, proxy

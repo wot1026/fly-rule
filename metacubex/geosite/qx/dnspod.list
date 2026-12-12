@@ -1,0 +1,18 @@
+# dnspod
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dnspod.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, dnspod.net, proxy
+host-suffix, dnsv4.com, proxy
+host-suffix, dnspod.cn, proxy
+host-suffix, dnspod.com, proxy
+host-suffix, dot.pub, proxy
+host-suffix, dnspod.mobi, proxy
+host-suffix, dnsv2.com, proxy
+host-suffix, doh.pub, proxy
+host-suffix, dnsapi.cn, proxy
+host-suffix, dnsv3.com, proxy
+host-suffix, dns.pub, proxy
+host-suffix, dnsv5.com, proxy
+host-suffix, dnspod.org, proxy
+host-suffix, dnspod.com.cn, proxy

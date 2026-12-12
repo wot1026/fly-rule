@@ -1,0 +1,13 @@
+# zeetv
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/zeetv.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'z5.app'
+  - 'z5.com'
+  - 'zee5.com'
+  - 'zee5.in'
+  - 'zee5.tv'
+  - 'zeebioskop.com'
+  - 'zeetv.com'
+  - 'zeeuk.com'
+  - 'zeetv.co.uk'

@@ -1,0 +1,25 @@
+# mediachinesegroup
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mediachinesegroup.list 转换，请勿手工编辑
+# 规则数: 21
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, mingpaomonthly.com, proxy
+host-suffix, mpweekly.com, proxy
+host-suffix, mings-fashion.com, proxy
+host-suffix, sinchew.my, proxy
+host-suffix, mings.hk, proxy
+host-suffix, enanyang.my, proxy
+host-suffix, omghk.com, proxy
+host-suffix, yzzk.com, proxy
+host-suffix, mingpao.com, proxy
+host-suffix, mingpaocanada.com, proxy
+host-suffix, mysinchew.com, proxy
+host-suffix, mingpaotor.com, proxy
+host-suffix, mediachinese.com, proxy
+host-suffix, mingshengbao.com, proxy
+host-suffix, mingwatch.com, proxy
+host-suffix, mpfinance.com, proxy
+host-suffix, mingpaovan.com, proxy
+host-suffix, guangming.com.my, proxy
+host-suffix, chinapress.com.my, proxy
+host-suffix, soccerfanz.com.my, proxy
+host-suffix, sinchew.com.my, proxy

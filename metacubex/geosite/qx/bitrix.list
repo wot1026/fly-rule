@@ -1,0 +1,15 @@
+# bitrix
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/bitrix.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 1c-bitrix.ru, proxy
+host-suffix, bitrix.info, proxy
+host-suffix, bitrix24.com, proxy
+host-suffix, bitrix24.net, proxy
+host-suffix, bitrix24.ru, proxy
+host-suffix, bitrix24.tech, proxy
+host-suffix, bitrix24public.com, proxy
+host-suffix, bitrix24shop.ru, proxy
+host-suffix, bitrix24site.ru, proxy
+host-suffix, bitrixphone.com, proxy
+host-suffix, bitrixsoft.com, proxy

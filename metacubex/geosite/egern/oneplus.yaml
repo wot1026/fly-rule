@@ -1,0 +1,13 @@
+# oneplus
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/oneplus.list 转换，请勿手工编辑
+# 规则数: 8
+domain_set:
+  - 'community.oneplus.com'
+domain_suffix_set:
+  - 'oneplus.com'
+  - 'oneplus.cn'
+  - 'oneplus.net'
+  - 'opstatics.com'
+  - 'oneplusbbs.com'
+  - 'oneplusmobile.com'
+  - 'h2os.com'

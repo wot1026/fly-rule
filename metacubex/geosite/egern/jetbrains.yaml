@@ -1,0 +1,28 @@
+# jetbrains
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jetbrains.list 转换，请勿手工编辑
+# 规则数: 24
+domain_suffix_set:
+  - 'datalore.io'
+  - 'intellij.com'
+  - 'intellij.net'
+  - 'intellij.org'
+  - 'jb.gg'
+  - 'jetbrains.cloud'
+  - 'jetbrains.com'
+  - 'jetbrains.dev'
+  - 'jetbrains.net'
+  - 'jetbrains.org'
+  - 'jetbrains.ru'
+  - 'jetbrains.space'
+  - 'jetbrains.team'
+  - 'kotl.in'
+  - 'kotlinconf.com'
+  - 'kotlinlang.org'
+  - 'ktor.io'
+  - 'myjetbrains.com'
+  - 'talkingkotlin.com'
+  - 'youtrack.cloud'
+  - 'grazie.ai'
+  - 'jetbrains.ai'
+  - 'jetbrains.com.cn'
+  - 'cdn.jetbrains.com'

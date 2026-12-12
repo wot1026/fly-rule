@@ -1,0 +1,25 @@
+# anime
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/anime.list 转换，请勿手工编辑
+# 规则数: 21
+domain_suffix_set:
+  - '9anime.cz'
+  - '9anime.id'
+  - '9anime.to'
+  - '9anime.ws'
+  - 'age.tv'
+  - 'agedm.org'
+  - 'agedm.tv'
+  - 'agefans.com'
+  - 'agemys.org'
+  - 'agedm.app'
+  - 'animedao-tv.com'
+  - 'crunchyroll.com'
+  - 'funimation.com'
+  - 'vrv.co'
+  - 'gogoanime.vc'
+  - 'gogoanime.wiki'
+  - 'gogoanime3.co'
+  - 'gogotaku.info'
+  - 'gogo-load.com'
+  - 'gogocdn.net'
+  - 'hidive.com'

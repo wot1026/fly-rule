@@ -1,0 +1,18 @@
+# elsevier
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/elsevier.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cell.com, proxy
+host-suffix, clinicalkey.com, proxy
+host-suffix, els-cdn.com, proxy
+host-suffix, elsevier-ae.com, proxy
+host-suffix, elsevier.com, proxy
+host-suffix, elsevier.io, proxy
+host-suffix, engineeringvillage.com, proxy
+host-suffix, evise.com, proxy
+host-suffix, fundinginstitutional.com, proxy
+host-suffix, knovel.com, proxy
+host-suffix, mendeley.com, proxy
+host-suffix, reaxys.com, proxy
+host-suffix, scival.com, proxy
+host-suffix, scopus.com, proxy

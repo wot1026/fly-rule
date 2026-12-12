@@ -1,0 +1,14 @@
+# qiniu
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/qiniu.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, qbox.me, proxy
+host-suffix, qiniu.com, proxy
+host-suffix, qiniucdn.com, proxy
+host-suffix, qiniudn.com, proxy
+host-suffix, qiniudns.com, proxy
+host-suffix, qiniup.com, proxy
+host-suffix, qnsdk.com, proxy
+host-suffix, qnssl.com, proxy
+host-suffix, staticfile.net, proxy
+host-suffix, staticfile.org, proxy

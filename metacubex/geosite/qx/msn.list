@@ -1,0 +1,25 @@
+# msn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/msn.list 转换，请勿手工编辑
+# 规则数: 21
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, microsoftnews.cc, proxy
+host-suffix, microsoftnews.com, proxy
+host-suffix, microsoftnews.net, proxy
+host-suffix, microsoftnews.org, proxy
+host-suffix, microsoftnewsforkids.com, proxy
+host-suffix, microsoftnewsforkids.net, proxy
+host-suffix, microsoftnewsforkids.org, proxy
+host-suffix, microsoftnewskids.com, proxy
+host-suffix, microsoftnewskids.net, proxy
+host-suffix, microsoftnewskids.org, proxy
+host-suffix, msn.com, proxy
+host-suffix, msnewskids.com, proxy
+host-suffix, msnewskids.net, proxy
+host-suffix, msnewskids.org, proxy
+host-suffix, msnkids.com, proxy
+host-suffix, microsoftstart.com, proxy
+host-suffix, start.com, proxy
+host-suffix, microsoftnews.cn, proxy
+host-suffix, msn.cn, proxy
+host-suffix, browser.events.data.msn.cn, proxy
+host-suffix, browser.events.data.msn.com, proxy

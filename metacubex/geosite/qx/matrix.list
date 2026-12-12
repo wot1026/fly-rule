@@ -1,0 +1,13 @@
+# matrix
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/matrix.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, arewereadyyet.com, proxy
+host-suffix, cinny.in, proxy
+host-suffix, element.io, proxy
+host-suffix, fluffychat.im, proxy
+host-suffix, matrix.org, proxy
+host-suffix, matrix.to, proxy
+host-suffix, modular.im, proxy
+host-suffix, riot.im, proxy
+host-suffix, vector.im, proxy

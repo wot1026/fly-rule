@@ -1,0 +1,9 @@
+# qweather
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/qweather.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hecdn.net, proxy
+host-suffix, heweather.net, proxy
+host-suffix, qweather.com, proxy
+host-suffix, qweather.net, proxy
+host-suffix, qweatherapi.com, proxy

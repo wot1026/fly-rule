@@ -1,0 +1,16 @@
+# geolocation-cn@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/geolocation-cn@telemetry.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cloudflareinsights-cn.com, proxy
+host-suffix, base.api.my7v.com, proxy
+host-suffix, dc-conf-o.api.leiniao.com, proxy
+host-suffix, dc-conf-t.api.leiniao.com, proxy
+host-suffix, dc-o.api.leiniao.com, proxy
+host-suffix, dc-t.api.leiniao.com, proxy
+host-suffix, dc-uo.api.leiniao.com, proxy
+host-suffix, dc-ut.api.leiniao.com, proxy
+host-suffix, qms-report-o.api.leiniao.com, proxy
+host-suffix, qms-report-t.api.leiniao.com, proxy
+host-suffix, meitustat.com, proxy
+host-suffix, shuqistat.com, proxy

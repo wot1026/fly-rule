@@ -1,0 +1,23 @@
+# konami
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/konami.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, konamionline.com, proxy
+host-suffix, konamigaming.net, proxy
+host-suffix, kiwi.jp, proxy
+host-suffix, konamigaming.com, proxy
+host-suffix, yugioh-card.com, proxy
+host-suffix, konami.com, proxy
+host-suffix, konami.net, proxy
+host-suffix, konami.org, proxy
+host-suffix, kgisystems.com, proxy
+host-suffix, konamicrossmedia.com, proxy
+host-suffix, konami-igaming.online, proxy
+host-suffix, konamigaming.online, proxy
+host-suffix, 573.jp, proxy
+host-suffix, konamiopen.jp, proxy
+host-suffix, konamisportsclub.jp, proxy
+host-suffix, konamistyle.jp, proxy
+host-suffix, resella.jp, proxy
+host-suffix, resellablue.com, proxy
+host-suffix, konami.co.jp, proxy

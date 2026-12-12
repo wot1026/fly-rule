@@ -1,0 +1,24 @@
+# google-registry-tld
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/google-registry-tld.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, meme, proxy
+host-suffix, ing, proxy
+host-suffix, foo, proxy
+host-suffix, zip, proxy
+host-suffix, mov, proxy
+host-suffix, nexus, proxy
+host-suffix, dad, proxy
+host-suffix, phd, proxy
+host-suffix, prof, proxy
+host-suffix, esq, proxy
+host-suffix, rsvp, proxy
+host-suffix, boo, proxy
+host-suffix, day, proxy
+host-suffix, new, proxy
+host-suffix, dev, proxy
+host-suffix, page, proxy
+host-suffix, app, proxy
+host-suffix, how, proxy
+host-suffix, soy, proxy
+host-suffix, xn--q9jyb4c, proxy

@@ -1,0 +1,17 @@
+# xunlei
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xunlei.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 8uri.cn, proxy
+host-suffix, kanimg.com, proxy
+host-suffix, sandai.net, proxy
+host-suffix, thunderurl.com, proxy
+host-suffix, xunlei.com, proxy
+host-suffix, 00cdn.com, proxy
+host-suffix, 88cdn.com, proxy
+host-suffix, p2cdn.com, proxy
+host-suffix, thundercdn.com, proxy
+host-suffix, xycloud.com, proxy
+host-suffix, xycdn.com, proxy
+host-suffix, guangyacdn.com, proxy
+host-suffix, guangyapan.com, proxy

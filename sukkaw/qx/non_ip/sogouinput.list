@@ -1,0 +1,17 @@
+# non_ip/sogouinput
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 12
+# 跳过该客户端表达不了的 3 条（PROCESS-NAME），例: PROCESS-NAME,SogouInput
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, beacon.qq.com, proxy
+host-suffix, get.sogou.com, proxy
+host-suffix, ime.sogou.com, proxy
+host-suffix, sginput.qq.com, proxy
+host-suffix, macime.sogou.com, proxy
+host-suffix, pinyin.sogou.com, proxy
+host-suffix, shouji.sogou.com, proxy
+host-suffix, account.sogou.com, proxy
+host, oth.str.mdt.qq.com, proxy
+user-agent, SogouInput, proxy
+user-agent, com.sogou.sogouinput.BaseKeyboard, proxy

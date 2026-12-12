@@ -1,0 +1,18 @@
+# wantmedia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wantmedia.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'wantblogger.com'
+  - 'chinatimes.com'
+  - 'loveparents.org'
+  - 'want-media.com'
+  - 'ctwant.com'
+  - 'lecoin.cc'
+  - 'benliton.com'
+  - 'zwtvusa.com'
+  - 'infotimes.com.tw'
+  - 'ctitv.com.tw'
+  - 'ctv.com.tw'
+  - 'ctee.com.tw'
+  - 'chinatimes.com.tw'
+  - 'superstation.com.tw'

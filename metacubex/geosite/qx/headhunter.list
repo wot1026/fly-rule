@@ -1,0 +1,12 @@
+# headhunter
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/headhunter.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hh.by, proxy
+host-suffix, hh.kz, proxy
+host-suffix, hh.ru, proxy
+host-suffix, hhcdn.ru, proxy
+host-suffix, rabota.by, proxy
+host-suffix, setka.ru, proxy
+host-suffix, talantix.ru, proxy
+host-suffix, zarplata.ru, proxy

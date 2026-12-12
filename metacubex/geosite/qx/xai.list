@@ -1,0 +1,9 @@
+# xai
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xai.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, grok.com, proxy
+host-suffix, grokbot.com, proxy
+host-suffix, grokipedia.com, proxy
+host-suffix, x.ai, proxy
+host-suffix, grok.x.com, proxy

@@ -1,0 +1,21 @@
+# oculus
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/oculus.list 转换，请勿手工编辑
+# 规则数: 17
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, binoculus.com, proxy
+host-suffix, buyoculus.com, proxy
+host-suffix, ocul.us, proxy
+host-suffix, oculus-china.com, proxy
+host-suffix, oculus.com, proxy
+host-suffix, oculus2014.com, proxy
+host-suffix, oculus3d.com, proxy
+host-suffix, oculusblog.com, proxy
+host-suffix, oculusbrand.com, proxy
+host-suffix, oculuscasino.net, proxy
+host-suffix, oculuscdn.com, proxy
+host-suffix, oculusconnect.com, proxy
+host-suffix, oculusdiving.com, proxy
+host-suffix, oculusforbusiness.com, proxy
+host-suffix, oculusrift.com, proxy
+host-suffix, oculusvr.com, proxy
+host-suffix, powersunitedvr.com, proxy

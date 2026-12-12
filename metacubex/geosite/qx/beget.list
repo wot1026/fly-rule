@@ -1,0 +1,18 @@
+# beget
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/beget.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, beget.app, proxy
+host-suffix, beget.cloud, proxy
+host-suffix, beget.com, proxy
+host-suffix, beget.de, proxy
+host-suffix, beget.email, proxy
+host-suffix, beget.hosting, proxy
+host-suffix, beget.pro, proxy
+host-suffix, beget.ru, proxy
+host-suffix, beget.tech, proxy
+host-suffix, begetcdn.cloud, proxy
+host-suffix, beserver.ru, proxy
+host-suffix, bget.ru, proxy
+host-suffix, sprut.io, proxy
+host-suffix, xn--90aefb9d.xn--p1ai, proxy

@@ -1,0 +1,31 @@
+# non_ip/stream_jp
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 28
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,tver.jp
+DOMAIN-SUFFIX,abema.io
+DOMAIN-SUFFIX,abema.tv
+DOMAIN-SUFFIX,ameba.jp
+DOMAIN-SUFFIX,dmc.nico
+DOMAIN-SUFFIX,ameblo.jp
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,socdm.com
+DOMAIN-SUFFIX,happyon.jp
+DOMAIN-SUFFIX,amebame.com
+DOMAIN-SUFFIX,hayabusa.io
+DOMAIN-SUFFIX,abema-tv.com
+DOMAIN-SUFFIX,hayabusa.dev
+DOMAIN-SUFFIX,nicovideo.jp
+DOMAIN-SUFFIX,winticket.jp
+DOMAIN-SUFFIX,amebaownd.com
+DOMAIN-SUFFIX,hjholdings.jp
+DOMAIN-SUFFIX,hayabusa.media
+DOMAIN-SUFFIX,amebaowndme.com
+DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,dokusho-ojikan.jp
+DOMAIN-SUFFIX,location-plus.nhk.jp
+DOMAIN,ds-linear-abematv.akamaized.net
+USER-AGENT,AbemaTV*
+USER-AGENT,Niconico*

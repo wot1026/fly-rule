@@ -1,0 +1,18 @@
+# elsevier
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/elsevier.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'cell.com'
+  - 'clinicalkey.com'
+  - 'els-cdn.com'
+  - 'elsevier-ae.com'
+  - 'elsevier.com'
+  - 'elsevier.io'
+  - 'engineeringvillage.com'
+  - 'evise.com'
+  - 'fundinginstitutional.com'
+  - 'knovel.com'
+  - 'mendeley.com'
+  - 'reaxys.com'
+  - 'scival.com'
+  - 'scopus.com'

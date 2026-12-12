@@ -1,0 +1,18 @@
+# ifast
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ifast.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'ifastgp.com'
+  - 'fundsupermart.com'
+  - 'ifastcorp.com'
+  - 'ifastgb.com'
+  - 'fsmone.com'
+  - 'ifastnetwork.com'
+  - 'ifasttv.com'
+  - 'fsmone.com.hk'
+  - 'fsmone.com.my'
+  - 'ifastcapital.com.my'
+  - 'ifastfinancial.com.hk'
+  - 'ifastfinancial.co.in'
+  - 'ifastgp.com.hk'
+  - 'ifastps.com.cn'

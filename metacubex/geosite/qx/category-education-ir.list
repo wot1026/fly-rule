@@ -1,0 +1,14 @@
+# category-education-ir
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-education-ir.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, faradars.org, proxy
+host-suffix, git.ir, proxy
+host-suffix, learnby.ir, proxy
+host-suffix, maktabkhooneh.org, proxy
+host-suffix, newdars.com, proxy
+host-suffix, toplearn.com, proxy
+host-suffix, melotar.com, proxy
+host-suffix, done.ir, proxy
+host-suffix, iranlms.org, proxy
+host-suffix, webinarplus.online, proxy

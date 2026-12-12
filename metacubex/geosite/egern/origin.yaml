@@ -1,0 +1,14 @@
+# origin
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/origin.list 转换，请勿手工编辑
+# 规则数: 9
+domain_set:
+  - 'cloudsync-prod.s3.amazonaws.com'
+  - 'origin-a.akamaihd.net'
+  - 'rtm.tnt-ea.com'
+  - 'ssl-lvlt.cdn.ea.com'
+domain_suffix_set:
+  - 'dawngate.com'
+  - 'eastore.com'
+  - 'lordofultima.com'
+  - 'origin.com'
+  - 'origin.tv'

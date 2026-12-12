@@ -1,0 +1,16 @@
+# yuanfudao
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/yuanfudao.list 转换，请勿手工编辑
+# 规则数: 12
+domain_suffix_set:
+  - 'banmaaike.com'
+  - 'xiaoyuankousuan.com'
+  - 'ybccode.com'
+  - 'yuanfudao.com'
+  - 'yuansouti.com'
+  - 'yuantiku.com'
+  - 'fbstatic.cn'
+  - 'fenbi.com'
+  - 'fenbike.cn'
+  - 'fenbike.com'
+  - 'fenbilantian.cn'
+  - 'fenbilantian.com'

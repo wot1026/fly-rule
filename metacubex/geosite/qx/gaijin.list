@@ -1,0 +1,17 @@
+# gaijin
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/gaijin.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, acesofthunder.net, proxy
+host-suffix, activematter.game, proxy
+host-suffix, artstorm.com, proxy
+host-suffix, crossout.net, proxy
+host-suffix, crsed.net, proxy
+host-suffix, cubicodyssey.game, proxy
+host-suffix, enlisted.net, proxy
+host-suffix, gaijin.net, proxy
+host-suffix, gaijinent.com, proxy
+host-suffix, modernwarships.com, proxy
+host-suffix, star-conflict.com, proxy
+host-suffix, warthunder.com, proxy
+host-suffix, wtmobile.com, proxy

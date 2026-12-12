@@ -1,0 +1,10 @@
+# icable
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/icable.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, i-cablecomm.com, proxy
+host-suffix, fantv.hk, proxy
+host-suffix, hkopentv.com, proxy
+host-suffix, hoy.tv, proxy
+host-suffix, i-cable.com, proxy
+host-suffix, cabletv.com.hk, proxy

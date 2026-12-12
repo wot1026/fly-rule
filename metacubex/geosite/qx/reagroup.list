@@ -1,0 +1,36 @@
+# reagroup
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/reagroup.list 转换，请勿手工编辑
+# 规则数: 32
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, realtor.com, proxy
+host-suffix, rea-group.com, proxy
+host-suffix, thinkofliving.com, proxy
+host-suffix, housing.com, proxy
+host-suffix, housingcdn.com, proxy
+host-suffix, smartexpos.com, proxy
+host-suffix, ippstatic.com, proxy
+host-suffix, iproperty.com, proxy
+host-suffix, rea-asia.com, proxy
+host-suffix, rumah123.com, proxy
+host-suffix, makaan.com, proxy
+host-suffix, move.com, proxy
+host-suffix, moveaws.com, proxy
+host-suffix, myfun.com, proxy
+host-suffix, reastatic.net, proxy
+host-suffix, rea.tech, proxy
+host-suffix, rea.io, proxy
+host-suffix, proptiger.com, proxy
+host-suffix, rea.design, proxy
+host-suffix, rea.global, proxy
+host-suffix, iproperty.com.my, proxy
+host-suffix, property.com.au, proxy
+host-suffix, realcommercial.com.au, proxy
+host-suffix, realestate.com.au, proxy
+host-suffix, flatmates.com.au, proxy
+host-suffix, hackday.com.au, proxy
+host-suffix, iproperty.com.sg, proxy
+host-suffix, inventorship.com.au, proxy
+host-suffix, smartline.com.au, proxy
+host-suffix, spacely.com.au, proxy
+host-suffix, squarefoot.com.hk, proxy
+host-suffix, hometrack.com.au, proxy

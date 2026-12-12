@@ -1,0 +1,17 @@
+# rostelecom
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/rostelecom.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, azbukainterneta.ru, proxy
+host-suffix, o7.com, proxy
+host-suffix, onlime.ru, proxy
+host-suffix, rostelecom-rb.ru, proxy
+host-suffix, rostelecom.ru, proxy
+host-suffix, rt.ru, proxy
+host-suffix, xn--e1aapchhekkk.xn--p1ai, proxy
+host-suffix, restream-media.net, proxy
+host-suffix, restream.ru, proxy
+host-suffix, more.tv, proxy
+host-suffix, wink.am, proxy
+host-suffix, wink.ru, proxy
+host, sentry.iptv.rt.ru, proxy

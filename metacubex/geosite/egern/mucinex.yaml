@@ -1,0 +1,12 @@
+# mucinex
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mucinex.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'mucinex.ca'
+  - 'mucinex.cn'
+  - 'mucinex.com'
+  - 'mucinex.net'
+  - 'mucinex.tv'
+  - 'mucinexprofessional.com'
+  - 'mucinex.co.nz'
+  - 'mucinex.com.cn'

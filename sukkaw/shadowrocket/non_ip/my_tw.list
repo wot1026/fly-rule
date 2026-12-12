@@ -1,0 +1,16 @@
+# non_ip/my_tw
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 13
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN,javdb.com
+DOMAIN,mhgui.com
+DOMAIN,avbebe.com
+DOMAIN,yymanhua.com
+DOMAIN-SUFFIX,cdn.hinet.net
+DOMAIN,av.jkforum.net
+DOMAIN,www.yymanhua.com
+DOMAIN,www.manhuagui.com
+DOMAIN-WILDCARD,*.ffzy-online?.com
+DOMAIN-WILDCARD,*.ffzy-play?.com
+DOMAIN-WILDCARD,*.lz-cdn?.com
+DOMAIN-WILDCARD,*.lz-cdn??.com

@@ -1,0 +1,20 @@
+# non_ip/my_proxy
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 17
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN,ip.cn
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,db-ip.com
+DOMAIN-SUFFIX,ipdata.co
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,nextdns.io
+DOMAIN-SUFFIX,ipstack.com
+DOMAIN-SUFFIX,ipregistry.co
+DOMAIN,fonts.gstatic.cn
+DOMAIN-SUFFIX,ipgeolocation.io
+DOMAIN,sglong.wechat.com
+DOMAIN,sgshort.wechat.com
+DOMAIN,fonts.googleapis.cn
+DOMAIN-SUFFIX,services.googleapis.cn
+DOMAIN,sgminorshort.wechat.com

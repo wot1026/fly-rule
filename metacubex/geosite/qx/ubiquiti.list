@@ -1,0 +1,17 @@
+# ubiquiti
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ubiquiti.list 转换，请勿手工编辑
+# 规则数: 13
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, amplifi.com, proxy
+host-suffix, frontrow.com, proxy
+host-suffix, ubncloud.com, proxy
+host-suffix, ui.com, proxy
+host-suffix, uisp.com, proxy
+host-suffix, wifiman.com, proxy
+host-suffix, amplifi.com.cn, proxy
+host-suffix, frontrow.com.cn, proxy
+host-suffix, ubnt.com, proxy
+host-suffix, ubnt.com.cn, proxy
+host-suffix, ui.com.cn, proxy
+host-suffix, uum.com.cn, proxy
+host-suffix, uwn.com, proxy

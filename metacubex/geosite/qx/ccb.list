@@ -1,0 +1,20 @@
+# ccb
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ccb.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ccbfutures.com, proxy
+host-suffix, ccbleasing.com, proxy
+host-suffix, ccb.com, proxy
+host-suffix, ccbxt.com, proxy
+host-suffix, ccbcos.com, proxy
+host-suffix, ccbfund.cn, proxy
+host-suffix, ccbfutures.cn, proxy
+host-suffix, ccbfund.com, proxy
+host-suffix, ccb.cn, proxy
+host-suffix, ccb-life.com.cn, proxy
+host-suffix, ccbtrust.com.cn, proxy
+host-suffix, ccblife-test.com.cn, proxy
+host-suffix, ccbfund.com.cn, proxy
+host-suffix, ccb.com.cn, proxy
+host-suffix, ccbintl.com.hk, proxy
+host-suffix, ccbseoul.com, proxy

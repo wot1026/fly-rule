@@ -1,0 +1,41 @@
+# ucoz
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ucoz.list 转换，请勿手工编辑
+# 规则数: 37
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ucoz.ru, proxy
+host-suffix, ucoz.site, proxy
+host-suffix, ucoz.co, proxy
+host-suffix, uweb.ru, proxy
+host-suffix, usocial.pro, proxy
+host-suffix, ucoz.ua, proxy
+host-suffix, ucoztemplates.com, proxy
+host-suffix, ucozmail.com, proxy
+host-suffix, ucoz.de, proxy
+host-suffix, ucoz.es, proxy
+host-suffix, ucoz.fr, proxy
+host-suffix, ucoz.hu, proxy
+host-suffix, ucoz.kz, proxy
+host-suffix, ucoz.lv, proxy
+host-suffix, ucoz.md, proxy
+host-suffix, ucoz.net, proxy
+host-suffix, ucoz.org, proxy
+host-suffix, ucoz.pl, proxy
+host-suffix, ucoz.club, proxy
+host-suffix, ucoz.ae, proxy
+host-suffix, ucoz.com, proxy
+host-suffix, ukoz.ru, proxy
+host-suffix, ucozmedia.com, proxy
+host-suffix, ucozmedia.ru, proxy
+host-suffix, uguide.ru, proxy
+host-suffix, uguide.su, proxy
+host-suffix, ukit.ai, proxy
+host-suffix, ukit.com, proxy
+host-suffix, ukit.group, proxy
+host-suffix, ukit.me, proxy
+host-suffix, at.ua, proxy
+host-suffix, narod.ru, proxy
+host-suffix, scripts-for-ucoz.ru, proxy
+host-suffix, ucoz.com.ro, proxy
+host-suffix, ucoz.com.br, proxy
+host-suffix, ucoz.co.uk, proxy
+host-suffix, ucoz.co.il, proxy

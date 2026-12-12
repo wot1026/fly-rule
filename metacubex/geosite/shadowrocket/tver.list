@@ -1,0 +1,8 @@
+# tver
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/tver.list 转换，请勿手工编辑
+# 规则数: 5
+DOMAIN-SUFFIX,dogatch.jp
+DOMAIN-SUFFIX,gorin.jp
+DOMAIN-SUFFIX,screens-lab.jp
+DOMAIN-SUFFIX,tver.jp
+DOMAIN-SUFFIX,tver.co.jp

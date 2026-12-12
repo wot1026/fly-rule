@@ -1,0 +1,16 @@
+# xtom
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xtom.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, v.ps, proxy
+host-suffix, vps.hosting, proxy
+host-suffix, xtom.au, proxy
+host-suffix, xtom.com, proxy
+host-suffix, xtom.de, proxy
+host-suffix, xtom.ee, proxy
+host-suffix, xtom.hk, proxy
+host-suffix, xtom.jp, proxy
+host-suffix, xtom.nl, proxy
+host-suffix, xtom.sg, proxy
+host-suffix, xtom.social, proxy
+host-suffix, xtom.us, proxy

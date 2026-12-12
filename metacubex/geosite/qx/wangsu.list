@@ -1,0 +1,33 @@
+# wangsu
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wangsu.list 转换，请勿手工编辑
+# 规则数: 29
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 51cdn.com, proxy
+host-suffix, 8686c.com, proxy
+host-suffix, cdn20.com, proxy
+host-suffix, cdn30.org, proxy
+host-suffix, cdnmg.com, proxy
+host-suffix, chinanetcenter.com, proxy
+host-suffix, lxdns.cn, proxy
+host-suffix, lxdns.com, proxy
+host-suffix, lxdns.info, proxy
+host-suffix, lxdns.net, proxy
+host-suffix, lxdns.org, proxy
+host-suffix, mwcdns.com, proxy
+host-suffix, mwcloudcdn.com, proxy
+host-suffix, npsv6.com, proxy
+host-suffix, ourdvsss.com, proxy
+host-suffix, qtlcdn.cn, proxy
+host-suffix, qtlcdn.com, proxy
+host-suffix, qtlcdn.net, proxy
+host-suffix, speedws.info, proxy
+host-suffix, speedws.org, proxy
+host-suffix, wangsu.com, proxy
+host-suffix, wscdns.com, proxy
+host-suffix, wscdns.info, proxy
+host-suffix, wscdns.org, proxy
+host-suffix, wsdvs.com, proxy
+host-suffix, wsglb.com, proxy
+host-suffix, wsglb.net, proxy
+host-suffix, wswebcdn.com, proxy
+host-suffix, wswebpic.com, proxy

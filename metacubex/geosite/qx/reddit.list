@@ -1,0 +1,16 @@
+# reddit
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/reddit.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, redd.it, proxy
+host-suffix, reddit.com, proxy
+host-suffix, redditblog.com, proxy
+host-suffix, reddithelp.com, proxy
+host-suffix, redditinc.com, proxy
+host-suffix, redditmail.com, proxy
+host-suffix, redditmedia.com, proxy
+host-suffix, redditspace.com, proxy
+host-suffix, redditstatic.com, proxy
+host-suffix, redditstatus.com, proxy
+host-suffix, reddit.app.link, proxy
+host-suffix, reddit.map.fastly.net, proxy

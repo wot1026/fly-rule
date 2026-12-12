@@ -1,0 +1,13 @@
+# zeetv
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/zeetv.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, z5.app, proxy
+host-suffix, z5.com, proxy
+host-suffix, zee5.com, proxy
+host-suffix, zee5.in, proxy
+host-suffix, zee5.tv, proxy
+host-suffix, zeebioskop.com, proxy
+host-suffix, zeetv.com, proxy
+host-suffix, zeeuk.com, proxy
+host-suffix, zeetv.co.uk, proxy

@@ -1,0 +1,15 @@
+# fluxer
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/fluxer.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'fluxer.app'
+  - 'fluxer.com'
+  - 'fluxer.dev'
+  - 'fluxer.gg'
+  - 'fluxer.gift'
+  - 'fluxer.media'
+  - 'fluxer.tools'
+  - 'fluxerapp.com'
+  - 'fluxerstatus.com'
+  - 'fluxerstatic.com'
+  - 'fluxerusercontent.com'

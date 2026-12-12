@@ -1,0 +1,12 @@
+# xiaoheihe
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xiaoheihe.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 1xhh.cn, proxy
+host-suffix, accxiaoheihe.com, proxy
+host-suffix, chat.top, proxy
+host-suffix, debugmode.cn, proxy
+host-suffix, max-c.com, proxy
+host-suffix, maxadmin.cn, proxy
+host-suffix, maxjia.com, proxy
+host-suffix, xiaoheihe.cn, proxy

@@ -1,0 +1,11 @@
+# zte
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/zte.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, nubia.cn, proxy
+host-suffix, nubia.com, proxy
+host-suffix, redmagic.com, proxy
+host-suffix, ztedevices.com, proxy
+host-suffix, ztemall.com, proxy
+host-suffix, ztems.com, proxy
+host-suffix, zte.com.cn, proxy

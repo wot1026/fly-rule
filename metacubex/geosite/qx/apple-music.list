@@ -1,0 +1,22 @@
+# apple-music
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/apple-music.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, applemusic.berlin, proxy
+host-suffix, applemusic.co, proxy
+host-suffix, applemusic.com, proxy
+host-suffix, applemusic.hamburg, proxy
+host-suffix, applemusic.wang, proxy
+host-suffix, applemusicconnect.com, proxy
+host-suffix, applemusicfestival.com, proxy
+host-suffix, musickit.net, proxy
+host-suffix, wwwapplemusic.com, proxy
+host-suffix, applemusic.com.au, proxy
+host-suffix, music.apple.com, proxy
+host, amp-api-edge.music.apple.com, proxy
+host, amp-api.music.apple.com, proxy
+host, js-cdn.music.apple.com, proxy
+host, music.apple.com, proxy
+host, musicstatus.music.apple.com, proxy
+host, play.music.apple.com, proxy
+host, speedysub.music.apple.com, proxy

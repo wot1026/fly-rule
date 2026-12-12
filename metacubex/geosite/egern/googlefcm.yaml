@@ -1,0 +1,16 @@
+# googlefcm
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/googlefcm.list 转换，请勿手工编辑
+# 规则数: 12
+domain_set:
+  - 'alt7-mtalk.google.com'
+  - 'alt8-mtalk.google.com'
+  - 'mtalk-dev.google.com'
+  - 'mtalk-staging.google.com'
+  - 'mtalk4.google.com'
+  - 'alt1-mtalk.google.com'
+  - 'alt2-mtalk.google.com'
+  - 'alt3-mtalk.google.com'
+  - 'alt4-mtalk.google.com'
+  - 'alt5-mtalk.google.com'
+  - 'alt6-mtalk.google.com'
+  - 'mtalk.google.com'

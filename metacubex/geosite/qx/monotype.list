@@ -1,0 +1,18 @@
+# monotype
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/monotype.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, fontshop-prod-responsive-images.s3.amazonaws.com, proxy
+host-suffix, monotype.com, proxy
+host-suffix, monotypeimaging.com, proxy
+host-suffix, bitstream.com, proxy
+host-suffix, itcfonts.com, proxy
+host-suffix, linotype.com, proxy
+host-suffix, myfonts.com, proxy
+host-suffix, myfonts.net, proxy
+host-suffix, fontexplorerx.com, proxy
+host-suffix, fonts.com, proxy
+host-suffix, fonts.net, proxy
+host-suffix, fontbook.com, proxy
+host-suffix, fontshop.com, proxy
+host-suffix, fstopimages.com, proxy

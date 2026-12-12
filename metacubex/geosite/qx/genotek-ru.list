@@ -1,0 +1,13 @@
+# genotek-ru
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/genotek-ru.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, genetic-technologies.am, proxy
+host-suffix, genotek.am, proxy
+host-suffix, genotek.es, proxy
+host-suffix, genotek.eu, proxy
+host-suffix, genotek.health, proxy
+host-suffix, genotek.ru, proxy
+host-suffix, eligens.cl, proxy
+host-suffix, eligens.io, proxy
+host-suffix, eligens.com.br, proxy

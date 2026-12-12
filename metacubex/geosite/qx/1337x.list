@@ -1,0 +1,14 @@
+# 1337x
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/1337x.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 1337x.to, proxy
+host-suffix, 1337x.gd, proxy
+host-suffix, 1337x.is, proxy
+host-suffix, 1337x.st, proxy
+host-suffix, 1337x.tw, proxy
+host-suffix, 1337xto.to, proxy
+host-suffix, 1337xx.to, proxy
+host-suffix, x1337x.eu, proxy
+host-suffix, x1337x.se, proxy
+host-suffix, x1337x.ws, proxy

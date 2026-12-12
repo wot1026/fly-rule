@@ -1,0 +1,8 @@
+# ip/cdn
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+ip-cidr, 162.159.200.1/32, proxy, no-resolve
+ip-cidr, 162.159.200.123/32, proxy, no-resolve
+ip-cidr, 185.199.108.0/22, proxy, no-resolve

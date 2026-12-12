@@ -1,0 +1,15 @@
+# atlassian
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/atlassian.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'atl-paas.net'
+  - 'atlassian-dev.net'
+  - 'atlassian.com'
+  - 'atlassian.net'
+  - 'bitbucket.io'
+  - 'bitbucket.org'
+  - 'jira.com'
+  - 'ss-inf.net'
+  - 'statuspage.io'
+  - 'trello.com'
+  - 'trellocdn.com'

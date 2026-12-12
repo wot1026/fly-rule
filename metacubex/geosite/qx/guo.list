@@ -1,0 +1,25 @@
+# guo
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/guo.list 转换，请勿手工编辑
+# 规则数: 21
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, himalaya-exchange.zendesk.com, proxy
+host-suffix, g-tvapp.com, proxy
+host-suffix, gclubs.com, proxy
+host-suffix, gettr.com, proxy
+host-suffix, gfashion.com, proxy
+host-suffix, gnews.org, proxy
+host-suffix, gtv.org, proxy
+host-suffix, gtv1.org, proxy
+host-suffix, gtvmediagroupfairfund.com, proxy
+host-suffix, guo.media, proxy
+host-suffix, gwiki.net, proxy
+host-suffix, gwins.org, proxy
+host-suffix, himalaya.exchange, proxy
+host-suffix, hpayshop.com, proxy
+host-suffix, nfsc.global, proxy
+host-suffix, nfscdict.com, proxy
+host-suffix, nfscofficial.com, proxy
+host-suffix, rexcha.com, proxy
+host-suffix, yiqiedoushiganggangkaishi.org, proxy
+host-suffix, rolfoundation.org, proxy
+host-suffix, rolsociety.org, proxy

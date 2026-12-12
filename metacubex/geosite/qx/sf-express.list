@@ -1,0 +1,19 @@
+# sf-express
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/sf-express.list 转换，请勿手工编辑
+# 规则数: 15
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, sf-financial.com, proxy
+host-suffix, sf.cn, proxy
+host-suffix, rongechain.com, proxy
+host-suffix, sf-airlines.com, proxy
+host-suffix, sf-cityrush.com, proxy
+host-suffix, sf-express.com, proxy
+host-suffix, ibobscs.com, proxy
+host-suffix, sf-saas.com, proxy
+host-suffix, feng1.com, proxy
+host-suffix, sfgy.org, proxy
+host-suffix, sf-international.com, proxy
+host-suffix, sfbuy.com, proxy
+host-suffix, sfcar.hk, proxy
+host-suffix, sffix.cn, proxy
+host-suffix, sf-tech.com.cn, proxy

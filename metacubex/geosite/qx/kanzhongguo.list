@@ -1,0 +1,20 @@
+# kanzhongguo
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kanzhongguo.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, es-visiontimes.com, proxy
+host-suffix, kannewyork.com, proxy
+host-suffix, kanzhongguo.com, proxy
+host-suffix, kanzhongguo.eu, proxy
+host-suffix, secretchina.com, proxy
+host-suffix, trithucvn.net, proxy
+host-suffix, trithucvn.org, proxy
+host-suffix, vct.news, proxy
+host-suffix, visiontimes.com, proxy
+host-suffix, visiontimes.de, proxy
+host-suffix, visiontimes.fr, proxy
+host-suffix, visiontimes.it, proxy
+host-suffix, visiontimes.net, proxy
+host-suffix, visiontimesjp.com, proxy
+host-suffix, vtvan.com, proxy
+host-suffix, watchinese.com, proxy

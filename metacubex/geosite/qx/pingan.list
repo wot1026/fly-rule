@@ -1,0 +1,23 @@
+# pingan
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pingan.list 转换，请勿手工编辑
+# 规则数: 19
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, yqbimg.net, proxy
+host-suffix, lufax.com, proxy
+host-suffix, pingan.com, proxy
+host-suffix, mingyuanfund.com, proxy
+host-suffix, 172.com, proxy
+host-suffix, 1qianbao.com, proxy
+host-suffix, yiqianbao.com, proxy
+host-suffix, yqb.com, proxy
+host-suffix, pingan.cn, proxy
+host-suffix, lujincaifu.com, proxy
+host-suffix, yqbmall.com, proxy
+host-suffix, pacfc.com, proxy
+host-suffix, lu.com, proxy
+host-suffix, 4008000000.com, proxy
+host-suffix, lufaxcdn.com, proxy
+host-suffix, ph.com.cn, proxy
+host-suffix, pafoundation.org.cn, proxy
+host-suffix, pingan.com.cn, proxy
+host-suffix, pingan.com.hk, proxy

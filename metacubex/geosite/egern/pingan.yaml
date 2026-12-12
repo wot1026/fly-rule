@@ -1,0 +1,23 @@
+# pingan
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pingan.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'yqbimg.net'
+  - 'lufax.com'
+  - 'pingan.com'
+  - 'mingyuanfund.com'
+  - '172.com'
+  - '1qianbao.com'
+  - 'yiqianbao.com'
+  - 'yqb.com'
+  - 'pingan.cn'
+  - 'lujincaifu.com'
+  - 'yqbmall.com'
+  - 'pacfc.com'
+  - 'lu.com'
+  - '4008000000.com'
+  - 'lufaxcdn.com'
+  - 'ph.com.cn'
+  - 'pafoundation.org.cn'
+  - 'pingan.com.cn'
+  - 'pingan.com.hk'

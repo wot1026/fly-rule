@@ -1,0 +1,20 @@
+# agilebits
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/agilebits.list 转换，请勿手工编辑
+# 规则数: 15
+domain_set:
+  - '1password.drift.click'
+domain_suffix_set:
+  - '1infra.net'
+  - '1password.ca'
+  - '1password.co'
+  - '1password.com'
+  - '1password.community'
+  - '1password.dev'
+  - '1password.eu'
+  - '1password.io'
+  - '1passwordservices.com'
+  - '1passwordusercontent.ca'
+  - '1passwordusercontent.com'
+  - '1passwordusercontent.eu'
+  - 'agilebits.com'
+  - 'passage.id'

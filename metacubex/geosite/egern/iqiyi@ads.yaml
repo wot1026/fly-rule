@@ -1,0 +1,14 @@
+# iqiyi@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/iqiyi@ads.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'ad.m.iqiyi.com'
+  - 'afp.iqiyi.com'
+  - 'c.uaa.iqiyi.com'
+  - 'cloudpush.iqiyi.com'
+  - 'cupid.iqiyi.com'
+  - 'ifacelog.iqiyi.com'
+  - 'mbdlog.iqiyi.com'
+  - 'msg.video.qiyi.com'
+  - 'msg2.video.qiyi.com'
+  - 'policy.video.iqiyi.com'

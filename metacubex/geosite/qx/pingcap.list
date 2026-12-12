@@ -1,0 +1,11 @@
+# pingcap
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/pingcap.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, asktug.com, proxy
+host-suffix, pingcap.cn, proxy
+host-suffix, pingcap.com, proxy
+host-suffix, tidb.ai, proxy
+host-suffix, tidb.net, proxy
+host-suffix, tidbcloud.com, proxy
+host-suffix, tikv.org, proxy

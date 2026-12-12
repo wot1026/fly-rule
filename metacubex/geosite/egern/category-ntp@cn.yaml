@@ -1,0 +1,28 @@
+# category-ntp@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-ntp@cn.list 转换，请勿手工编辑
+# 规则数: 23
+domain_set:
+  - 'ntp.aliyun.com'
+  - 'ntp1.aliyun.com'
+  - 'ntp2.aliyun.com'
+  - 'ntp3.aliyun.com'
+  - 'ntp4.aliyun.com'
+  - 'ntp5.aliyun.com'
+  - 'ntp6.aliyun.com'
+  - 'ntp7.aliyun.com'
+  - 'time.amazonaws.cn'
+  - 'time.izatcloud.net'
+  - 'time.xtracloud.net'
+  - 'izattime.qcomgeo2.com'
+  - 'xtratime.qcomgeo2.com'
+  - 'ntp.tencent.com'
+  - 'ntp1.tencent.com'
+  - 'ntp2.tencent.com'
+  - 'ntp3.tencent.com'
+  - 'ntp4.tencent.com'
+  - 'ntp5.tencent.com'
+domain_suffix_set:
+  - 'cn.pool.ntp.org'
+  - 'ntp.neu.edu.cn'
+  - 'ntp.ntsc.ac.cn'
+  - 'ntp.org.cn'

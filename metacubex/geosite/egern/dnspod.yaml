@@ -1,0 +1,18 @@
+# dnspod
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/dnspod.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'dnspod.net'
+  - 'dnsv4.com'
+  - 'dnspod.cn'
+  - 'dnspod.com'
+  - 'dot.pub'
+  - 'dnspod.mobi'
+  - 'dnsv2.com'
+  - 'doh.pub'
+  - 'dnsapi.cn'
+  - 'dnsv3.com'
+  - 'dns.pub'
+  - 'dnsv5.com'
+  - 'dnspod.org'
+  - 'dnspod.com.cn'

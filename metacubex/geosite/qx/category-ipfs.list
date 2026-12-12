@@ -1,0 +1,25 @@
+# category-ipfs
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-ipfs.list 转换，请勿手工编辑
+# 规则数: 21
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ipns.co, proxy
+host-suffix, jorropo.net, proxy
+host-suffix, crustwebsites.net, proxy
+host-suffix, dweb.link, proxy
+host-suffix, cloudflare-ipfs.com, proxy
+host-suffix, ipfs-gateway.cloud, proxy
+host-suffix, cf-ipfs.com, proxy
+host-suffix, via0.com, proxy
+host-suffix, nftstorage.link, proxy
+host-suffix, 4everland.io, proxy
+host-suffix, c4rex.co, proxy
+host-suffix, ipfs.io, proxy
+host-suffix, ipfs.tech, proxy
+host-suffix, ipfs.runfission.com, proxy
+host-suffix, ipfs.fleek.co, proxy
+host-suffix, ipfs.lain.la, proxy
+host-suffix, ipfs.eternum.io, proxy
+host-suffix, ipfs.best-practice.se, proxy
+host-suffix, ipfs.anonymize.com, proxy
+host-suffix, gateway.pinata.cloud, proxy
+host-suffix, ipfs.eth.aragon.network, proxy

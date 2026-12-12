@@ -1,0 +1,23 @@
+# non_ip/apple_services
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 18
+# 跳过该客户端表达不了的 8 条（PROCESS-NAME），例: PROCESS-NAME,com.apple.geod
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, me.com, proxy
+host-suffix, apple.co, proxy
+host-suffix, apple.com, proxy
+host-suffix, appsto.re, proxy
+host-suffix, apple.news, proxy
+host-suffix, icloud.com, proxy
+host-suffix, itunes.com, proxy
+host-suffix, aaplimg.com, proxy
+host-suffix, appstore.com, proxy
+host-suffix, apple-dns.net, proxy
+host-suffix, cdn-apple.com, proxy
+host-suffix, apple-mapkit.com, proxy
+host-suffix, apple-cloudkit.com, proxy
+host-suffix, icloud-content.com, proxy
+host-suffix, organicfruitapps.com, proxy
+host-suffix, push-apple.com.akadns.net, proxy
+ip-cidr, 17.0.0.0/8, proxy, no-resolve

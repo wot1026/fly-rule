@@ -1,0 +1,12 @@
+# zhangtao
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/zhangtao.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'mob.com'
+  - 'sharesdk.cn'
+  - 'accuratead.cn'
+  - 'dutils.com'
+  - 'hiaiabc.com'
+  - 'mobsdks.com'
+  - 'tec73.com'
+  - 'yksdks.com'

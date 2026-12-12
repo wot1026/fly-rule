@@ -1,0 +1,9 @@
+# gannett
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/gannett.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'gannett-cdn.com'
+  - 'gannett.com'
+  - 'gannettdigital.com'
+  - 'usatoday.com'
+  - 'usatodaynetworkservice.com'

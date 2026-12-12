@@ -1,0 +1,21 @@
+# onedrive
+# 由 fly-rule 自 metacubex@8600f49 geo-lite/geosite/classical/onedrive.list 转换，请勿手工编辑
+# 规则数: 16
+domain_suffix_set:
+  - '1drv.com'
+  - 'livefilestore.com'
+  - 'microsoftpersonalcontent.com'
+  - 'oneclient.sfx.ms'
+  - 'onedrive.com'
+  - 'onedrive.live.com'
+  - 'photos.live.com'
+  - 'sharepoint.com'
+  - 'sharepointonline.com'
+  - 'skydrive.wns.windows.com'
+  - 'spoprod-a.akamaihd.net'
+  - 'storage.live.com'
+  - 'storage.msn.com'
+domain_keyword_set:
+  - '1drv'
+  - 'onedrive'
+  - 'skydrive'

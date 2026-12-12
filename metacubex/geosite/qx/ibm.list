@@ -1,0 +1,24 @@
+# ibm
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ibm.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, ibm, proxy
+host-suffix, weatherchannel, proxy
+host-suffix, weather, proxy
+host-suffix, appdomain.cloud, proxy
+host-suffix, bluemix.com, proxy
+host-suffix, bluemix.net, proxy
+host-suffix, ibm.com, proxy
+host-suffix, ibm.eu, proxy
+host-suffix, ibm.net, proxy
+host-suffix, ibm.us, proxy
+host-suffix, s-bluemix.net, proxy
+host-suffix, s81c.com, proxy
+host-suffix, consul.io, proxy
+host-suffix, hashicorp.com, proxy
+host-suffix, nomadproject.io, proxy
+host-suffix, packer.io, proxy
+host-suffix, terraform.io, proxy
+host-suffix, vagrantcloud.com, proxy
+host-suffix, vagrantup.com, proxy
+host-suffix, vaultproject.io, proxy

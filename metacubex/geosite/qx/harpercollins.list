@@ -1,0 +1,24 @@
+# harpercollins
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/harpercollins.list 转换，请勿手工编辑
+# 规则数: 20
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, harpercollins.com, proxy
+host-suffix, harpercollinschristian.com, proxy
+host-suffix, collins.in, proxy
+host-suffix, shelfstuff.com, proxy
+host-suffix, epicreads.com, proxy
+host-suffix, harperacademic.com, proxy
+host-suffix, harperapps.com, proxy
+host-suffix, harpercollins.ca, proxy
+host-suffix, librarylovefest.com, proxy
+host-suffix, hcpdts.com, proxy
+host-suffix, harpercollinsadvantage.com, proxy
+host-suffix, harpercollinsspeakersbureau.com, proxy
+host-suffix, bookclubgirl.com, proxy
+host-suffix, collins.co.uk, proxy
+host-suffix, harpercollinschildrensbooks.co.uk, proxy
+host-suffix, harpercollins.com.au, proxy
+host-suffix, harpercollins.co.in, proxy
+host-suffix, harpercollins.co.uk, proxy
+host-suffix, natgeokidsbooks.co.uk, proxy
+host-suffix, egmontbooks.co.uk, proxy

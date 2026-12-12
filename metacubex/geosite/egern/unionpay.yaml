@@ -1,0 +1,18 @@
+# unionpay
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/unionpay.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'chinaunionpay.net'
+  - 'unionpayintl.cn'
+  - 'chinapay.com'
+  - 'chinaums.com'
+  - 'chinaunionpay.com'
+  - 'unionpayintl.com'
+  - 'cup62.cn'
+  - '95516.com'
+  - '95516.net'
+  - 'unionpay.com'
+  - 'unionpay.net'
+  - 'unionpaysecure.com'
+  - 'cup.com.cn'
+  - 'chinaunionpay.com.cn'

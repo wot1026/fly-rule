@@ -1,0 +1,13 @@
+# unitychina
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/unitychina.list 转换，请勿手工编辑
+# 规则数: 9
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, u3d.cn, proxy
+host-suffix, unity.cn, proxy
+host-suffix, unitychina.cn, proxy
+host-suffix, unity3dcloud.cn, proxy
+host-suffix, ads.unitychina.cn, proxy
+host-suffix, splash-ads.cdn.unity.cn, proxy
+host-suffix, splash-ads.unitychina.cn, proxy
+host-suffix, unityads.unity.cn, proxy
+host-suffix, unityads.unitychina.cn, proxy

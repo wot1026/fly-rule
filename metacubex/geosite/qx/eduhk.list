@@ -1,0 +1,7 @@
+# eduhk
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/eduhk.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, eduhk.hk, proxy
+host-suffix, xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g, proxy
+host-suffix, eduhk.edu.hk, proxy

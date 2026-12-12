@@ -1,0 +1,23 @@
+# cloudflare@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/cloudflare@cn.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'cf-china.info'
+  - 'cf-ns.com'
+  - 'cf-ns.net'
+  - 'cf-ns.site'
+  - 'cf-ns.tech'
+  - 'cftest5.cn'
+  - 'cftest6.cn'
+  - 'cftest7.com'
+  - 'cftest8.com'
+  - 'cloudflare-cn.com'
+  - 'cloudflareanycast.net'
+  - 'cloudflarechina.cn'
+  - 'cloudflarecn.net'
+  - 'cloudflareglobal.net'
+  - 'cloudflareinsights-cn.com'
+  - 'cloudflareperf.com'
+  - 'cloudflareprod.com'
+  - 'cloudflarestaging.com'
+  - 'cloudflarestoragegw.com'

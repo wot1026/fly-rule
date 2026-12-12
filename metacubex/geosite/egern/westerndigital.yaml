@@ -1,0 +1,27 @@
+# westerndigital
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/westerndigital.list 转换，请勿手工编辑
+# 规则数: 23
+domain_suffix_set:
+  - 'sandisk.com'
+  - 'sandisk.in'
+  - 'sandisk.it'
+  - 'westerndigital.com'
+  - 'wdc.com'
+  - 'g-technology.com'
+  - 'sandisk.ae'
+  - 'sandisk.sg'
+  - 'sandisk.id'
+  - 'sandisk.nl'
+  - 'wd.com'
+  - 'sandisk.de'
+  - 'sandisk.es'
+  - 'sandisk.fr'
+  - 'sandisk.hk'
+  - 'sandisk.co.uk'
+  - 'sandisk.com.tw'
+  - 'sandisk.com.tr'
+  - 'sandisk.com.br'
+  - 'sandisk.com.au'
+  - 'sandisk.co.kr'
+  - 'sandisk.co.jp'
+  - 'sandisk.cn'

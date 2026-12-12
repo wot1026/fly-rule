@@ -1,0 +1,25 @@
+# telegram
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/telegram.list 转换，请勿手工编辑
+# 规则数: 21
+domain_suffix_set:
+  - 'cdn-telegram.org'
+  - 'comments.app'
+  - 'contest.com'
+  - 'fragment.com'
+  - 'graph.org'
+  - 'quiz.directory'
+  - 't.me'
+  - 'tdesktop.com'
+  - 'telega.one'
+  - 'telegra.ph'
+  - 'telegram-cdn.org'
+  - 'telegram.dog'
+  - 'telegram.me'
+  - 'telegram.org'
+  - 'telegram.space'
+  - 'telesco.pe'
+  - 'tg.dev'
+  - 'ton.org'
+  - 'toncenter.com'
+  - 'tx.me'
+  - 'usercontent.dev'

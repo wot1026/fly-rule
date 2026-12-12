@@ -1,0 +1,12 @@
+# cuhk
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/cuhk.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cuhk.hk, proxy
+host-suffix, xn--fiq80y.hk, proxy
+host-suffix, xn--fiq80y.xn--j6w193g, proxy
+host-suffix, xn--fiq80y3xbiwr.hk, proxy
+host-suffix, xn--fiq80y3xbiwr.xn--j6w193g, proxy
+host-suffix, xn--fiq80y3xbiwrs0kiu9d.hk, proxy
+host-suffix, xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g, proxy
+host-suffix, cuhk.edu.hk, proxy

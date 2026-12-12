@@ -1,0 +1,10 @@
+# ficbook
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ficbook.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, fanfictionero.com, proxy
+host-suffix, fic.fan, proxy
+host-suffix, ficador.com, proxy
+host-suffix, ficbook.net, proxy
+host-suffix, ficmania.com, proxy
+host-suffix, teinon.net, proxy

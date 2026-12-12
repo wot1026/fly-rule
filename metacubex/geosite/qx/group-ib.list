@@ -1,0 +1,34 @@
+# group-ib
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/group-ib.list 转换，请勿手工编辑
+# 规则数: 30
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, groupib.ae, proxy
+host-suffix, group-ib.us, proxy
+host-suffix, cert-gib.com, proxy
+host-suffix, cert-gib.ru, proxy
+host-suffix, cybercrimecon.com, proxy
+host-suffix, gibdev.net, proxy
+host-suffix, g-ib.ae, proxy
+host-suffix, g-ib.ru, proxy
+host-suffix, g-ib.sg, proxy
+host-suffix, g-ib.us, proxy
+host-suffix, gib-global.com, proxy
+host-suffix, gib.sg, proxy
+host-suffix, gibtds.ru, proxy
+host-suffix, group-ib.ae, proxy
+host-suffix, antiphishing.ru, proxy
+host-suffix, future-cs.ru, proxy
+host-suffix, groupib.sg, proxy
+host-suffix, group-ib.eu, proxy
+host-suffix, group-ib.ru, proxy
+host-suffix, group-ib.sg, proxy
+host-suffix, group-ib.com, proxy
+host-suffix, antiphishing.nl, proxy
+host-suffix, group-ib.de, proxy
+host-suffix, groupib.us, proxy
+host-suffix, f6.dev, proxy
+host-suffix, f6.ru, proxy
+host-suffix, f6.security, proxy
+host-suffix, facct.email, proxy
+host-suffix, facct.ru, proxy
+host-suffix, group-ib.co.uk, proxy

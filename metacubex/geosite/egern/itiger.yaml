@@ -1,0 +1,13 @@
+# itiger
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/itiger.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'itiger.com'
+  - 'itigergrowth.com'
+  - 'itigergrowtha.com'
+  - 'itigerup.com'
+  - 'laohu8.com'
+  - 'skytigris.cn'
+  - 'tigerbbs.cn'
+  - 'tigerbbs.com'
+  - 'xiaohu8.com'

@@ -1,0 +1,21 @@
+# megafon
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/megafon.list 转换，请勿手工编辑
+# 规则数: 17
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, inplat.ru, proxy
+host-suffix, megafon.cloud, proxy
+host-suffix, megafon.com, proxy
+host-suffix, megafon.ru, proxy
+host-suffix, megafonpro.ru, proxy
+host-suffix, megapbx.ru, proxy
+host-suffix, megatech-it.ru, proxy
+host-suffix, mgfn.ru, proxy
+host-suffix, mobileid.ru, proxy
+host-suffix, multifon.ru, proxy
+host-suffix, report-megafon.ru, proxy
+host-suffix, scartel.ru, proxy
+host-suffix, yota.ru, proxy
+host-suffix, yotagamer.ru, proxy
+host-suffix, xn--80a9a4b.xn--p1ai, proxy
+host-suffix, xn--80aj3b.xn--p1ai, proxy
+host-suffix, xn--80arpq.xn--p1ai, proxy

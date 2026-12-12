@@ -1,0 +1,14 @@
+# marvel
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/marvel.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, marvel.com, proxy
+host-suffix, marvel10thanniversary.com, proxy
+host-suffix, marveldimensionofheroes.com, proxy
+host-suffix, marvelparty.net, proxy
+host-suffix, marvelpinball.com, proxy
+host-suffix, marvelsdoubleagent.com, proxy
+host-suffix, marvelspotlightplays.com, proxy
+host-suffix, marvelsuperheroseptember.com, proxy
+host-suffix, marvelsuperwar.com, proxy
+host-suffix, themarvelexperiencetour.com, proxy

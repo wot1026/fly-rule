@@ -1,0 +1,18 @@
+# wanmei
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wanmei.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'laohu.com'
+  - 'pwrd.com'
+  - 'wanmei.com'
+  - 'wmsj.cn'
+  - 'wmupd.com'
+  - 'allhistory.com'
+  - 'chengjiaxiangqin.cn'
+  - 'perfectlingo.com'
+  - 'pwcinema.com'
+  - 'pwesports.cn'
+  - '111.com'
+  - '88.com'
+  - '88y.cn'
+  - 'email.cn'

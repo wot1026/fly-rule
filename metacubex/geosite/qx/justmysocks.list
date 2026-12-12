@@ -1,0 +1,8 @@
+# justmysocks
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/justmysocks.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, justmysocks.net, proxy
+host-suffix, justmysocks1.net, proxy
+host-suffix, justmysocks2.net, proxy
+host-suffix, justmysocks4.net, proxy

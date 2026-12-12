@@ -1,0 +1,20 @@
+# ctrip@!cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ctrip@!cn.list 转换，请勿手工编辑
+# 规则数: 16
+domain_suffix_set:
+  - 'ctrip.co.id'
+  - 'ctrip.co.kr'
+  - 'ctrip.co.th'
+  - 'ctrip.com.hk'
+  - 'ctrip.my'
+  - 'ctrip.sg'
+  - 'ctripbuy.hk'
+  - 'hhtravel.com.tw'
+  - 'trip.com'
+  - 'ak-p.tripcdn.com'
+  - 'ak-s-cw.tripcdn.com'
+  - 'ak-s.tripcdn.com'
+  - 'akatest.tripcdn.com'
+  - 'aw-d.tripcdn.com'
+  - 'aw-p.tripcdn.com'
+  - 'aw-s.tripcdn.com'

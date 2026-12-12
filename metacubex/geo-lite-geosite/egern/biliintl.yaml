@@ -1,0 +1,15 @@
+# biliintl
+# 由 fly-rule 自 metacubex@8600f49 geo-lite/geosite/classical/biliintl.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'api.global.bilibili.com'
+  - 'apm-misaka.biliapi.net'
+  - 'app.global.bilibili.com'
+  - 'bilibili.tv'
+  - 'biliintl.com'
+  - 'bstarstatic.com'
+  - 'p-bstarstatic.akamaized.net'
+  - 'upos-bstar-mirrorakam.akamaized.net'
+  - 'upos-bstar1-mirrorakam.akamaized.net'
+  - 'upos-sz-mirroralibstar1.bilivideo.com'
+  - 'upos-sz-mirrorcosbstar1.bilivideo.com'

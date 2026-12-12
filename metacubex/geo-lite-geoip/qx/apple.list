@@ -1,0 +1,14 @@
+# apple
+# 由 fly-rule 自 metacubex@8600f49 geo-lite/geoip/apple.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+ip-cidr, 17.0.0.0/8, proxy, no-resolve
+ip-cidr, 63.92.224.0/19, proxy, no-resolve
+ip-cidr, 65.199.22.0/23, proxy, no-resolve
+ip-cidr, 139.178.128.0/18, proxy, no-resolve
+ip-cidr, 144.178.0.0/19, proxy, no-resolve
+ip-cidr, 144.178.36.0/22, proxy, no-resolve
+ip-cidr, 144.178.48.0/20, proxy, no-resolve
+ip-cidr, 192.35.50.0/24, proxy, no-resolve
+ip-cidr, 198.183.17.0/24, proxy, no-resolve
+ip-cidr, 205.180.175.0/24, proxy, no-resolve

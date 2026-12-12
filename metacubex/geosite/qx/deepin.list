@@ -1,0 +1,19 @@
+# deepin
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/deepin.list 转换，请勿手工编辑
+# 规则数: 15
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 91changxie.com, proxy
+host-suffix, deepin.com, proxy
+host-suffix, sndu.cn, proxy
+host-suffix, 51changxie.com, proxy
+host-suffix, 51jianxie.cn, proxy
+host-suffix, deepin.cn, proxy
+host-suffix, changxie.com, proxy
+host-suffix, chinauos.com, proxy
+host-suffix, linglong.space, proxy
+host-suffix, uniontech.cn, proxy
+host-suffix, uniontech.com, proxy
+host-suffix, deepin.org.cn, proxy
+host-suffix, linyaps.org.cn, proxy
+host-suffix, deepin.io, proxy
+host-suffix, deepin.org, proxy

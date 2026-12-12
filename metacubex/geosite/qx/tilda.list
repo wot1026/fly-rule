@@ -1,0 +1,10 @@
+# tilda
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/tilda.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, tilda.cc, proxy
+host-suffix, tilda.ru, proxy
+host-suffix, tilda.ws, proxy
+host-suffix, tildaapi.com, proxy
+host-suffix, tildacdn.com, proxy
+host-suffix, tildacdn.net, proxy

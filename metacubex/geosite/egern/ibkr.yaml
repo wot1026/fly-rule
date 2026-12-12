@@ -1,0 +1,25 @@
+# ibkr
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ibkr.list 转换，请勿手工编辑
+# 规则数: 21
+domain_suffix_set:
+  - 'interactivebrokers.com'
+  - 'interactivebrokers.ca'
+  - 'interactivebrokers.ie'
+  - 'ibkr.com'
+  - 'interactivebrokers.eu'
+  - 'ibkr.ca'
+  - 'ibllc.com'
+  - 'ibkr.eu'
+  - 'ibkr.ie'
+  - 'ibkrguides.com'
+  - 'ibkr.com.sg'
+  - 'ibkr.co.in'
+  - 'interactivebrokers.co.in'
+  - 'interactivebrokers.co.jp'
+  - 'interactivebrokers.co.uk'
+  - 'ibkr.com.hk'
+  - 'interactivebrokers.com.au'
+  - 'interactivebrokers.com.hk'
+  - 'interactivebrokers.com.sg'
+  - 'ibkr.com.au'
+  - 'ibkr.co.uk'

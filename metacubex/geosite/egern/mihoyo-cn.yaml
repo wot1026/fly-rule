@@ -1,0 +1,22 @@
+# mihoyo-cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mihoyo-cn.list 转换，请勿手工编辑
+# 规则数: 17
+domain_suffix_set:
+  - 'mhystatic.com'
+  - 'mhyurl.cn'
+  - 'mihayo.com'
+  - 'mihayou.com'
+  - 'mihoyo.com'
+  - 'mihoyocg.com'
+  - 'mihoyogift.com'
+  - 'mihoyomall.com'
+  - 'miyoushe.com'
+  - 'benghuai.com'
+  - 'bh3.com'
+  - 'bhsr.com'
+  - 'themisweeps.com'
+  - 'yuanshen.com'
+  - 'juequling.com'
+  - 'log-upload.mihoyo.com'
+domain_regex_set:
+  - '^.+-mihayo\.akamaized\.net$'

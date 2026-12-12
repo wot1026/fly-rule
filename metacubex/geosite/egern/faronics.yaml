@@ -1,0 +1,23 @@
+# faronics
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/faronics.list 转换，请勿手工编辑
+# 规则数: 18
+domain_set:
+  - 'faronics.kayako.com'
+domain_suffix_set:
+  - 'faronics.eu'
+  - 'faronics.com'
+  - 'deepfreeze.com'
+  - 'faronicswise.com'
+  - 'deepfreeze.eu'
+  - 'deepfreeze.net'
+  - 'deepfreeze.tech'
+  - 'faronics.ca'
+  - 'faronicslabs.com'
+  - 'faronics.tech'
+  - 'faronics.co.uk'
+  - 'faronics.com.sg'
+  - 'clickedu.co.uk'
+  - 'faronics.com.au'
+  - 'deepfreeze.co.uk'
+  - 'faronicswise.co.uk'
+  - 'deepfreeze.com.br'

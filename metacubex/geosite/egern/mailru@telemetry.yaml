@@ -1,0 +1,19 @@
+# mailru@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mailru@telemetry.list 转换，请勿手工编辑
+# 规则数: 14
+domain_set:
+  - 'sentry-ng.g.smailru.net'
+  - 'srch-telemeter10.g.smailru.net'
+  - 'sentry.dev-my.com'
+  - 'sentry.dev-my.games'
+  - 'sentry.rustore.ru'
+  - 'sentry.viqeo.tv'
+  - 'stats.dahlmessenger.com'
+  - 'stats.dev.telega.info'
+  - 'stats.rustore.ru'
+  - 'stats.telega.info'
+  - 'stats.vk-portal.net'
+domain_suffix_set:
+  - 'apptracer.ru'
+  - 'metrics.viqeo.tv'
+  - 'log.dzen.ru'

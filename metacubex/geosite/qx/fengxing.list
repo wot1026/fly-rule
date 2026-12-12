@@ -1,0 +1,11 @@
+# fengxing
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/fengxing.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, fspcdn.com, proxy
+host-suffix, fun.tv, proxy
+host-suffix, funshion.com, proxy
+host-suffix, funshion.net, proxy
+host-suffix, ibidian.com, proxy
+host-suffix, jvcsmart.cn, proxy
+host-suffix, jvcsmart.com.cn, proxy

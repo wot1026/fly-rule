@@ -1,0 +1,9 @@
+# nvidia@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/nvidia@cn.list 转换，请勿手工编辑
+# 规则数: 4
+domain_set:
+  - 'cn.download.nvidia.com'
+domain_suffix_set:
+  - 'geforce.cn'
+  - 'gputechconf.cn'
+  - 'nvidia.cn'

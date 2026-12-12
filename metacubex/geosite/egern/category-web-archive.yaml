@@ -1,0 +1,22 @@
+# category-web-archive
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/category-web-archive.list 转换，请勿手工编辑
+# 规则数: 18
+domain_suffix_set:
+  - 'eotarchive.org'
+  - 'ghostarchive.org'
+  - 'megalodon.jp'
+  - 'mementoweb.org'
+  - 'perma.cc'
+  - 'webcitation.org'
+  - '4pcdn.org'
+  - '4plebs.org'
+  - 'archive.today'
+  - 'archive.fo'
+  - 'archive.is'
+  - 'archive.li'
+  - 'archive.md'
+  - 'archive.ph'
+  - 'archive.vn'
+  - 'archive-it.org'
+  - 'archive.org'
+  - 'openlibrary.org'

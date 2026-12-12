@@ -1,0 +1,20 @@
+# kanzhongguo
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/kanzhongguo.list 转换，请勿手工编辑
+# 规则数: 16
+domain_suffix_set:
+  - 'es-visiontimes.com'
+  - 'kannewyork.com'
+  - 'kanzhongguo.com'
+  - 'kanzhongguo.eu'
+  - 'secretchina.com'
+  - 'trithucvn.net'
+  - 'trithucvn.org'
+  - 'vct.news'
+  - 'visiontimes.com'
+  - 'visiontimes.de'
+  - 'visiontimes.fr'
+  - 'visiontimes.it'
+  - 'visiontimes.net'
+  - 'visiontimesjp.com'
+  - 'vtvan.com'
+  - 'watchinese.com'

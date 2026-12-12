@@ -1,0 +1,28 @@
+# supercell
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/supercell.list 转换，请勿手工编辑
+# 规则数: 23
+domain_set:
+  - 'supercell.helpshift.com'
+  - 'supercell.zendesk.com'
+domain_suffix_set:
+  - 'boombeach.com'
+  - 'brawlstars.com'
+  - 'brawlstarsgame.com'
+  - 'clash.com'
+  - 'clashmini.com'
+  - 'clashofclans.com'
+  - 'clashroyale.com'
+  - 'clashroyaleapp.com'
+  - 'gamesfirsthelsinki.com'
+  - 'hayday.com'
+  - 'haydaygame.com'
+  - 'mo.co'
+  - 'seeurlpcl.com'
+  - 'squadbusters.com'
+  - 'supercell.com'
+  - 'supercell.net'
+  - 'supercellcreators.com'
+  - 'supercellgames.com'
+  - 'supercellid.com'
+  - 'supercellstore.com'
+  - 'supr.cl'

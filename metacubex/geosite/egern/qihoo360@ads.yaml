@@ -1,0 +1,14 @@
+# qihoo360@ads
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/qihoo360@ads.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'c.sayhi.360.cn'
+  - 'fenxi.360.cn'
+  - 'fenxi.com'
+  - 'lianmeng.360.cn'
+  - 'mediav.com'
+  - 'mvad.com'
+  - 'qhupdate.com'
+  - 's.360.cn'
+  - 's.so.360.cn'
+  - 's.union.360.cn'

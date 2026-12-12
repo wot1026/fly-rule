@@ -1,0 +1,21 @@
+# megafon
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/megafon.list 转换，请勿手工编辑
+# 规则数: 17
+domain_suffix_set:
+  - 'inplat.ru'
+  - 'megafon.cloud'
+  - 'megafon.com'
+  - 'megafon.ru'
+  - 'megafonpro.ru'
+  - 'megapbx.ru'
+  - 'megatech-it.ru'
+  - 'mgfn.ru'
+  - 'mobileid.ru'
+  - 'multifon.ru'
+  - 'report-megafon.ru'
+  - 'scartel.ru'
+  - 'yota.ru'
+  - 'yotagamer.ru'
+  - 'xn--80a9a4b.xn--p1ai'
+  - 'xn--80aj3b.xn--p1ai'
+  - 'xn--80arpq.xn--p1ai'

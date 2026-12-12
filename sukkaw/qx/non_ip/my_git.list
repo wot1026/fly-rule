@@ -1,0 +1,12 @@
+# non_ip/my_git
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host, github.com, proxy
+host, github.dev, proxy
+host, api.github.com, proxy
+host-suffix, huggingface.co, proxy
+host, alive.github.com, proxy
+host-suffix, githubcopilot.com, proxy
+host, android.googlesource.com, proxy

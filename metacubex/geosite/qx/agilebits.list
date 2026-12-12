@@ -1,0 +1,19 @@
+# agilebits
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/agilebits.list 转换，请勿手工编辑
+# 规则数: 15
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, 1password.drift.click, proxy
+host-suffix, 1infra.net, proxy
+host-suffix, 1password.ca, proxy
+host-suffix, 1password.co, proxy
+host-suffix, 1password.com, proxy
+host-suffix, 1password.community, proxy
+host-suffix, 1password.dev, proxy
+host-suffix, 1password.eu, proxy
+host-suffix, 1password.io, proxy
+host-suffix, 1passwordservices.com, proxy
+host-suffix, 1passwordusercontent.ca, proxy
+host-suffix, 1passwordusercontent.com, proxy
+host-suffix, 1passwordusercontent.eu, proxy
+host-suffix, agilebits.com, proxy
+host-suffix, passage.id, proxy

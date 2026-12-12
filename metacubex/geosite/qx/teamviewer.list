@@ -1,0 +1,9 @@
+# teamviewer
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/teamviewer.list 转换，请勿手工编辑
+# 规则数: 5
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, client-teamviewer-com.trafficmanager.net, proxy
+host, teamviewer.com.cdn.cloudflare.net, proxy
+host-suffix, teamviewer.com, proxy
+host-suffix, teamviewer.us, proxy
+host-suffix, teamviewer.cn, proxy

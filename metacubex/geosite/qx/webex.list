@@ -1,0 +1,20 @@
+# webex
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/webex.list 转换，请勿手工编辑
+# 规则数: 16
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, webex.ca, proxy
+host-suffix, webex.fr, proxy
+host-suffix, webex.es, proxy
+host-suffix, webex.de, proxy
+host-suffix, webex.com, proxy
+host-suffix, webex.co.uk, proxy
+host-suffix, webex.co.nz, proxy
+host-suffix, webex.co.kr, proxy
+host-suffix, webex.com.au, proxy
+host-suffix, webex.com.br, proxy
+host-suffix, webex.com.hk, proxy
+host-suffix, webex.com.mx, proxy
+host-suffix, webex.co.jp, proxy
+host-suffix, webex.co.it, proxy
+host-suffix, webex.co.in, proxy
+host-suffix, webex.com.cn, proxy

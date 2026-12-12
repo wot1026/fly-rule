@@ -1,0 +1,10 @@
+# sci-hub
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/sci-hub.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'sci-hub.se'
+  - 'sci-hub.ee'
+  - 'sci-hub.st'
+  - 'sci-hub.it.nf'
+  - 'sci-hub.mksa.top'
+  - 'sci.hubg.org'

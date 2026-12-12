@@ -1,0 +1,10 @@
+# hotstar
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hotstar.list 转换，请勿手工编辑
+# 规则数: 5
+# 跳过该客户端表达不了的 1 条（DOMAIN-REGEX），例: DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, hotstar.com, proxy
+host-suffix, hotstar-cdn.net, proxy
+host-suffix, hotstar-labs.com, proxy
+host-suffix, hotstarext.com, proxy
+host-suffix, hsprepack.akamaized.net, proxy

@@ -1,0 +1,9 @@
+# google@telemetry
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/google@telemetry.list 转换，请勿手工编辑
+# 规则数: 5
+domain_set:
+  - 'crashlyticsreports-pa.googleapis.com'
+  - 'firebase-settings.crashlytics.com'
+  - 'firebaselogging-pa.googleapis.com'
+  - 'firebaselogging.googleapis.com'
+  - 'update.crashlytics.com'

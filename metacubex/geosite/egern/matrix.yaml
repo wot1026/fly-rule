@@ -1,0 +1,13 @@
+# matrix
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/matrix.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'arewereadyyet.com'
+  - 'cinny.in'
+  - 'element.io'
+  - 'fluffychat.im'
+  - 'matrix.org'
+  - 'matrix.to'
+  - 'modular.im'
+  - 'riot.im'
+  - 'vector.im'

@@ -1,0 +1,19 @@
+# verizon
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/verizon.list 转换，请勿手工编辑
+# 规则数: 15
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, oath.cloud, proxy
+host-suffix, oath.com, proxy
+host-suffix, ouroath.com, proxy
+host-suffix, static-verizon.com, proxy
+host-suffix, uplynk.com, proxy
+host-suffix, verizon.com, proxy
+host-suffix, verizon.net, proxy
+host-suffix, verizonbusinessfios.com, proxy
+host-suffix, verizondigitalmedia.com, proxy
+host-suffix, verizonenterprise.com, proxy
+host-suffix, verizonfios.com, proxy
+host-suffix, verizonmedia.com, proxy
+host-suffix, verizonwireless.com, proxy
+host-suffix, vzw.com, proxy
+host-suffix, xo.com, proxy

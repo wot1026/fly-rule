@@ -1,0 +1,28 @@
+# netcup
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/netcup.list 转换，请勿手工编辑
+# 规则数: 24
+domain_suffix_set:
+  - 'bestsrv.de'
+  - 'customercontrolpanel.de'
+  - 'dnsserver1.de'
+  - 'dnsserver2.de'
+  - 'goodsrv.de'
+  - 'happysrv.de'
+  - 'hotsrv.de'
+  - 'luckysrv.de'
+  - 'megasrv.de'
+  - 'netcup.cafe'
+  - 'netcup.com'
+  - 'netcup.de'
+  - 'netcup.eu'
+  - 'netcup.net'
+  - 'netcup-news.de'
+  - 'netcup-sonderangebote.de'
+  - 'netcup-wiki.de'
+  - 'nicesrv.de'
+  - 'powersrv.de'
+  - 'quicksrv.de'
+  - 'servercontrolpanel.de'
+  - 'supersrv.de'
+  - 'ultrasrv.de'
+  - 'yourvserver.net'

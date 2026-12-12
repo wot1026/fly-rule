@@ -1,0 +1,16 @@
+# xiaohongshu
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/xiaohongshu.list 转换，请勿手工编辑
+# 规则数: 12
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, redelight.cn, proxy
+host-suffix, rnote.com, proxy
+host-suffix, xhscdn.com, proxy
+host-suffix, xhscdn.net, proxy
+host-suffix, xhslink.com, proxy
+host-suffix, xhsrcdn.com, proxy
+host-suffix, xiaohongshu.com, proxy
+host-suffix, askdiandian.com, proxy
+host-suffix, diandianlife.top, proxy
+host-suffix, rednote.com, proxy
+host-suffix, rednote.com.my, proxy
+host-suffix, rednotecdn.com, proxy

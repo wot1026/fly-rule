@@ -1,0 +1,10 @@
+# amp
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/amp.list 转换，请勿手工编辑
+# 规则数: 6
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, amp.akamaized.net, proxy
+host-suffix, amp.dev, proxy
+host-suffix, ampproject.com, proxy
+host-suffix, ampproject.net, proxy
+host-suffix, ampproject.org, proxy
+host, cdn.ampproject.org, proxy

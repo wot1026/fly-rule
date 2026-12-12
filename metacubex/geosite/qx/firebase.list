@@ -1,0 +1,27 @@
+# firebase
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/firebase.list 转换，请勿手工编辑
+# 规则数: 23
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, firebase.googleapis.com, proxy
+host, firebaseappcheck.googleapis.com, proxy
+host, firebaseappdistribution.googleapis.com, proxy
+host, firebaseapptesters.googleapis.com, proxy
+host, firebasedynamiclinks-ipv4.googleapis.com, proxy
+host, firebasedynamiclinks-ipv6.googleapis.com, proxy
+host, firebasedynamiclinks.googleapis.com, proxy
+host, firebaseinappmessaging.googleapis.com, proxy
+host, firebaseinstallations.googleapis.com, proxy
+host, firebaseperusertopics-pa.googleapis.com, proxy
+host, firebaseremoteconfig.googleapis.com, proxy
+host-suffix, crashlytics.com, proxy
+host-suffix, firebase.com, proxy
+host-suffix, firebase.dev, proxy
+host-suffix, firebase.io, proxy
+host-suffix, firebaseapp.com, proxy
+host-suffix, firebaseio.com, proxy
+host-suffix, firebase.google.com, proxy
+host, crashlyticsreports-pa.googleapis.com, proxy
+host, firebase-settings.crashlytics.com, proxy
+host, firebaselogging-pa.googleapis.com, proxy
+host, firebaselogging.googleapis.com, proxy
+host, update.crashlytics.com, proxy

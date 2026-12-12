@@ -1,0 +1,23 @@
+# calgoncarbon
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/calgoncarbon.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'calgon.fr'
+  - 'calgon.ru'
+  - 'calgon.ch'
+  - 'calgonit.com'
+  - 'calgon.com'
+  - 'calgoncarbon.com'
+  - 'calgon.de'
+  - 'calgon.es'
+  - 'calgon.be'
+  - 'calgon.it'
+  - 'calgon.ie'
+  - 'calgon.nl'
+  - 'calgon.pt'
+  - 'calgon.at'
+  - 'calgon.tv'
+  - 'calgoncarbon-china.com'
+  - 'calgon.com.tr'
+  - 'calgon.co.uk'
+  - 'calgon.cn'

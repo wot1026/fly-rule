@@ -1,0 +1,18 @@
+# 9news
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/9news.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - '9cdn.net'
+  - 'mi9cdn.com'
+  - '9now.com.au'
+  - '9news.com.au'
+  - 'freeviewplus.net.au'
+  - 'mi9.com.au'
+  - '9nation.com.au'
+  - 'nine.com.au'
+  - 'nineentertainment.com.au'
+  - 'nineentertainmentco.com.au'
+  - 'ninemediaroom.com.au'
+  - 'ninemsn.com.au'
+  - 'static9.net.au'
+  - 'yourtv.com.au'

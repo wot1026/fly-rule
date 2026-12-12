@@ -1,0 +1,12 @@
+# ehentai
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/ehentai.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, e-hentai.org, proxy
+host-suffix, ehgt.org, proxy
+host-suffix, ehtracker.org, proxy
+host-suffix, ehwiki.org, proxy
+host-suffix, exhentai.org, proxy
+host-suffix, hath.network, proxy
+host-suffix, hentaiathome.net, proxy
+host-suffix, hentaiverse.org, proxy

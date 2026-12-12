@@ -1,0 +1,15 @@
+# shuqi
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/shuqi.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, 11222.cn, proxy
+host-suffix, aliwx.net, proxy
+host-suffix, ishuqi.com, proxy
+host-suffix, newstjk.com, proxy
+host-suffix, shuqi.com, proxy
+host-suffix, shuqiapi.com, proxy
+host-suffix, shuqiread.com, proxy
+host-suffix, shuqireader.com, proxy
+host-suffix, sqreader.com, proxy
+host-suffix, aliwx.com.cn, proxy
+host-suffix, shuqistat.com, proxy

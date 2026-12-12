@@ -1,0 +1,17 @@
+# non_ip/download
+# 由 fly-rule 自 sukkaw@aec8f62 List 转换，请勿手工编辑
+# 规则数: 11
+domain_set:
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
+domain_wildcard_set:
+  - 'download*.mediafire.com'
+  - 'ftp.??.debian.org'
+  - 'ftp.??.freebsd.org'
+  - 's3.*.backblazeb2.com'
+  - '*.s3.*.backblazeb2.com'
+  - 'cdn-*.comaps.app'
+  - 'cdn-*.comaps.tech'
+  - 'cdn-*.organicmaps.app'
+  - 'dl-*.mypikpak.com'
+url_regex_set:
+  - '^http://(.+)\.gvt\d\.com/edgedl'

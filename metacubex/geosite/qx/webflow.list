@@ -1,0 +1,8 @@
+# webflow
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/webflow.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, webflow-ext.com, proxy
+host-suffix, webflow.com, proxy
+host-suffix, webflow.io, proxy
+host-suffix, website-files.com, proxy

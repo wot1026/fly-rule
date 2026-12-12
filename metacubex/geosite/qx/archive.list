@@ -1,0 +1,22 @@
+# archive
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/archive.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, eotarchive.org, proxy
+host-suffix, ghostarchive.org, proxy
+host-suffix, megalodon.jp, proxy
+host-suffix, mementoweb.org, proxy
+host-suffix, perma.cc, proxy
+host-suffix, webcitation.org, proxy
+host-suffix, 4pcdn.org, proxy
+host-suffix, 4plebs.org, proxy
+host-suffix, archive.today, proxy
+host-suffix, archive.fo, proxy
+host-suffix, archive.is, proxy
+host-suffix, archive.li, proxy
+host-suffix, archive.md, proxy
+host-suffix, archive.ph, proxy
+host-suffix, archive.vn, proxy
+host-suffix, archive-it.org, proxy
+host-suffix, archive.org, proxy
+host-suffix, openlibrary.org, proxy

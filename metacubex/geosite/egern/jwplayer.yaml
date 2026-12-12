@@ -1,0 +1,10 @@
+# jwplayer
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/jwplayer.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'jwpcdn.com'
+  - 'jwplatform.com'
+  - 'jwplayer.com'
+  - 'jwpltx.com'
+  - 'jwpsrv.com'
+  - 'longtailvideo.com'

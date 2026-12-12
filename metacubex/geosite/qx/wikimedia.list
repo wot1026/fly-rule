@@ -1,0 +1,22 @@
+# wikimedia
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/wikimedia.list 转换，请勿手工编辑
+# 规则数: 18
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, mediawiki.org, proxy
+host-suffix, wikibooks.org, proxy
+host-suffix, wikidata.org, proxy
+host-suffix, wikimediafoundation.org, proxy
+host-suffix, wikimedia.org, proxy
+host-suffix, wikinews.org, proxy
+host-suffix, wikipedia.org, proxy
+host-suffix, wikiquote.org, proxy
+host-suffix, wikisource.org, proxy
+host-suffix, wikiversity.org, proxy
+host-suffix, wikivoyage.org, proxy
+host-suffix, wiktionary.org, proxy
+host-suffix, wmfusercontent.org, proxy
+host-suffix, w.wiki, proxy
+host-suffix, toolforge.org, proxy
+host-suffix, wikimediacloud.org, proxy
+host-suffix, wmcloud.org, proxy
+host-suffix, wmflabs.org, proxy

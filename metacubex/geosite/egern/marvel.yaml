@@ -1,0 +1,14 @@
+# marvel
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/marvel.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'marvel.com'
+  - 'marvel10thanniversary.com'
+  - 'marveldimensionofheroes.com'
+  - 'marvelparty.net'
+  - 'marvelpinball.com'
+  - 'marvelsdoubleagent.com'
+  - 'marvelspotlightplays.com'
+  - 'marvelsuperheroseptember.com'
+  - 'marvelsuperwar.com'
+  - 'themarvelexperiencetour.com'

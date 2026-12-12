@@ -1,0 +1,33 @@
+# aws-cn@cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/aws-cn@cn.list 转换，请勿手工编辑
+# 规则数: 28
+domain_suffix_set:
+  - 'a2z.org.cn'
+  - 'amazonaws.cn'
+  - 'amazonaws.com.cn'
+  - 'amazonwebservices.cn'
+  - 'amazonwebservices.com.cn'
+  - 'amazonworkdocs.cn'
+  - 'amazonworkdocs.com.cn'
+  - 'asfiovnxocqpcry.com.cn'
+  - 'aws-border.cn'
+  - 'aws-icp-domain-manager.cn'
+  - 'awsapps.cn'
+  - 'awsapps.com.cn'
+  - 'awsstatic.cn'
+  - 'cloudfront-cn.net'
+  - 'cloudfront-test.cn'
+  - 'cloudfront.cn'
+  - 'nwcdcloud.cn'
+  - 'nwcdcloud.com.cn'
+  - 'nwcddns.cn'
+  - 'nwcdinfosec.cn'
+  - 'route53.cn'
+  - 'sagemaker.com.cn'
+  - 'amzndns-cn.biz'
+  - 'amzndns-cn.cn'
+  - 'amzndns-cn.com'
+  - 'amzndns-cn.net'
+domain_regex_set:
+  - '.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$'
+  - '.+\.awsdns-cn-[0-9][a-e0-9]\.cn$'

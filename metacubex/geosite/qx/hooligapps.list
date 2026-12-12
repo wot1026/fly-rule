@@ -1,0 +1,12 @@
+# hooligapps
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hooligapps.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, cuntempire.com, proxy
+host-suffix, cuntwars.com, proxy
+host-suffix, dirtyleague.com, proxy
+host-suffix, faptitans.com, proxy
+host-suffix, hooligapps.com, proxy
+host-suffix, slotbitches.com, proxy
+host-suffix, smutstone.com, proxy
+host-suffix, townofsins.com, proxy

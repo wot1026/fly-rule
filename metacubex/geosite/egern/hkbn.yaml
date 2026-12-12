@@ -1,0 +1,10 @@
+# hkbn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/hkbn.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'csifund.org'
+  - 'hkbn.net'
+  - 'hkbnes.net'
+  - 'jos.com'
+  - 'hkbn.com.hk'
+  - 'speedtest.com.hk'

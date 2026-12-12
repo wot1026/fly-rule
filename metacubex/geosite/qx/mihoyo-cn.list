@@ -1,0 +1,21 @@
+# mihoyo-cn
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/mihoyo-cn.list 转换，请勿手工编辑
+# 规则数: 16
+# 跳过该客户端表达不了的 1 条（DOMAIN-REGEX），例: DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, mhystatic.com, proxy
+host-suffix, mhyurl.cn, proxy
+host-suffix, mihayo.com, proxy
+host-suffix, mihayou.com, proxy
+host-suffix, mihoyo.com, proxy
+host-suffix, mihoyocg.com, proxy
+host-suffix, mihoyogift.com, proxy
+host-suffix, mihoyomall.com, proxy
+host-suffix, miyoushe.com, proxy
+host-suffix, benghuai.com, proxy
+host-suffix, bh3.com, proxy
+host-suffix, bhsr.com, proxy
+host-suffix, themisweeps.com, proxy
+host-suffix, yuanshen.com, proxy
+host-suffix, juequling.com, proxy
+host-suffix, log-upload.mihoyo.com, proxy

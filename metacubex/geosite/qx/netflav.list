@@ -1,0 +1,7 @@
+# netflav
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/netflav.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, netflav.com, proxy
+host-suffix, netflav1.com, proxy
+host-suffix, netflav5.com, proxy

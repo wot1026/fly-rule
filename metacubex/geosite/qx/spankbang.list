@@ -1,0 +1,7 @@
+# spankbang
+# 由 fly-rule 自 metacubex@8600f49 geo/geosite/classical/spankbang.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, spankbang.com, proxy
+host-suffix, spankbang.party, proxy
+host-suffix, sb-cd.com, proxy

@@ -1,0 +1,30 @@
+# proxymedia
+# 由 fly-rule 自 metacubex@8600f49 geo-lite/geosite/classical/proxymedia.list 转换，请勿手工编辑
+# 规则数: 26
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-keyword, abematv.akamaized.net, proxy
+host-keyword, anthropic, proxy
+host-keyword, apiproxy-device-prod-nlb-, proxy
+host-keyword, avoddashs, proxy
+host-keyword, bbcfmt, proxy
+host-keyword, claude, proxy
+host-keyword, discovery.uplynk.com, proxy
+host-keyword, dualstack.apiproxy-, proxy
+host-keyword, dualstack.ichnaea-web-, proxy
+host-keyword, hamivideo.cdn.hinet.net, proxy
+host-keyword, hbogoasia, proxy
+host-keyword, japonx, proxy
+host-keyword, japronx, proxy
+host-keyword, jooxweb-api, proxy
+host-keyword, netflixdnstest, proxy
+host-keyword, nivod, proxy
+host-keyword, nowtv100, proxy
+host-keyword, olevod, proxy
+host-keyword, rthklive, proxy
+host-keyword, spotify, proxy
+host-keyword, tiktokcdn, proxy
+host-keyword, ttvnw, proxy
+host-keyword, tvbanywhere, proxy
+host-keyword, uk-live, proxy
+host-keyword, voddazn, proxy
+host-keyword, youtube, proxy
