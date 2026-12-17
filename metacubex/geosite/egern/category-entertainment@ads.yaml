@@ -1,0 +1,14 @@
+# category-entertainment@ads
+# 由 fly-rule 自 metacubex@76807cc geo/geosite/classical/category-entertainment@ads.list 转换，请勿手工编辑
+# 规则数: 9
+domain_set:
+  - 'adeventtracker.spotify.com'
+  - 'adstudio-assets.scdn.co'
+  - 'bloodhound.spotify.com'
+  - 'disney.my.sentry.io'
+domain_suffix_set:
+  - 'ads-pixiv.net'
+  - 'ads.youtube.com'
+  - 'insights-collector.gog.com'
+  - 'log-upload-os.hoyoverse.com'
+  - 'analytics.tiktok.com'

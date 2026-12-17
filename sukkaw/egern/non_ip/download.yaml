@@ -1,0 +1,15 @@
+# non_ip/download
+# 由 fly-rule 自 sukkaw@529c4db List 转换，请勿手工编辑
+# 规则数: 10
+domain_wildcard_set:
+  - '*.s3.*.backblazeb2.com'
+  - 'cdn-*.comaps.app'
+  - 'cdn-*.comaps.tech'
+  - 'cdn-*.organicmaps.app'
+  - 'dl-*.mypikpak.com'
+  - 'download*.mediafire.com'
+  - 'ftp.??.debian.org'
+  - 'ftp.??.freebsd.org'
+  - 's3.*.backblazeb2.com'
+url_regex_set:
+  - '^http://(.+)\.gvt\d\.com/edgedl'

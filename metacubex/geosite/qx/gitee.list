@@ -1,0 +1,8 @@
+# gitee
+# 由 fly-rule 自 metacubex@76807cc geo/geosite/classical/gitee.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, gitee.com, proxy
+host-suffix, gitee.io, proxy
+host-suffix, giteeusercontent.com, proxy
+host-suffix, moark.com, proxy

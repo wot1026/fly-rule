@@ -1,0 +1,9 @@
+# non_ip/my_us
+# 由 fly-rule 自 sukkaw@529c4db List 转换，请勿手工编辑
+# 规则数: 6
+DOMAIN,jav.guru
+DOMAIN,cableav.tv
+DOMAIN-SUFFIX,mandaom.com
+DOMAIN,copymanga.site
+DOMAIN-SUFFIX,crunchyroll.com
+DOMAIN,www.coinbase.com

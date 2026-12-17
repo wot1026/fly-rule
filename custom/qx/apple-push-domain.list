@@ -1,0 +1,5 @@
+# apple-push-domain
+# 由 fly-rule 自 custom/apple-push.list 转换，请勿手工编辑
+# 规则数: 1
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, push.apple.com, proxy

@@ -1,0 +1,17 @@
+# fakeip-bypass-domain
+# 由 fly-rule 自 custom/fakeip-bypass.list 转换，请勿手工编辑
+# 规则数: 11
+domain_set:
+  - 'ctest.cdn.nintendo.net'
+  - 'xnotify.xboxlive.com'
+domain_suffix_set:
+  - 'msftconnecttest.com'
+  - 'msftncsi.com'
+  - 'pub.3gppnetwork.org'
+  - 'srv.nintendo.net'
+  - 'stun.playstation.net'
+domain_wildcard_set:
+  - 'xbox.*.microsoft.com'
+  - 'xbox.*.*.microsoft.com'
+  - 'stun.*.*'
+  - 'stun.*.*.*'

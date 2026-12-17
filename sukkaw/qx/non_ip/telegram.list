@@ -1,0 +1,18 @@
+# non_ip/telegram
+# 由 fly-rule 自 sukkaw@529c4db List 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, t.me, proxy
+host-suffix, tx.me, proxy
+host-suffix, tg.dev, proxy
+host-suffix, legra.ph, proxy
+host-suffix, graph.org, proxy
+host-suffix, telega.one, proxy
+host-suffix, telegra.ph, proxy
+host-suffix, telesco.pe, proxy
+host-suffix, telegram.me, proxy
+host-suffix, tdesktop.com, proxy
+host-suffix, telegram.dog, proxy
+host-suffix, telegram.org, proxy
+host-suffix, telegram.space, proxy
+host-suffix, cdn-telegram.org, proxy

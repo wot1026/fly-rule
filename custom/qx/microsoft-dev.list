@@ -1,0 +1,18 @@
+# microsoft-dev
+# 由 fly-rule 自 custom/microsoft-dev.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, visualstudio.com, proxy
+host-suffix, visualstudio.net, proxy
+host-suffix, visualstudio.eu, proxy
+host-suffix, visualstudio.co, proxy
+host-suffix, visualstudio.co.uk, proxy
+host-suffix, visualstudio-staging.com, proxy
+host-suffix, vsassets.io, proxy
+host-suffix, vscode.dev, proxy
+host-suffix, vscode-cdn.net, proxy
+host-suffix, vscode-unpkg.net, proxy
+host-suffix, vscode-webview.net, proxy
+host-suffix, nuget.org, proxy
+host-suffix, nugettest.org, proxy
+host-suffix, powershellgallery.com, proxy

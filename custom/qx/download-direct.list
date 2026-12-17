@@ -1,0 +1,8 @@
+# download-direct
+# 由 fly-rule 自 custom/download-direct.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, d.miui.com, proxy
+host-suffix, ghp.ci, proxy
+host-suffix, ghfast.top, proxy
+host, r2.daocloud.vip, proxy

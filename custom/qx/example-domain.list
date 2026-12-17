@@ -1,0 +1,7 @@
+# example-domain
+# 由 fly-rule 自 custom/example.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host, foo.example.org, proxy
+host-suffix, example.com, proxy
+host-keyword, tracker, proxy

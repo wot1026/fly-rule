@@ -1,0 +1,33 @@
+# non_ip/stream_jp
+# 由 fly-rule 自 sukkaw@529c4db List 转换，请勿手工编辑
+# 规则数: 27
+domain_set:
+  - 'ds-linear-abematv.akamaized.net'
+domain_suffix_set:
+  - 'dmm.com'
+  - 'hulu.jp'
+  - 'tver.jp'
+  - 'abema.io'
+  - 'abema.tv'
+  - 'ameba.jp'
+  - 'dmc.nico'
+  - 'ameblo.jp'
+  - 'dmm.co.jp'
+  - 'socdm.com'
+  - 'happyon.jp'
+  - 'amebame.com'
+  - 'hayabusa.io'
+  - 'abema-tv.com'
+  - 'hayabusa.dev'
+  - 'nicovideo.jp'
+  - 'winticket.jp'
+  - 'amebaownd.com'
+  - 'hjholdings.jp'
+  - 'hayabusa.media'
+  - 'amebaowndme.com'
+  - 'dmm-extension.com'
+  - 'dokusho-ojikan.jp'
+  - 'location-plus.nhk.jp'
+user_agent_set:
+  - 'AbemaTV*'
+  - 'Niconico*'
