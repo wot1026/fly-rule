@@ -1,0 +1,14 @@
+# apple-push
+# 由 fly-rule 自 custom/apple-push.list 转换，请勿手工编辑
+# 规则数: 10
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, push.apple.com, proxy
+ip-cidr, 17.249.0.0/16, proxy, no-resolve
+ip-cidr, 17.252.0.0/16, proxy, no-resolve
+ip-cidr, 17.57.144.0/22, proxy, no-resolve
+ip-cidr, 17.188.128.0/18, proxy, no-resolve
+ip-cidr, 17.188.20.0/23, proxy, no-resolve
+ip6-cidr, 2620:149:a44::/48, proxy, no-resolve
+ip6-cidr, 2403:300:a42::/48, proxy, no-resolve
+ip6-cidr, 2403:300:a51::/48, proxy, no-resolve
+ip6-cidr, 2a01:b740:a42::/48, proxy, no-resolve

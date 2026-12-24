@@ -1,0 +1,8 @@
+# xiaomi-ai
+# 由 fly-rule 自 metacubex@661ebff geo/geosite/classical/xiaomi-ai.list 转换，请勿手工编辑
+# 规则数: 5
+DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,xiaoaiassist.com
+DOMAIN-SUFFIX,xiaomimimo.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com

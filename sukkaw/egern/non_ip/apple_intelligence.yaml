@@ -1,0 +1,9 @@
+# non_ip/apple_intelligence
+# 由 fly-rule 自 sukkaw@b30d99b List 转换，请勿手工编辑
+# 规则数: 5
+domain_set:
+  - 'cp4.cloudflare.com'
+  - 'apple-relay.apple.com'
+  - 'gspe1-ssl.ls.apple.com'
+  - 'apple-relay.cloudflare.com'
+  - 'apple-relay.fastly-edge.com'

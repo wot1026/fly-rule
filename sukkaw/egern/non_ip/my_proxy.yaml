@@ -1,0 +1,21 @@
+# non_ip/my_proxy
+# 由 fly-rule 自 sukkaw@b30d99b List 转换，请勿手工编辑
+# 规则数: 16
+domain_set:
+  - 'ip.cn'
+  - 'fonts.gstatic.cn'
+  - 'sglong.wechat.com'
+  - 'sgshort.wechat.com'
+  - 'fonts.googleapis.cn'
+  - 'sgminorshort.wechat.com'
+domain_suffix_set:
+  - 'ip.sb'
+  - 'ipwho.is'
+  - 'db-ip.com'
+  - 'ipdata.co'
+  - 'ip-api.com'
+  - 'nextdns.io'
+  - 'ipstack.com'
+  - 'ipregistry.co'
+  - 'ipgeolocation.io'
+  - 'services.googleapis.cn'

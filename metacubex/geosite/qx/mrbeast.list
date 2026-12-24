@@ -1,0 +1,12 @@
+# mrbeast
+# 由 fly-rule 自 metacubex@661ebff geo/geosite/classical/mrbeast.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, beastgames.com, proxy
+host-suffix, beastphilanthropy.org, proxy
+host-suffix, feastables.com, proxy
+host-suffix, lunchly.com, proxy
+host-suffix, mrbeast.store, proxy
+host-suffix, mrbeastburger.com, proxy
+host-suffix, mrbeastjobs.com, proxy
+host-suffix, themostdangerousgames.com, proxy

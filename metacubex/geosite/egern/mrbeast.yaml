@@ -1,0 +1,12 @@
+# mrbeast
+# 由 fly-rule 自 metacubex@661ebff geo/geosite/classical/mrbeast.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'beastgames.com'
+  - 'beastphilanthropy.org'
+  - 'feastables.com'
+  - 'lunchly.com'
+  - 'mrbeast.store'
+  - 'mrbeastburger.com'
+  - 'mrbeastjobs.com'
+  - 'themostdangerousgames.com'

@@ -1,0 +1,18 @@
+# non_ip/my_plus
+# 由 fly-rule 自 sukkaw@b30d99b List 转换，请勿手工编辑
+# 规则数: 15
+DOMAIN-SUFFIX,kxcdn.com
+DOMAIN-SUFFIX,sososo.io
+DOMAIN,hanime1.me
+DOMAIN-SUFFIX,18comic.org
+DOMAIN-SUFFIX,18comic.vip
+DOMAIN-SUFFIX,azurefd.net
+DOMAIN-SUFFIX,akamaihd.net
+DOMAIN-SUFFIX,akamaized.net
+DOMAIN,simpcraft.com
+DOMAIN-SUFFIX,vo.msecnd.net
+DOMAIN-SUFFIX,hentaiverse.org
+DOMAIN,api.wakatime.com
+DOMAIN,hv-monster-submit.skk.moe
+DOMAIN-SUFFIX,akamai-content-networks.com
+DOMAIN,a1ewuiz2p7wdvw-ats.iot.us-west-2.amazonaws.com

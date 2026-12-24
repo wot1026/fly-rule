@@ -1,0 +1,6 @@
+# non_ip/my_direct
+# 由 fly-rule 自 sukkaw@b30d99b List 转换，请勿手工编辑
+# 规则数: 1
+# 跳过该客户端表达不了的 1 条（PROCESS-NAME），例: PROCESS-NAME,nmap
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, engage.cloudflareclient.com, proxy

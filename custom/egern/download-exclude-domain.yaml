@@ -1,0 +1,28 @@
+# download-exclude-domain
+# 由 fly-rule 自 custom/download-exclude.list 转换，请勿手工编辑
+# 规则数: 24
+domain_suffix_set:
+  - 'amazonaws.com'
+  - 'amazonaws.cn'
+  - 'amazonaws.com.cn'
+  - 'cloudflarestorage.com'
+  - 'r2.dev'
+  - 'blob.core.windows.net'
+  - 'file.core.windows.net'
+  - 'digitaloceanspaces.com'
+  - 'backblazeb2.com'
+  - 'wasabisys.com'
+  - 'myqcloud.com'
+  - 'aliyuncs.com'
+  - 'storage.googleapis.com'
+  - 'b-cdn.net'
+  - 'akamaized.net'
+  - 'akamaihd.net'
+  - 'mega.io'
+  - 'mega.nz'
+  - 'mega.co.nz'
+  - 'mediafire.com'
+  - 'file.io'
+  - 'filebin.net'
+  - '1fichier.com'
+  - '1fichier.info'
