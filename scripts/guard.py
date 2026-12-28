@@ -109,7 +109,6 @@ def main() -> int:
     )
     ap.add_argument("--allow-shrink", action="store_true", help="上游确有大改动时放行")
     a = ap.parse_args()
-    a.allow_shrink = True  # 临时放行一次，发布后移除
 
     report = json.loads((a.dist / "build-report.json").read_text(encoding="utf-8"))
     if not a.repo and not a.baseline:
