@@ -1,0 +1,22 @@
+# hypergryph
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/hypergryph.list 转换，请勿手工编辑
+# 规则数: 18
+domain_suffix_set:
+  - 'arknights.com'
+  - 'arknights.com.cn'
+  - 'gryphline.cn'
+  - 'gryphline.com.cn'
+  - 'gryphline.com'
+  - 'gryphline.net'
+  - 'hg-cdn.com'
+  - 'hgto.cc'
+  - 'hycdn.cn'
+  - 'hycdn.com'
+  - 'hypergryph.cn'
+  - 'hypergryph.com'
+  - 'hypergryph.com.cn'
+  - 'hypergryph.net'
+  - 'octavedge.com'
+  - 'skland.com'
+  - 'skland.net'
+  - 'skport.com'

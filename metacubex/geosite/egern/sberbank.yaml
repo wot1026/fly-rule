@@ -1,0 +1,23 @@
+# sberbank
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/sberbank.list 转换，请勿手工编辑
+# 规则数: 18
+domain_set:
+  - 'visor.sberbank.ru'
+domain_suffix_set:
+  - 'ads.sber.ru'
+  - 'bps-sberbank.by'
+  - 'clickstream.sberbank.ru'
+  - 'cplsb.ru'
+  - 'sber-bank.by'
+  - 'sber.ru'
+  - 'sberbank.com'
+  - 'sberbank.ru'
+  - 'sberspasibo.ru'
+  - 'sbrf.ru'
+  - 'spasibo.digital'
+  - 'spasibo.market'
+  - 'spasibobonus.ru'
+  - 'spasibosb.ru'
+  - 'spasibosberbank.ru'
+  - 'yookassa.ru'
+  - 'yoomoney.ru'

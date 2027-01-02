@@ -1,0 +1,17 @@
+# yomiuri
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/yomiuri.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'chuokoron.jp'
+  - 'fujinkoron.jp'
+  - 'hochi.news'
+  - 'ryokoyomiuri.co.jp'
+  - 'the-japan-news.com'
+  - 'ync.ne.jp'
+  - 'yomikyo.or.jp'
+  - 'yomilogi.com'
+  - 'yomiuri-johkai.co.jp'
+  - 'yomiuri-ryokou.co.jp'
+  - 'yomiuri-shimbun.pressreader.com'
+  - 'yomiuri-systec.co.jp'
+  - 'yomiuri.co.jp'

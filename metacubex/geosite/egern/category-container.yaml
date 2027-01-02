@@ -1,0 +1,16 @@
+# category-container
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-container.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'azurecr.cn'
+  - 'azurecr.io'
+  - 'docker.io'
+  - 'ecr.aws'
+  - 'gcr.io'
+  - 'ghcr.io'
+  - 'mcr.microsoft.com'
+  - 'quay.io'
+  - 'registry.gitlab.com'
+  - 'registry.k8s.io'
+domain_regex_set:
+  - '.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$'

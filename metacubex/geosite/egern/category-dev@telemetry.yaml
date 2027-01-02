@@ -1,0 +1,21 @@
+# category-dev@telemetry
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-dev@telemetry.list 转换，请勿手工编辑
+# 规则数: 16
+domain_set:
+  - 'copilot-telemetry-service.githubusercontent.com'
+  - 'copilot-telemetry.githubusercontent.com'
+  - 'crashlyticsreports-pa.googleapis.com'
+  - 'dc.services.visualstudio.com'
+  - 'firebase-settings.crashlytics.com'
+  - 'firebaselogging-pa.googleapis.com'
+  - 'firebaselogging.googleapis.com'
+  - 'rt.services.visualstudio.com'
+  - 'stats.wordpress.com'
+  - 'stats.wp.com'
+  - 'update.crashlytics.com'
+domain_suffix_set:
+  - 'analytics.cloud.unity3d.com'
+  - 'cafe.github.com'
+  - 'collector.github.com'
+  - 'perf-events.cloud.unity3d.com'
+  - 'perf.cloud.unity3d.com'

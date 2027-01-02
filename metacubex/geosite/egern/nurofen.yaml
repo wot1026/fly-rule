@@ -1,0 +1,33 @@
+# nurofen
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/nurofen.list 转换，请勿手工编辑
+# 规则数: 28
+domain_set:
+  - 'nurofensk-prod-env.eu-west-1.elasticbeanstalk.com'
+domain_suffix_set:
+  - 'nurofen.at'
+  - 'nurofen.bg'
+  - 'nurofen.cn'
+  - 'nurofen.co.il'
+  - 'nurofen.co.nz'
+  - 'nurofen.co.uk'
+  - 'nurofen.co.za'
+  - 'nurofen.com'
+  - 'nurofen.com.au'
+  - 'nurofen.com.cn'
+  - 'nurofen.com.sg'
+  - 'nurofen.cz'
+  - 'nurofen.de'
+  - 'nurofen.es'
+  - 'nurofen.fr'
+  - 'nurofen.hr'
+  - 'nurofen.hu'
+  - 'nurofen.ie'
+  - 'nurofen.it'
+  - 'nurofen.net'
+  - 'nurofen.no'
+  - 'nurofen.pl'
+  - 'nurofen.pt'
+  - 'nurofen.ro'
+  - 'nurofen.ru'
+  - 'nurofen.sk'
+  - 'nurofengel.com'

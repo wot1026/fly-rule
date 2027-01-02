@@ -1,0 +1,9 @@
+# xai
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/xai.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'grok.com'
+  - 'grok.x.com'
+  - 'grokbot.com'
+  - 'grokipedia.com'
+  - 'x.ai'

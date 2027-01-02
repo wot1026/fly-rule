@@ -1,0 +1,9 @@
+# tendcloud
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/tendcloud.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'cpatrk.net'
+  - 'talkingdata.com'
+  - 'talkinggame.com'
+  - 'tdsdk.cpatrk.net'
+  - 'tendcloud.com'

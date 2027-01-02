@@ -1,0 +1,23 @@
+# konami
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/konami.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - '573.jp'
+  - 'kgisystems.com'
+  - 'kiwi.jp'
+  - 'konami-igaming.online'
+  - 'konami.co.jp'
+  - 'konami.com'
+  - 'konami.net'
+  - 'konami.org'
+  - 'konamicrossmedia.com'
+  - 'konamigaming.com'
+  - 'konamigaming.net'
+  - 'konamigaming.online'
+  - 'konamionline.com'
+  - 'konamiopen.jp'
+  - 'konamisportsclub.jp'
+  - 'konamistyle.jp'
+  - 'resella.jp'
+  - 'resellablue.com'
+  - 'yugioh-card.com'

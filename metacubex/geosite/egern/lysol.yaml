@@ -1,0 +1,13 @@
+# lysol
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/lysol.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'lizol.co.in'
+  - 'lysol.ca'
+  - 'lysol.cl'
+  - 'lysol.cn'
+  - 'lysol.co.cr'
+  - 'lysol.com'
+  - 'lysol.com.cn'
+  - 'lysol.com.mx'
+  - 'lysol.net'

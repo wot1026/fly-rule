@@ -1,0 +1,15 @@
+# roborock
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/roborock.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'roborock.cn'
+  - 'roborock.com'
+  - 'roborock.com.ru'
+  - 'roborock.com.tw'
+  - 'roborock.com.ua'
+  - 'roborock.jp'
+  - 'roborock.sg'
+  - 'roborock.tw'
+  - 'rockrobo.cn'
+  - 'rockrobo.com'
+  - 'rockrobo.net'

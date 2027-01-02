@@ -1,0 +1,21 @@
+# category-payment-ir
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-payment-ir.list 转换，请勿手工编辑
+# 规则数: 17
+domain_suffix_set:
+  - 'asanpardakht.com'
+  - 'asanpardakht.net'
+  - 'behpardakht.com'
+  - 'bitbarg.me'
+  - 'iranicard.ir'
+  - 'mydigipay.com'
+  - 'pay.ir'
+  - 'payping.ir'
+  - 'pec.ir'
+  - 'pep.co.ir'
+  - 'sadadpsp.ir'
+  - 'sep.ir'
+  - 'shaparak.ir'
+  - 'vandar.app'
+  - 'vandar.io'
+  - 'weswap.digital'
+  - 'zarinpal.com'

@@ -1,0 +1,14 @@
+# hoyoverse
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/hoyoverse.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'genshinimpact.com'
+  - 'honkaiimpact3.com'
+  - 'honkaistarrail.com'
+  - 'hoyo.link'
+  - 'hoyolab.com'
+  - 'hoyoverse.com'
+  - 'log-upload-os.hoyoverse.com'
+  - 'n0vadesktop.com'
+  - 'starrails.com'
+  - 'zenlesszonezero.com'

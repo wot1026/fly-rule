@@ -1,0 +1,18 @@
+# nixos
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/nixos.list 转换，请勿手工编辑
+# 规则数: 13
+domain_set:
+  - 'nix-community.github.io'
+domain_suffix_set:
+  - 'builtwithnix.org'
+  - 'cachix.org'
+  - 'mynixos.com'
+  - 'nix-community.org'
+  - 'nix.dev'
+  - 'nix.store'
+  - 'nixcon.org'
+  - 'nixcon2017.org'
+  - 'nixlang.com'
+  - 'nixos.org'
+  - 'nixos.wiki'
+  - 'nixpkgs.org'

@@ -1,0 +1,22 @@
+# singtaonewscorp
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/singtaonewscorp.list 转换，请勿手工编辑
+# 规则数: 18
+domain_suffix_set:
+  - 'bastillepost.com'
+  - 'easttouch.com.hk'
+  - 'eastweek.com.hk'
+  - 'eduplus.hk'
+  - 'headlinejobs.hk'
+  - 'hkheadline.com'
+  - 'jobmarket.com.hk'
+  - 'my-magazine.me'
+  - 'pcmarket.com.hk'
+  - 'sing68.com'
+  - 'singtao.com'
+  - 'singtaobooks.com'
+  - 'singtaola.com'
+  - 'singtaonewscorp.com'
+  - 'singtaoopo.com'
+  - 'singtaousa.com'
+  - 'stheadline.com'
+  - 'thestandard.com.hk'

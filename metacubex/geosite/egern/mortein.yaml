@@ -1,0 +1,15 @@
+# mortein
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/mortein.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'mortein.cn'
+  - 'mortein.co.in'
+  - 'mortein.co.nz'
+  - 'mortein.co.za'
+  - 'mortein.com'
+  - 'mortein.com.au'
+  - 'mortein.com.br'
+  - 'mortein.com.ng'
+  - 'mortein.com.pk'
+  - 'morteincam.com'
+  - 'pifpafarabia.com'

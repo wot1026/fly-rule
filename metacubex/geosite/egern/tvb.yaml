@@ -1,0 +1,18 @@
+# tvb
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/tvb.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'bigbigchannel.com.hk'
+  - 'bigbigshop.com'
+  - 'encoretvb.com'
+  - 'mytvsuper.com'
+  - 'neigbuy.com'
+  - 'tvb.com'
+  - 'tvb.com.au'
+  - 'tvbanywhere.com'
+  - 'tvbanywhere.com.sg'
+  - 'tvbc.com.cn'
+  - 'tvbeventpower.com.hk'
+  - 'tvbusa.com'
+  - 'tvbweekly.com'
+  - 'tvmedia.net.au'

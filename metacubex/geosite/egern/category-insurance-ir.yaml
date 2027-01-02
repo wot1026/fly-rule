@@ -1,0 +1,23 @@
+# category-insurance-ir
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-insurance-ir.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - 'alborzinsurance.ir'
+  - 'bimeh.com'
+  - 'bimehasia.com'
+  - 'bimeonline.com'
+  - 'dana-insurance.com'
+  - 'dayins.com'
+  - 'hafezinsurance.ir'
+  - 'ihio.gov.ir'
+  - 'iraninsurance.ir'
+  - 'karafarin-insurance.ir'
+  - 'mellatinsurance.com'
+  - 'novininsurance.com'
+  - 'omid-insurance.ir'
+  - 'parsianinsurance.ir'
+  - 'razi-insurance.ir'
+  - 'risc.ir'
+  - 'sinainsurance.com'
+  - 'tamin.ir'
+  - 'tins.ir'

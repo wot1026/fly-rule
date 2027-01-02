@@ -1,0 +1,13 @@
+# genotek-ru
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/genotek-ru.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'eligens.cl'
+  - 'eligens.com.br'
+  - 'eligens.io'
+  - 'genetic-technologies.am'
+  - 'genotek.am'
+  - 'genotek.es'
+  - 'genotek.eu'
+  - 'genotek.health'
+  - 'genotek.ru'

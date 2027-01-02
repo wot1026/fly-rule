@@ -1,0 +1,10 @@
+# nfnews
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/nfnews.list 转换，请勿手工编辑
+# 规则数: 7
+DOMAIN-SUFFIX,infzm.com
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfnews.com
+DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfzmy.com
+DOMAIN-SUFFIX,oeeee.com
+DOMAIN-SUFFIX,southcn.com

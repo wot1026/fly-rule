@@ -1,0 +1,13 @@
+# schwab
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/schwab.list 转换，请勿手工编辑
+# 规则数: 9
+domain_suffix_set:
+  - 'aboutschwab.com'
+  - 'schwab.co.uk'
+  - 'schwab.com'
+  - 'schwab.com.hk'
+  - 'schwab.com.sg'
+  - 'schwabassetmanagement.com'
+  - 'schwabcdn.com'
+  - 'schwabplan.com'
+  - 'thinkorswim.com'

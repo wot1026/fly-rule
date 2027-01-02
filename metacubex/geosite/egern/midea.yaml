@@ -1,0 +1,17 @@
+# midea
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/midea.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'hualingdq.com.cn'
+  - 'irsnp.com'
+  - 'littleswan.com'
+  - 'mdcdn.cn'
+  - 'meizgd.com'
+  - 'midea.cn'
+  - 'midea.com'
+  - 'midea.com.cn'
+  - 'mideaepayuat.com'
+  - 'msmartlife.cn'
+  - 'msmartlife.com'
+  - 'smartmidea.net'
+  - 'xiaomaigui.com'

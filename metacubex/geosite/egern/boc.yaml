@@ -1,0 +1,24 @@
+# boc
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/boc.list 转换，请勿手工编辑
+# 规则数: 20
+domain_suffix_set:
+  - 'bank-of-china.com'
+  - 'bankofchina.com'
+  - 'boc.cn'
+  - 'bocamchina.com'
+  - 'bocaviation.com'
+  - 'boccfc.cc'
+  - 'boccfc.cn'
+  - 'bocfullertonbank.com'
+  - 'bocgi.com'
+  - 'bocgins.com'
+  - 'bochk.com'
+  - 'bocichina.cn'
+  - 'bocichina.com'
+  - 'bocichina.com.cn'
+  - 'bocifunds.cn'
+  - 'bocifunds.com'
+  - 'bocifunds.com.cn'
+  - 'bocigroup.com'
+  - 'bocim.com'
+  - 'bocservices.com.cn'

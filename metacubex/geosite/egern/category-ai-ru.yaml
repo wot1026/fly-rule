@@ -1,0 +1,18 @@
+# category-ai-ru
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-ai-ru.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'aiesa.ru'
+  - 'alice.yandex.net'
+  - 'alice.yandex.ru'
+  - 'alicepro.yandex.ru'
+  - 'copymonkey.app'
+  - 'devmachine.ai'
+  - 'gerwin.io'
+  - 'giga.chat'
+  - 'gptunnel.ru'
+  - 'kvantora.ai'
+  - 'polza.ai'
+  - 'robotext.io'
+  - 'rugpt.io'
+  - 'tokenator.top'

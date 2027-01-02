@@ -1,0 +1,13 @@
+# kuaishou@ads
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/kuaishou@ads.list 转换，请勿手工编辑
+# 规则数: 8
+domain_set:
+  - 'apilog-web.acfun.cn'
+  - 'log-sdk.gifshow.com'
+  - 'wlog.kuaishou.com'
+domain_suffix_set:
+  - 'adbkwai.com'
+  - 'adkwai.com'
+  - 'adukwai.com'
+  - 'e.kuaishou.cn'
+  - 'e.kuaishou.com'

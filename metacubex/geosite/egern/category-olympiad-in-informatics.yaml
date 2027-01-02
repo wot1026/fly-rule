@@ -1,0 +1,23 @@
+# category-olympiad-in-informatics
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-olympiad-in-informatics.list 转换，请勿手工编辑
+# 规则数: 19
+domain_suffix_set:
+  - '51nod.com'
+  - 'acwing.com'
+  - 'adacpp.com'
+  - 'hihocoder.com'
+  - 'jisuanke.com'
+  - 'kidsccshow.com'
+  - 'leetcode-cn.com'
+  - 'leetcode.cn'
+  - 'lingkou.cn'
+  - 'lingkou.com'
+  - 'lingkou.xyz'
+  - 'luogu.com.cn'
+  - 'oi-wiki.com'
+  - 'openjudge.cn'
+  - 'rqnoj.cn'
+  - 'uoj.ac'
+  - 'vijos.org'
+  - 'xmoj.tech'
+  - 'yundouxueyuan.com'

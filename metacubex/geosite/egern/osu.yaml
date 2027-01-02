@@ -1,0 +1,13 @@
+# osu
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/osu.list 转换，请勿手工编辑
+# 规则数: 9
+domain_set:
+  - 'a.ppy.sh'
+  - 'assets.ppy.sh'
+  - 'c.ppy.sh'
+  - 'lazer.ppy.sh'
+  - 'm1.ppy.sh'
+  - 'notify.ppy.sh'
+  - 'osu.ppy.sh'
+  - 'sentry.ppy.sh'
+  - 'spectator.ppy.sh'

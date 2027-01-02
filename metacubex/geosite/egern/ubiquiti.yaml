@@ -1,0 +1,17 @@
+# ubiquiti
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/ubiquiti.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'amplifi.com'
+  - 'amplifi.com.cn'
+  - 'frontrow.com'
+  - 'frontrow.com.cn'
+  - 'ubncloud.com'
+  - 'ubnt.com.cn'
+  - 'ubnt.com'
+  - 'ui.com'
+  - 'ui.com.cn'
+  - 'uisp.com'
+  - 'uum.com.cn'
+  - 'uwn.com'
+  - 'wifiman.com'

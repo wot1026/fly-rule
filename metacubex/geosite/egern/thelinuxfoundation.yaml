@@ -1,0 +1,22 @@
+# thelinuxfoundation
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/thelinuxfoundation.list 转换，请勿手工编辑
+# 规则数: 17
+domain_set:
+  - 'amp.akamaized.net'
+  - 'cdn.ampproject.org'
+domain_suffix_set:
+  - 'amp.dev'
+  - 'ampproject.com'
+  - 'ampproject.net'
+  - 'ampproject.org'
+  - 'electronjs.org'
+  - 'jquery.com'
+  - 'jquerymobile.com'
+  - 'jqueryui.com'
+  - 'kernel.org'
+  - 'lfai.foundation'
+  - 'linux.org'
+  - 'linuxfoundation.org'
+  - 'mochajs.org'
+  - 'nodejs.org'
+  - 'openjsf.org'

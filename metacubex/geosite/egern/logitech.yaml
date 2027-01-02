@@ -1,0 +1,17 @@
+# logitech
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/logitech.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'logi.com'
+  - 'logicool.co.jp'
+  - 'logicoolg.com'
+  - 'logitech.biz'
+  - 'logitech.com'
+  - 'logitech.com.cn'
+  - 'logitech.fr'
+  - 'logitech.io'
+  - 'logitechg.com'
+  - 'logitechg.com.cn'
+  - 'logitechg.fr'
+  - 'logitechio.com.cn'
+  - 'worldsfastestgamer.net'

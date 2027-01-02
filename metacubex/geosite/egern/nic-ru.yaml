@@ -1,0 +1,8 @@
+# nic-ru
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/nic-ru.list 转换，请勿手工编辑
+# 规则数: 4
+domain_suffix_set:
+  - 'nic.ru'
+  - 'nichost.ru'
+  - 'r01.ru'
+  - 'sweb.ru'

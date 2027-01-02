@@ -1,0 +1,15 @@
+# pixiv
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/pixiv.list 转换，请勿手工编辑
+# 规则数: 11
+domain_suffix_set:
+  - 'ads-pixiv.net'
+  - 'booth.pm'
+  - 'fanbox.cc'
+  - 'pixiv-recommend.net'
+  - 'pixiv.co.jp'
+  - 'pixiv.help'
+  - 'pixiv.me'
+  - 'pixiv.net'
+  - 'pixiv.org'
+  - 'pixivision.net'
+  - 'pximg.net'

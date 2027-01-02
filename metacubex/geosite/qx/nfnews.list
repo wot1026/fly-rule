@@ -1,0 +1,11 @@
+# nfnews
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/nfnews.list 转换，请勿手工编辑
+# 规则数: 7
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, infzm.com, proxy
+host-suffix, nfncb.cn, proxy
+host-suffix, nfnews.com, proxy
+host-suffix, nfpeople.com, proxy
+host-suffix, nfzmy.com, proxy
+host-suffix, oeeee.com, proxy
+host-suffix, southcn.com, proxy

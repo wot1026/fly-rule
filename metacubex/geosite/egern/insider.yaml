@@ -1,0 +1,20 @@
+# insider
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/insider.list 转换，请勿手工编辑
+# 规则数: 16
+domain_suffix_set:
+  - 'businessinsider.co.za'
+  - 'businessinsider.com'
+  - 'businessinsider.com.au'
+  - 'businessinsider.com.pl'
+  - 'businessinsider.de'
+  - 'businessinsider.es'
+  - 'businessinsider.fr'
+  - 'businessinsider.in'
+  - 'businessinsider.jp'
+  - 'businessinsider.mx'
+  - 'businessinsider.my'
+  - 'businessinsider.nl'
+  - 'businessinsider.sg'
+  - 'insider-intelligence.com'
+  - 'insider.com'
+  - 'insiderintelligence.com'

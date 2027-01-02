@@ -1,0 +1,8 @@
+# regru
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/regru.list 转换，请勿手工编辑
+# 规则数: 4
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, reg.cloud, proxy
+host-suffix, reg.com, proxy
+host-suffix, reg.ru, proxy
+host-suffix, regprivate.ru, proxy

@@ -1,0 +1,12 @@
+# tmtpost
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/tmtpost.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - '72whys.com'
+  - 'chaindd.com'
+  - 'checkzeit.com'
+  - 'tigeek.net.cn'
+  - 'tivitv.com'
+  - 'tmtpost.com'
+  - 'tmtsmartlife.com'
+  - 'tmtsmartrun.com'

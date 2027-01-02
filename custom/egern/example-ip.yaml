@@ -1,0 +1,8 @@
+# example-ip
+# 由 fly-rule 自 custom/example.list 转换，请勿手工编辑
+# 规则数: 2
+no_resolve: true
+ip_cidr_set:
+  - '192.0.2.0/24'
+ip_cidr6_set:
+  - '2001:db8::/32'

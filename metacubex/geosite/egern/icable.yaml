@@ -1,0 +1,10 @@
+# icable
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/icable.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'cabletv.com.hk'
+  - 'fantv.hk'
+  - 'hkopentv.com'
+  - 'hoy.tv'
+  - 'i-cable.com'
+  - 'i-cablecomm.com'

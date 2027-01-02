@@ -1,0 +1,26 @@
+# abema
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/abema.list 转换，请勿手工编辑
+# 规则数: 21
+domain_set:
+  - 'abematv.akamaized.net'
+  - 'ds-linear-abematv.akamaized.net'
+  - 'ds-vod-abematv.akamaized.net'
+  - 'linear-abematv.akamaized.net'
+  - 'vod-abematv.akamaized.net'
+domain_suffix_set:
+  - 'abema-tv.com'
+  - 'abema.io'
+  - 'abema.tv'
+  - 'abematv.co.jp'
+  - 'adx.promo'
+  - 'ameba.jp'
+  - 'amebame.com'
+  - 'amebaownd.com'
+  - 'amebaowndme.com'
+  - 'ameblo.jp'
+  - 'bucketeer.jp'
+  - 'dokusho-ojikan.jp'
+  - 'hayabusa.dev'
+  - 'hayabusa.io'
+  - 'hayabusa.media'
+  - 'winticket.jp'

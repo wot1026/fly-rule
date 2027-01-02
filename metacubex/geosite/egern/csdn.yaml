@@ -1,0 +1,20 @@
+# csdn
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/csdn.list 转换，请勿手工编辑
+# 规则数: 16
+domain_suffix_set:
+  - 'atomgit.com'
+  - 'codechina.net'
+  - 'csdn.com'
+  - 'csdn.net'
+  - 'csdn.net.cn'
+  - 'csdnimg.cn'
+  - 'csto.com'
+  - 'datasea.cn'
+  - 'gitbook.cn'
+  - 'gitchat.cn'
+  - 'gitcode.com'
+  - 'gitcode.net'
+  - 'iteye.com'
+  - 'kaifayun.com'
+  - 'programmer.com.cn'
+  - 'programmer.net.cn'

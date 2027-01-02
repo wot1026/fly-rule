@@ -1,0 +1,19 @@
+# category-enterprise-query-platform-cn
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-enterprise-query-platform-cn.list 转换，请勿手工编辑
+# 规则数: 15
+domain_suffix_set:
+  - 'aiqicha.baidu.com'
+  - 'aiqicha.cn'
+  - 'aiqicha.com'
+  - 'jindidata.com'
+  - 'qcc.com'
+  - 'qichacha.com'
+  - 'qichamao.com'
+  - 'qixin.com'
+  - 'qizhidao.com'
+  - 'qyyjt.cn'
+  - 'shuidi.cn'
+  - 'tianyancha.com'
+  - 'x315.com'
+  - 'xcc.cn'
+  - 'xinchacha.com'

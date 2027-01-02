@@ -1,0 +1,9 @@
+# download-direct
+# 由 fly-rule 自 custom/download-direct.list 转换，请勿手工编辑
+# 规则数: 4
+domain_set:
+  - 'r2.daocloud.vip'
+domain_suffix_set:
+  - 'd.miui.com'
+  - 'ghp.ci'
+  - 'ghfast.top'

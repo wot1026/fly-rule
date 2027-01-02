@@ -1,0 +1,18 @@
+# kingdee
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/kingdee.list 转换，请勿手工编辑
+# 规则数: 14
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, apusic.com, proxy
+host-suffix, bigdataxy.com, proxy
+host-suffix, cargeer.com, proxy
+host-suffix, guanyiyun.com, proxy
+host-suffix, jdy.com, proxy
+host-suffix, kdfpy.com, proxy
+host-suffix, kdzwy.com, proxy
+host-suffix, kingdee.com, proxy
+host-suffix, kingdeect.com, proxy
+host-suffix, kingdeepay.com, proxy
+host-suffix, wojiacloud.com, proxy
+host-suffix, yundeeiot.com, proxy
+host-suffix, yunzhijia.com, proxy
+host-suffix, zhihuiji.cn, proxy

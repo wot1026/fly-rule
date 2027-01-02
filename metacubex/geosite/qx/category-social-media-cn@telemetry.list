@@ -1,0 +1,12 @@
+# category-social-media-cn@telemetry
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-social-media-cn@telemetry.list 转换，请勿手工编辑
+# 规则数: 8
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, beacon.sina.com.cn, proxy
+host-suffix, crash2.zhihu.com, proxy
+host-suffix, log.sina.cn, proxy
+host-suffix, log2.sina.cn, proxy
+host-suffix, sbeacon.sina.com.cn, proxy
+host-suffix, slog.sina.cn, proxy
+host-suffix, slog.sina.com.cn, proxy
+host-suffix, zhihu-web-analytics.zhihu.com, proxy

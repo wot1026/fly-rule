@@ -1,0 +1,9 @@
+# ximalaya
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/ximalaya.list 转换，请勿手工编辑
+# 规则数: 5
+domain_suffix_set:
+  - 'adbehavior.ximalaya.com'
+  - 'adse.wsa.ximalaya.com'
+  - 'adse.ximalaya.com'
+  - 'ximalaya.com'
+  - 'xmcdn.com'

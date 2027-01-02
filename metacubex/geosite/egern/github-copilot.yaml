@@ -1,0 +1,12 @@
+# github-copilot
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/github-copilot.list 转换，请勿手工编辑
+# 规则数: 7
+domain_set:
+  - 'copilot-proxy.githubusercontent.com'
+  - 'copilot-telemetry-service.githubusercontent.com'
+  - 'copilot-telemetry.githubusercontent.com'
+  - 'copilot-workspace.githubnext.com'
+  - 'copilotprodattachments.blob.core.windows.net'
+  - 'production-copilot-host-westus.webpubsub.azure.com'
+domain_suffix_set:
+  - 'githubcopilot.com'

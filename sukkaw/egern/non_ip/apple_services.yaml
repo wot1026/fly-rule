@@ -1,0 +1,29 @@
+# non_ip/apple_services
+# 由 fly-rule 自 sukkaw@81f0884 List 转换，请勿手工编辑
+# 规则数: 21
+# 跳过该客户端表达不了的 8 条（PROCESS-NAME），例: PROCESS-NAME,CoreLocationAgent
+no_resolve: true
+domain_suffix_set:
+  - 'me.com'
+  - 'apple.co'
+  - 'apple.com'
+  - 'appsto.re'
+  - 'apple.news'
+  - 'icloud.com'
+  - 'itunes.com'
+  - 'aaplimg.com'
+  - 'appstore.com'
+  - 'apple-dns.net'
+  - 'cdn-apple.com'
+  - 'apple-mapkit.com'
+  - 'apple-cloudkit.com'
+  - 'icloud-content.com'
+  - 'organicfruitapps.com'
+  - 'push-apple.com.akadns.net'
+ip_cidr_set:
+  - '17.0.0.0/8'
+ip_cidr6_set:
+  - '2403:300:a42::/48'
+  - '2403:300:a51::/48'
+  - '2620:149:a44::/48'
+  - '2a01:b740:a42::/48'

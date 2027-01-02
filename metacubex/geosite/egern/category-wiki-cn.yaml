@@ -1,0 +1,20 @@
+# category-wiki-cn
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-wiki-cn.list 转换，请勿手工编辑
+# 规则数: 15
+domain_set:
+  - 'app.moegirl.org.cn'
+  - 'storage.moegirl.org.cn'
+domain_suffix_set:
+  - 'allhistory.com'
+  - 'chaz.fun'
+  - 'fgo.wiki'
+  - 'huijistatic.com'
+  - 'huijiwiki.com'
+  - 'mbalib.com'
+  - 'mcmod.cn'
+  - 'pwsannong.com'
+  - 'qiuwen.wiki'
+  - 'qiuwenbaike.cn'
+  - 'sec-wiki.com'
+  - 'shidianbaike.com'
+  - 'zdic.net'

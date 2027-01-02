@@ -1,0 +1,10 @@
+# meadjohnson
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/meadjohnson.list 转换，请勿手工编辑
+# 规则数: 6
+domain_suffix_set:
+  - 'enfinitas.com.cn'
+  - 'meadjohnson.com'
+  - 'meadjohnson.com.cn'
+  - 'meadjohnson.com.hk'
+  - 'meadjohnson.com.tw'
+  - 'meadjohnson.net'

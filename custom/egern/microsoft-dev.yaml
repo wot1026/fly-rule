@@ -1,0 +1,18 @@
+# microsoft-dev
+# 由 fly-rule 自 custom/microsoft-dev.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'visualstudio.com'
+  - 'visualstudio.net'
+  - 'visualstudio.eu'
+  - 'visualstudio.co'
+  - 'visualstudio.co.uk'
+  - 'visualstudio-staging.com'
+  - 'vsassets.io'
+  - 'vscode.dev'
+  - 'vscode-cdn.net'
+  - 'vscode-unpkg.net'
+  - 'vscode-webview.net'
+  - 'nuget.org'
+  - 'nugettest.org'
+  - 'powershellgallery.com'

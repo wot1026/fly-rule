@@ -1,0 +1,11 @@
+# gree
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/gree.list 转换，请勿手工编辑
+# 规则数: 7
+domain_suffix_set:
+  - 'gree.cn'
+  - 'gree.com'
+  - 'gree.com.cn'
+  - 'greeyun.com'
+  - 'kinghomechina.com'
+  - 'tosot.com.cn'
+  - 'zhlyen.com'

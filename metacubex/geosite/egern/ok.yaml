@@ -1,0 +1,24 @@
+# ok
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/ok.list 转换，请勿手工编辑
+# 规则数: 19
+domain_set:
+  - 'st-ok-pts.cdn-vk.ru'
+  - 'st-ok.cdn-vk.ru'
+domain_suffix_set:
+  - 'apiok.ru'
+  - 'insideok.ru'
+  - 'odkl.ru'
+  - 'odnoklasniki.by'
+  - 'odnoklasniki.ua'
+  - 'odnoklassniki.am'
+  - 'odnoklassniki.by'
+  - 'odnoklassniki.co.ee'
+  - 'odnoklassniki.eu'
+  - 'odnoklassniki.lv'
+  - 'odnoklassniki.ru'
+  - 'odnoklassniki.tj'
+  - 'ok.me'
+  - 'ok.ru'
+  - 'okcdn.ru'
+  - 'okl.lt'
+  - 'oktech.ru'

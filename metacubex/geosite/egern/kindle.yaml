@@ -1,0 +1,24 @@
+# kindle
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/kindle.list 转换，请勿手工编辑
+# 规则数: 20
+domain_suffix_set:
+  - 'kindle'
+  - 'kindle.cn'
+  - 'kindle.co.jp'
+  - 'kindle.co.uk'
+  - 'kindle.com'
+  - 'kindle.de'
+  - 'kindle.es'
+  - 'kindle.fr'
+  - 'kindle.in'
+  - 'kindle.it'
+  - 'kindle.jp'
+  - 'kindleoasis.cn'
+  - 'kindleoasis.com'
+  - 'kindleoasis.com.cn'
+  - 'kindleoasis.info'
+  - 'kindleoasis.jp'
+  - 'kindleoasis.org'
+  - 'kindleoasis.us'
+  - 'kindleoasisnews.com'
+  - 'kindleproject.com'

@@ -1,0 +1,6 @@
+# thetype
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/thetype.list 转换，请勿手工编辑
+# 规则数: 3
+DOMAIN-SUFFIX,thetype.cloud
+DOMAIN-SUFFIX,thetype.com
+DOMAIN-SUFFIX,typeisbeautiful.com

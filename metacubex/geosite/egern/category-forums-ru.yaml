@@ -1,0 +1,17 @@
+# category-forums-ru
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-forums-ru.list 转换，请勿手工编辑
+# 规则数: 13
+domain_suffix_set:
+  - 'dtf.ru'
+  - 'joyreactor.cc'
+  - 'li.ru'
+  - 'liveinternet.ru'
+  - 'opennet.dev'
+  - 'opennet.ru'
+  - 'pikabu.ru'
+  - 'prodota.ru'
+  - 'tischenko.su'
+  - 'vc.ru'
+  - 'yap.ru'
+  - 'yapfiles.ru'
+  - 'yaplakal.com'

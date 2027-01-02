@@ -1,0 +1,21 @@
+# rossiyasegodnya
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/rossiyasegodnya.list 转换，请勿手工编辑
+# 规则数: 17
+domain_suffix_set:
+  - '1prime.ru'
+  - 'arctic.ru'
+  - 'baltnews.com'
+  - 'baltnews.lt'
+  - 'inosmi.ru'
+  - 'jinrieluosi.cn'
+  - 'pressria.ru'
+  - 'radiosputnik.ru'
+  - 'ria.ru'
+  - 'rossiyasegodnya.com'
+  - 'sputnikglobe.com'
+  - 'sputnikimages.com'
+  - 'sputnikmediabank.com'
+  - 'sputniknews.com'
+  - 'tok.media'
+  - 'ukraina.ru'
+  - 'xn--c1acbl2abdlkab1og.xn--p1ai'

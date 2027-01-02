@@ -1,0 +1,25 @@
+# meituan
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/meituan.list 转换，请勿手工编辑
+# 规则数: 21
+domain_suffix_set:
+  - '100.me'
+  - '51ping.com'
+  - 'baobaoaichi.cn'
+  - 'ddcorp.net'
+  - 'ddfresh.net'
+  - 'ddimg.mobi'
+  - 'ddmaicai.net'
+  - 'ddmc.mobi'
+  - 'dduser.mobi'
+  - 'ddxq.mobi'
+  - 'dianping.com'
+  - 'dpfile.com'
+  - 'imaicai.mobi'
+  - 'maoyan.com'
+  - 'meituan.com'
+  - 'meituan.net'
+  - 'mt.cn'
+  - 'mtyun.com'
+  - 'neixin.cn'
+  - 'qiandai.com'
+  - 'sankuai.com'

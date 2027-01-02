@@ -1,0 +1,19 @@
+# sf-express
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/sf-express.list 转换，请勿手工编辑
+# 规则数: 15
+domain_suffix_set:
+  - 'feng1.com'
+  - 'ibobscs.com'
+  - 'rongechain.com'
+  - 'sf-airlines.com'
+  - 'sf-cityrush.com'
+  - 'sf-express.com'
+  - 'sf-financial.com'
+  - 'sf-international.com'
+  - 'sf-saas.com'
+  - 'sf-tech.com.cn'
+  - 'sf.cn'
+  - 'sfbuy.com'
+  - 'sfcar.hk'
+  - 'sffix.cn'
+  - 'sfgy.org'

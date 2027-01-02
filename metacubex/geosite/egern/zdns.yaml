@@ -1,0 +1,16 @@
+# zdns
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/zdns.list 转换，请勿手工编辑
+# 规则数: 12
+domain_suffix_set:
+  - 'zcmbc.com.cn'
+  - 'zdns.cn'
+  - 'zdns.net.cn'
+  - 'zdns.org.cn'
+  - 'zdnscloud.biz'
+  - 'zdnscloud.cn'
+  - 'zdnscloud.com'
+  - 'zdnscloud.com.cn'
+  - 'zdnscloud.info'
+  - 'zdnscloud.net'
+  - 'zdnscloud.net.cn'
+  - 'zdnscloud.org.cn'

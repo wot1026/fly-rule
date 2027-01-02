@@ -1,0 +1,15 @@
+# fakeip-bypass-domain
+# 由 fly-rule 自 custom/fakeip-bypass.list 转换，请勿手工编辑
+# 规则数: 11
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, msftconnecttest.com, proxy
+host-suffix, msftncsi.com, proxy
+host-suffix, pub.3gppnetwork.org, proxy
+host-suffix, srv.nintendo.net, proxy
+host, ctest.cdn.nintendo.net, proxy
+host-suffix, stun.playstation.net, proxy
+host, xnotify.xboxlive.com, proxy
+host-wildcard, xbox.*.microsoft.com, proxy
+host-wildcard, xbox.*.*.microsoft.com, proxy
+host-wildcard, stun.*.*, proxy
+host-wildcard, stun.*.*.*, proxy

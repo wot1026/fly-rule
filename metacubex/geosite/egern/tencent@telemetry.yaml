@@ -1,0 +1,22 @@
+# tencent@telemetry
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/tencent@telemetry.list 转换，请勿手工编辑
+# 规则数: 18
+domain_suffix_set:
+  - 'badjs.weixinbridge.com'
+  - 'beacon.cdn.qq.com'
+  - 'beacon.qq.com'
+  - 'beaconcdn.qq.com'
+  - 'btrace.qq.com'
+  - 'bugly.qq.com'
+  - 'htrace.wetvinfo.com'
+  - 'log.tbs.qq.com'
+  - 'monitor.music.qq.com'
+  - 'monitor.uu.qq.com'
+  - 'mtrace.qq.com'
+  - 'report.qqweb.qq.com'
+  - 'report.tencentmusic.com'
+  - 'rmonitor.qq.com'
+  - 'sngmta.qq.com'
+  - 'stat.y.qq.com'
+  - 'tpstelemetry.tencent.com'
+  - 'trace.qq.com'

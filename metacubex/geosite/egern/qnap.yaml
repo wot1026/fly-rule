@@ -1,0 +1,12 @@
+# qnap
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/qnap.list 转换，请勿手工编辑
+# 规则数: 8
+domain_suffix_set:
+  - 'mycloudnas.com'
+  - 'myqnapcloud.cn'
+  - 'myqnapcloud.com'
+  - 'qlink.to'
+  - 'qlinkto.cn'
+  - 'qnap.com'
+  - 'qnap.com.cn'
+  - 'qnapsupport.net'

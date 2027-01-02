@@ -1,0 +1,26 @@
+# chinatelecom
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/chinatelecom.list 转换，请勿手工编辑
+# 规则数: 22
+domain_suffix_set:
+  - '189.cn'
+  - '189cube.com'
+  - '189smarthome.com'
+  - '21cn.com'
+  - 'bestpay.cn'
+  - 'bestpay.com.cn'
+  - 'chinatelecom-h.com'
+  - 'chinatelecom.com.cn'
+  - 'chinatelecomglobal.com'
+  - 'chinatelecomhk.com'
+  - 'chntel.com'
+  - 'ctexcel.ca'
+  - 'ctexcel.com.hk'
+  - 'ctexcel.com'
+  - 'ctexcel.fr'
+  - 'ctexcel.us'
+  - 'dlife.cn'
+  - 'mnc011.mcc460.pub.3gppnetwork.org'
+  - 'play.cn'
+  - 'teleai.com.cn'
+  - 'tv189.com'
+  - 'vnet.cn'

@@ -1,0 +1,28 @@
+# download-exclude
+# 由 fly-rule 自 custom/download-exclude.list 转换，请勿手工编辑
+# 规则数: 24
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, amazonaws.com, proxy
+host-suffix, amazonaws.cn, proxy
+host-suffix, amazonaws.com.cn, proxy
+host-suffix, cloudflarestorage.com, proxy
+host-suffix, r2.dev, proxy
+host-suffix, blob.core.windows.net, proxy
+host-suffix, file.core.windows.net, proxy
+host-suffix, digitaloceanspaces.com, proxy
+host-suffix, backblazeb2.com, proxy
+host-suffix, wasabisys.com, proxy
+host-suffix, myqcloud.com, proxy
+host-suffix, aliyuncs.com, proxy
+host-suffix, storage.googleapis.com, proxy
+host-suffix, b-cdn.net, proxy
+host-suffix, akamaized.net, proxy
+host-suffix, akamaihd.net, proxy
+host-suffix, mega.io, proxy
+host-suffix, mega.nz, proxy
+host-suffix, mega.co.nz, proxy
+host-suffix, mediafire.com, proxy
+host-suffix, file.io, proxy
+host-suffix, filebin.net, proxy
+host-suffix, 1fichier.com, proxy
+host-suffix, 1fichier.info, proxy

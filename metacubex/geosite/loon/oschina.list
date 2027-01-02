@@ -1,0 +1,9 @@
+# oschina
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/oschina.list 转换，请勿手工编辑
+# 规则数: 6
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,moark.com
+DOMAIN-SUFFIX,oschina.cn
+DOMAIN-SUFFIX,oschina.net

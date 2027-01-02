@@ -1,0 +1,18 @@
+# dwion
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/dwion.list 转换，请勿手工编辑
+# 规则数: 14
+domain_suffix_set:
+  - 'acadn.cn'
+  - 'acadn.com'
+  - 'bbbcdns.com'
+  - 'dlgslb.cn'
+  - 'dlgslb.net'
+  - 'dwion.com'
+  - 'fastcdn.com'
+  - 'fastcdn.com.cn'
+  - 'flxdns.cn'
+  - 'flxdns.com'
+  - 'globalcdn.cn'
+  - 'mcadn.cn'
+  - 'tlgslb.cn'
+  - 'tlgslb.com'

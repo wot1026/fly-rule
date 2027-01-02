@@ -1,0 +1,7 @@
+# v2ex
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/v2ex.list 转换，请勿手工编辑
+# 规则数: 3
+# 引用时请加 force-policy 覆盖策略列（这里统一写的是 proxy）
+host-suffix, v2ex.co, proxy
+host-suffix, v2ex.com, proxy
+host-suffix, v2ex.pro, proxy

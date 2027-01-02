@@ -1,0 +1,30 @@
+# category-travel-ru
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-travel-ru.list 转换，请勿手工编辑
+# 规则数: 25
+domain_set:
+  - 'arenda.yandex.ru'
+  - 'bilet.nspk.ru'
+  - 'metro.spb.ru'
+  - 'mos.transport.vtb.ru'
+  - 'podorozhnik.spb.ru'
+  - 'taxi.yandex.ru'
+  - 'transport.mos.ru'
+domain_suffix_set:
+  - '2gis.ru'
+  - 'aviasales.com'
+  - 'aviasales.ru'
+  - 'avs.io'
+  - 'avtovokzaly.ru'
+  - 'blablacar.ru'
+  - 'fasten.ru'
+  - 'gorodpay.ru'
+  - 'greywallpass.com'
+  - 'mosmetro.ru'
+  - 'mosmetro.tech'
+  - 'ostrovok.ru'
+  - 'otello.ru'
+  - 'rrtp.ru'
+  - 'rzd-bonus.ru'
+  - 'rzd.ru'
+  - 'sber.ru'
+  - 'tutu.ru'

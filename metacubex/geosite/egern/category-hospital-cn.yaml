@@ -1,0 +1,16 @@
+# category-hospital-cn
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/category-hospital-cn.list 转换，请勿手工编辑
+# 规则数: 11
+domain_set:
+  - 'hospital.pku.edu.cn'
+  - 'ss.bjmu.edu.cn'
+domain_suffix_set:
+  - 'ba-hospital.com'
+  - 'cd120.com'
+  - 'cd120.info'
+  - 'fuwai.com'
+  - 'hnxzctec.com'
+  - 'pkuh6.cn'
+  - 'puh3.net.cn'
+  - 'smuszh.com'
+  - 'yctdyy.com'

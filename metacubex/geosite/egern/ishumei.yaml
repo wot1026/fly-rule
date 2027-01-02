@@ -1,0 +1,14 @@
+# ishumei
+# 由 fly-rule 自 metacubex@f7d4039 geo/geosite/classical/ishumei.list 转换，请勿手工编辑
+# 规则数: 10
+domain_suffix_set:
+  - 'fengkongbao.com'
+  - 'fengkongcloud.cn'
+  - 'fengkongcloud.com'
+  - 'ishumei.com'
+  - 'portal101.cn'
+  - 'portal102.cn'
+  - 'portal201.cn'
+  - 'portal301.cn'
+  - 'tebiefuza.cloud'
+  - 'tebiefuza.cn'
